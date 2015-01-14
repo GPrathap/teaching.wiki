@@ -32,6 +32,11 @@ Documentation can be found [on the yujinrobot website](http://kobuki.yujinrobot.
  * Open the launch file: `rosed turtlebot_bringup minimal.launch`
  * Comment lines 24 to 26
 
+### General Info
+
+Username: `turtlebot`
+Password: `ros`
+
 ### Starting the software
 * Run the bringup file: `roslaunch turtlebot_bringup minimal.launch`
 * Run the dashboard: `roslaunch turtlebot_dashboard turtlebot_dashboard.launch` 
