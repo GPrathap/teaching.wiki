@@ -13,3 +13,10 @@ The top plate of the robot was mounted the wrong way around for the test robot. 
 ## Set-up
 
 Documentation can be found [on the yujinrobot website](http://kobuki.yujinrobot.com/home-en/documentation/).
+
+### Test if it is working
+* Turn on the Kobuki base. On/Off switch next to the power in.
+* Within in the first 3 seconds press and hold button B0 for 2 seconds.
+* LED2 should start blinking red/yellow and Kobuki starts wandering around.
+ * It will just go straight until it bumps into something, turn and go straight again.
+* Catch it and turn it off to stop this first test.
