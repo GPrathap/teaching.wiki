@@ -41,6 +41,8 @@ Documentation can be found [on the yujinrobot website](http://kobuki.yujinrobot.
  ```
 export TURTLEBOT_NAME=<the_name_you_have_chosen>
 export TURTLEBOT_TYPE=kobuki
+export ROS_HOSTNAME=`ip addr show dev wlan0 | grep "inet " | sed 's/.*inet \([0-9\.]*\).*/\1/'`                                                                                    
+export ROS_IP=`ip addr show dev wlan0 | grep "inet " | sed 's/.*inet \([0-9\.]*\).*/\1/'`
 ```
  * Save and close the file and open a new terminal, close the old one
 * Since there is no laptop we have to disable the laptop monitor in the standard bringup file:
@@ -55,4 +57,5 @@ Password: `ros`
 
 ### Starting the software
 * Run the bringup file: `roslaunch turtlebot_bringup minimal.launch`
-* Run the dashboard: `roslaunch turtlebot_dashboard turtlebot_dashboard.launch` 
+* Run the dashboard: `roslaunch turtlebot_dashboard turtlebot_dashboard.launch`
+* Run the cameras: `roslaunch turtlebot_bringup minimal.launch` 
