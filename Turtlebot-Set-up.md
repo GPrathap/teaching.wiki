@@ -20,3 +20,17 @@ Documentation can be found [on the yujinrobot website](http://kobuki.yujinrobot.
 * LED2 should start blinking red/yellow and Kobuki starts wandering around.
  * It will just go straight until it bumps into something, turn and go straight again.
 * Catch it and turn it off to stop this first test.
+
+### First start
+* You need a digital or Mini-HDMI adapter to connect a Monitor
+* A USB hub provides enough connections for keyboard and mouse
+* The installed Ubuntu does not require a log in
+* The keyboard layout is set to Spanish by default with the option to switch to English US. Remove both and set English UK as default.
+* Since there is no laptop we have to disable the laptop monitor in the standard bringup file:
+ * Set the editor for ROS to gedit as vim is not installed: `EDITOR=gedit`
+ * Open tyhe launch file: `rosed turtlebot_bringup minimal.launch`
+ * Comment lines 24 to 26
+
+### Starting the software
+* Run the bringup file: `roslaunch turtlebot_bringup minimal.launch`
+* Run the dashboard: `roslaunch turtlebot_dashboard turtlebot_dashboard.launch` 
