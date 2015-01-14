@@ -27,6 +27,22 @@ Documentation can be found [on the yujinrobot website](http://kobuki.yujinrobot.
 * The installed Ubuntu does not require a log in
 * The keyboard layout is set to Spanish by default with the option to switch to English US. Remove both and set English UK as default.
 * Get the MAC address of the turtlebot and enter it here: [[Turtlebot MAC Addresses|Turtlebot-MAC-Addresses]]
+* update the system: `sudo apt-get update`, `sudo apt-get upgrade`
+ * If the robot is not on any wifi yet, use the UOL-Legacy one for example.
+* Update the installed packages:
+ * Go to workspace: `cd ~/turtlebot/src`
+ * Update all the packages inside. Go into each directory under `turtlebot/src` and do: `git pull`
+ * Install dependencies: `cd ~/turtlebot; rosdep install --from-paths src/ -y -r -n`
+ * Rebuild the workspace: `cd ~/turtlebot; catkin_make`
+ * Source the environment: `. ~/turtlebot/devel/setup.bash`
+* Edit the `.bashrc` file
+ * Open it: `gedit ~/.bashrc`
+ * Append these to lines to the end:
+ ```
+export TURTLEBOT_NAME=<the_name_you_have_chosen>
+export TURTLEBOT_TYPE=kobuki
+```
+ * Save and close the file and open a new terminal, close the old one
 * Since there is no laptop we have to disable the laptop monitor in the standard bringup file:
  * Set the editor for ROS to gedit as vim is not installed: `EDITOR=gedit`
  * Open the launch file: `rosed turtlebot_bringup minimal.launch`
