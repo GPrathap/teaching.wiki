@@ -26,7 +26,7 @@ Documentation can be found [on the yujinrobot website](http://kobuki.yujinrobot.
 * A USB hub provides enough connections for keyboard and mouse
 * The installed Ubuntu does not require a log in
 * The keyboard layout is set to Spanish by default with the option to switch to English US. Remove both and set English UK as default.
-* Get the MAC address of the turtlebot and enter it here:  
+* Get the MAC address of the turtlebot and enter it here: [[Turtlebot MAC Addresses|Turtlebot-MAC-Addresses]]
 * Since there is no laptop we have to disable the laptop monitor in the standard bringup file:
  * Set the editor for ROS to gedit as vim is not installed: `EDITOR=gedit`
  * Open the launch file: `rosed turtlebot_bringup minimal.launch`
