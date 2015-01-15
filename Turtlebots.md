@@ -1,8 +1,5 @@
-# Welcome to the CMP3641M Wiki (Robotics part)
 
-This is the Wiki in support of the CMP3641M module at the [University of Lincoln](http://www.lincoln.ac.uk)
-
-## Your Robots
+# Your Robots
 
 Any practical exercises and assessments in this module are based on the [TurtleBot2](http://www.turtlebot.com/), a [Kuboki mobile robot base](http://kobuki.yujinrobot.com/home-en) equipped with a Microsoft Kinect for 3D perception.
 
