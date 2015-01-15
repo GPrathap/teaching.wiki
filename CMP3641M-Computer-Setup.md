@@ -16,6 +16,6 @@ All required software is available on the School's lab PCs when booted into Ubun
   1. update your index: 
 
      ```sudo apt-get update```
-1. Install the package "uol_turtlebot_simulator" which will install all required packages: 
+1. Install the package "uol_cmp3641m" which will install all required packages: 
 
-  ```sudo apt-get install ros-indigo-uol-turtlebot-simulator```
+  ```sudo apt-get install ros-indigo-uol-cmp3641m```
