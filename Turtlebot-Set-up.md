@@ -8,7 +8,7 @@ The turtlebot comes fully assembled, including
 * a very short assembly manual for the internal PC
 * a Kobuki Quick Guide for the base
 
-The top plate of the robot was mounted the wrong way around for the test robot. See picture for the right way of mounting it.
+The top plate of the robot was mounted the wrong way around for the test robot. The turtle on the sticker should face in the same direction as the Kinect.
 
 ## Set-up
 
@@ -58,4 +58,4 @@ Password: `ros`
 ### Starting the software
 * Run the bringup file: `roslaunch turtlebot_bringup minimal.launch`
 * Run the dashboard: `roslaunch turtlebot_dashboard turtlebot_dashboard.launch`
-* Run the cameras: `roslaunch turtlebot_bringup minimal.launch` 
+* Run the cameras: `roslaunch turtlebot_bringup 3dsensor.launch` 
