@@ -21,6 +21,10 @@ Documentation can be found [on the yujinrobot website](http://kobuki.yujinrobot.
  * It will just go straight until it bumps into something, turn and go straight again.
 * Catch it and turn it off to stop this first test.
 
+### On-board PC
+* Turn the switch to on position
+* press the power button on the embedded PC
+
 ### First start
 * You need a digital or Mini-HDMI adapter to connect a Monitor
 * A USB hub provides enough connections for keyboard and mouse
