@@ -24,10 +24,10 @@ Documentation can be found [on the yujinrobot website](http://kobuki.yujinrobot.
 ### On-board PC
 * Turn the switch to on position
 * press the power button on the embedded PC
-
-### First start
 * You need a digital or Mini-HDMI adapter to connect a Monitor
 * A USB hub provides enough connections for keyboard and mouse
+
+### First start
 * The installed Ubuntu does not require a log in
 * The keyboard layout is set to Spanish by default with the option to switch to English US. Remove both and set English UK as default.
 * Get the MAC address of the turtlebot and enter it here: [[Turtlebot MAC Addresses|Turtlebot-MAC-Addresses]]
