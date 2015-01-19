@@ -33,6 +33,7 @@ Documentation can be found [on the yujinrobot website](http://kobuki.yujinrobot.
  * Go to workspace: `cd ~/turtlebot/src`
  * Update all the packages inside. Go into each directory under `turtlebot/src` and do: `git pull`
  * Install dependencies: `cd ~/turtlebot; rosdep install --from-paths src/ -y -r -n`
+ * The packages are missing a run dependency, please install this manually: `sudo apt-get install ros-indigo-rocon-interactions`
  * Rebuild the workspace: `cd ~/turtlebot; catkin_make`
  * Source the environment: `. ~/turtlebot/devel/setup.bash`
 * Edit the `.bashrc` file
@@ -45,10 +46,6 @@ export ROS_HOSTNAME=`ip addr show dev wlan0 | grep "inet " | sed 's/.*inet \([0-
 export ROS_IP=`ip addr show dev wlan0 | grep "inet " | sed 's/.*inet \([0-9\.]*\).*/\1/'`
 ```
  * Save and close the file and open a new terminal, close the old one
-* Since there is no laptop we have to disable the laptop monitor in the standard bringup file:
- * Set the editor for ROS to gedit as vim is not installed: `EDITOR=gedit`
- * Open the launch file: `rosed turtlebot_bringup minimal.launch`
- * Comment lines 24 to 26
 
 ### General Info
 
