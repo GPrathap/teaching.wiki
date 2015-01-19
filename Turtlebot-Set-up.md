@@ -44,6 +44,11 @@ export ROS_HOSTNAME=`ip addr show dev wlan0 | grep "inet " | sed 's/.*inet \([0-
 export ROS_IP=$ROS_HOSTNAME
 ```
  * Save and close the file and open a new terminal, close the old one
+* Change the hostname of the robot to the name you chose from the naming scheme
+ * Open the hostname file: `sudo vim /etc/hostname` and change the entry to the chosen name
+ * Open the hosts file: `sudo vim /etc/hosts` and change the `turtlebot` in the scond line to the same name as in the other file
+ * Run `sudo hostname`
+ * Close the terminal and open a new one. The hostname should have changed
 
 ### General Info
 
