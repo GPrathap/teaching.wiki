@@ -40,10 +40,8 @@ Documentation can be found [on the yujinrobot website](http://kobuki.yujinrobot.
  * Open it: `gedit ~/.bashrc`
  * Append these to lines to the end:
  ```
-export TURTLEBOT_NAME=<the_name_you_have_chosen>
-export TURTLEBOT_TYPE=kobuki
-export ROS_HOSTNAME=`ip addr show dev wlan0 | grep "inet " | sed 's/.*inet \([0-9\.]*\).*/\1/'`                                                                                    
-export ROS_IP=`ip addr show dev wlan0 | grep "inet " | sed 's/.*inet \([0-9\.]*\).*/\1/'`
+export ROS_HOSTNAME=`ip addr show dev wlan0 | grep "inet " | sed 's/.*inet \([0-9\.]*\).*/\1/'`
+export ROS_IP=$ROS_HOSTNAME
 ```
  * Save and close the file and open a new terminal, close the old one
 
