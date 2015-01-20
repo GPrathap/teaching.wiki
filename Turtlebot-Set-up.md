@@ -51,8 +51,8 @@ export ROS_IP=$ROS_HOSTNAME
 ```
  * Save and close the file and open a new terminal, close the old one
 * Change the hostname of the robot to the name you chose from the naming scheme
- * Open the hostname file: `sudo vim /etc/hostname` and change the entry to the chosen name
- * Open the hosts file: `sudo vim /etc/hosts` and change the `turtlebot` in the scond line to the same name as in the other file
+ * Open the hostname file: `sudo gedit /etc/hostname` and change the entry to the chosen name
+ * Open the hosts file: `sudo gedit /etc/hosts` and change the `turtlebot` in the second line to the same name as in the other file
  * Run `sudo hostname`
  * Close the terminal and open a new one. The hostname should have changed. If not, please reboot: `sudo reboot`
 * Enable the STRANDS repositories:
