@@ -36,7 +36,7 @@ Documentation can be found [on the yujinrobot website](http://kobuki.yujinrobot.
  * If the robot is not on any wifi yet, use the UOL-Legacy one for example.
 * Update the installed packages:
  * Go to workspace: `cd ~/turtlebot/src`
- * Update all the packages inside. Go into each directory under `turtlebot/src` and do: `git pull`
+ * Update all the packages inside: `for d in ./* ; do if [ -d $d ]; then echo $d; cd $; git pull; cd ..; fi; done`
  * Update dependency list: `rosdep update`
  * Install dependencies: `cd ~/turtlebot; rosdep install --from-paths src/ -y -r -n`
  * The packages are missing a run dependency, please install this manually: `sudo apt-get install ros-indigo-rocon-interactions`
