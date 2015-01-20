@@ -54,7 +54,7 @@ export ROS_IP=$ROS_HOSTNAME
  * Open the hostname file: `sudo vim /etc/hostname` and change the entry to the chosen name
  * Open the hosts file: `sudo vim /etc/hosts` and change the `turtlebot` in the scond line to the same name as in the other file
  * Run `sudo hostname`
- * Close the terminal and open a new one. The hostname should have changed
+ * Close the terminal and open a new one. The hostname should have changed. If not, please reboot: `sudo reboot`
 * Enable the STRANDS repositories:
  * Install dependencies: `sudo apt-get install curl`
  * Add the STRANDS public key to verify packages: `curl -s http://lcas.lincoln.ac.uk/repos/public.key | sudo apt-key add -`
