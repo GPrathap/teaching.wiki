@@ -16,6 +16,7 @@ Documentation can be found [on the yujinrobot website](http://kobuki.yujinrobot.
 
 ### Test if it is working
 * Turn on the Kobuki base. On/Off switch next to the power in.
+ * If this does not turn on the robot (sound is played and left LED is green), try charging it first. Turn the robot on and plug in the charging cable. The left LED should be blinking green and a sound should be played.
 * Within in the first 3 seconds press and hold button B0 for 2 seconds.
 * LED2 should start blinking red/yellow and Kobuki starts wandering around.
  * It will just go straight until it bumps into something, turn and go straight again.
