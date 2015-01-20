@@ -37,9 +37,10 @@ Documentation can be found [on the yujinrobot website](http://kobuki.yujinrobot.
 * Update the installed packages:
  * Go to workspace: `cd ~/turtlebot/src`
  * Update all the packages inside. Go into each directory under `turtlebot/src` and do: `git pull`
+ * Update dependency list: `rosdep update`
  * Install dependencies: `cd ~/turtlebot; rosdep install --from-paths src/ -y -r -n`
  * The packages are missing a run dependency, please install this manually: `sudo apt-get install ros-indigo-rocon-interactions`
- * Rebuild the workspace: `cd ~/turtlebot; catkin_make`
+ * Rebuild the workspace: `cd ~/turtlebot; rm -rfv build/ devel/; catkin_make`
  * Source the environment: `. ~/turtlebot/devel/setup.bash`
 * Edit the `.bashrc` file
  * Open it: `gedit ~/.bashrc`
