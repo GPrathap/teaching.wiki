@@ -55,6 +55,7 @@ export ROS_IP=$ROS_HOSTNAME
  * Open the hosts file: `sudo vim /etc/hosts` and change the `turtlebot` in the scond line to the same name as in the other file
  * Run `sudo hostname`
  * Close the terminal and open a new one. The hostname should have changed
+* Continue with Starting the software
 
 ### General Info
 
@@ -62,6 +63,13 @@ Username: `turtlebot`
 Password: `ros`
 
 ### Starting the software
+_If you run this while not on wifi, please do the following in every terminal you open:_
+```
+export ROS_HOSTNAME=`ip addr show dev eth0 | grep "inet " | sed 's/.*inet \([0-9\.]*\).*/\1/'`; export ROS_IP=$ROS_HOSTNAME
+```
+
 * Run the bringup file: `roslaunch turtlebot_bringup minimal.launch`
 * Run the dashboard: `roslaunch turtlebot_dashboard turtlebot_dashboard.launch`
 * Run the cameras: `roslaunch turtlebot_bringup 3dsensor.launch` 
+* Run rviz: `rosrun rviz rviz`
+ * This should come up with an image from the Kinect instantly if everything has started correctly
