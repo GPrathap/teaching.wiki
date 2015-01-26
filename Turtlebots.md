@@ -23,7 +23,11 @@ In addition, we have set up a simulation environment for development of your sof
 
 ## Configuring your local PC environment for accessing the real turtlebot
 
-* In order to be able to talk to ROS components on your turtlebot, download the [`ros-network.sh`](https://gist.github.com/marc-hanheide/1ac6d9dfd6e89d4f6126) script, store it in your home directory, and run
+* In order to be able to talk to ROS components on your turtlebot, download the [`ros-network.sh`](https://gist.github.com/marc-hanheide/1ac6d9dfd6e89d4f6126) script
+   ```
+   wget https://gist.githubusercontent.com/marc-hanheide/1ac6d9dfd6e89d4f6126/raw/45028eb2a212c432e470b17a4c3998af6f13b09b/ros-network.sh -P ~/
+   ```
+  and run
   ```
   source ~/ros-network.sh <robot IP>
   ```
