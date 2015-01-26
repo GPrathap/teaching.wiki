@@ -40,7 +40,7 @@ In addition, we have set up a simulation environment for development of your sof
 ### Connecting to the robot
 This should only be necessary to start it and to update your code via a version control system, e.g. [github](www.github.com)
 
-* Log in via ssh: `ssh -XC username@robot-ip`. `username` is the username you have been assigned, `robot-ip` is the ip of your robot. this process will also ask for your password. If it is the first time you connect to the robot from a PC it will ask you if you want to accept the fingerprint. Please answere yes and proceed to entering your password.
+* Log in via ssh: `ssh -XC username@robot-ip`. `username` is the username you have been assigned, `robot-ip` is the ip of your robot. this process will also ask for your password. If it is the first time you connect to the robot from a PC it will ask you if you want to accept the fingerprint. Please answer yes and proceed to entering your password.
 * To run a programme on your PC that executes commands on the robot, see [how to set-up your local environment](https://github.com/LCAS/teaching/wiki/Turtlebots#configuring-your-local-pc-environment-for-accessing-the-real-turtlebot). _This should be the default if you are not working with images or pointclouds._
 
 ### Starting the hardware
@@ -67,13 +67,13 @@ This uses ROS ability to communicate with a `roscore` on a different machine wit
  * `rostopic list` should now show you all the available topics on the robot.
 
 ### Setting up your local ros environment
-**I will assume that standard names for workspace and packages. Please amend the commands where necessary if your workspace or package is called differently.**
+**I will assume these standard names for workspace and packages. Please amend the commands where necessary if your workspace or package is called differently.**
 
 * Create a workspace if you don't have one yet:
   ```
   mkdir -p ~/catkin_ws/src; cd ~/catkin_ws/src; catkin_init_workspace .;
   ```
-* Create a package _assume dependencies suitable for the first workshop task_:
+* Create a package _assuming dependencies suitable for the first workshop task_:
   ```
   catkin_create_pkg commanding_velocity rospy std_msgs geometry_msgs
   ```
@@ -87,23 +87,24 @@ This uses ROS ability to communicate with a `roscore` on a different machine wit
   catkin_make
   ```
 
-You can see that catkin created a lot of the infrastructure ROS needs to function so you don't have to worry about that any further (for now). The only thing that you have to keep in mind is that **you have to source a environment file everytime you want to execute your code from that workspace**:
+You can see that catkin created a lot of the infrastructure ROS needs to function so you don't have to worry about that any further (for now). The only thing that you have to keep in mind is that **you have to source an environment file every time you open a new terminal**:
 ```
 source ~/catkin_ws/devel/setup.bash
 ```
 
 ## Starting to code
+If you are not working on the robot you do need a `roscore` running on your machine:
+  ```
+  roscore
+  ```
+
 Everything will be done in python and spyder. To ensure that spyder knows about ROS, please do not start it from the icon in the short cut panel but from a terminal:
 ```
 source ~/catkin_ws/devel/setup.bash
 spyder
 ```
-* If you are not working on the robot you do need a `roscore` running on your machine:
-  ```
-  roscore
-  ```
 * Create a new file `Ctrl + N` and save it `Ctrl + S` in `catkin_ws/src/commanding_velocity/scripts` as `command_velocity.py`
-* Make the script executable: `chmod a+x ~/catkin_ws/src/commanding_velocity/scripts/command_velocity.py`
+* Make the script executable: `chmod a+x ~/catkin_ws/src/commanding_velocity/scripts/command_velocity.py` _only has to be done once_
 
 ### Simple "Hello World!"
 A simple hello world programme could look like this:
