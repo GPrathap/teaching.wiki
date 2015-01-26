@@ -102,17 +102,25 @@ A simple hello world programme could look like this:
 import rospy
 
 
+# Creating a custom class
 class CommandVelocity():
     """Driving my robot
     """
-    
-    def __init__(self):
-        rospy.loginfo("Hello World")
-        
 
+    # This function is called when a new instance of the class is created
+    def __init__(self):
+        rospy.loginfo("Hello World")  # Using the ROS logger to print something
+
+# main function
 if __name__ == '__main__':
-    rospy.init_node("command_velocity")
-    cv = CommandVelocity()
-    rospy.spin()
-    
+    # This has to be called before any other call to rospy
+    rospy.init_node("command_velocity")  # command_velocity is the default name of the node
+    cv = CommandVelocity()  # Createing an instance of above class
+    rospy.spin()  # Keeping ROS alive until it catches a Ctrl + C
+
+```
+If you put this into the just create `command_velocity.py` and save it you are able to run it with:
+```
+source ~/catkin_ws/devel/setup.bash
+rosrun commanding_velocity command_velocity.py
 ```
