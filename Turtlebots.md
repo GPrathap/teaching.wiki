@@ -19,11 +19,23 @@ In addition, we have set up a simulation environment for development of your sof
  * No drink or food around the robots
  * If the robot breaks, we will not be able to guarantee you access to a replacement for the rest of the term
 * Every robot has its fixed place in one of the cupboards. Please remember where your turtlebot lives and put it back where it belongs after the lecture.
-![turtle shelves](
+
+![turtle shelves](turtle_shelves.jpg)
 
 ## Turtlebot start-up
 * During the second workshop you will be assigned a robot which you have to share with another student in the other workshop. You will therefore virtually have your own robot but please be aware that someone else is working on it as well. **So make regular backups of your code!**
  * You will get a user account on that robot with a dedicated username and password. Please remeber these details as you will need them to log in to the robot.
+* Press the main power button
+
+![Main power button](power_button1.png)
+
+* Press the button powering the PC
+
+![PC power button](power_button2.png)
+
+* Start the PC
+
+![PC on/off button](power_button3.png)
 
 ### Connecting to the robot
 This should only be necessary to start it and to update your code via a version control system, e.g. [github](www.github.com)
@@ -163,3 +175,8 @@ if __name__ == '__main__':
 A `Twist` message has two parts that are important:
 * `Twist.linear`: this has x,y,z components for which you can specify the speed in m/s. Please don't go beyond 0.6
 * `Twist.angular`: this also has x,y,z components and determines how quick the robot should rotate around one of the axes in m/s. Please don't go beyond 1.
+To determine which axis you want to move along and turn arounf, please have a look at the picture below:
+
+![Turtlebot axes](turtlebot_axes.png)
+
+_Red: x, green: y, blue: z_
