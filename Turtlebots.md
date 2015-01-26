@@ -15,7 +15,11 @@ In addition, we have set up a simulation environment for development of your sof
 ## Handling your Turtlebot
 
 * These robots are expensive device, please handle with extra care!
-* 
+ * No turtlebot should ever be put on a table
+ * No drink or food around the robots
+ * If the robot breaks, we will not be able to guarantee you access to a replacement for the rest of the term
+* Every robot has its fixed place in one of the cupboards. Please remember where your turtlebot lives and put it back where it belongs after the lecture.
+![turtle shelves](
 
 ## Configuring your local PC environment for accessing the real turtlebot
 
