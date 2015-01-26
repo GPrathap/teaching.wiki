@@ -41,9 +41,12 @@ In addition, we have set up a simulation environment for development of your sof
 ### Turtlebot shutdown and storage away
 
 __AFTER__ using the robot, make sure you
-1. Turn off the robot, both at the main power button ![PC on/off button](power_button3.png | height = 100px)
+1. Turn off the robot, both at the main power button and the switch for the PC (see images above). It has to be fully switched off or it will drain the battery!
+1. Collect the charger unit and store it on the the robot's build-in shelf
+1. Put the robot back at the same place you took it from: same cupboard, same shelf, same position (either left or right). Ask a demonstrator if unsure where to put it.
 
 
+## Using your Turtlebot
 
 ### Connecting to the robot
 This should only be necessary to start it and to update your code via a version control system, e.g. [github](www.github.com)
