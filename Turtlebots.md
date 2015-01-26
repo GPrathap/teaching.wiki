@@ -26,22 +26,22 @@ In addition, we have set up a simulation environment for development of your sof
 ### Turtlebot start-up
 * During the second workshop you will be assigned a robot which you have to share with another student in the other workshop. You will therefore virtually have your own robot but please be aware that someone else is working on it as well. **So make regular backups of your code!**
  * You will get a user account on that robot with a dedicated username and password. Please remeber these details as you will need them to log in to the robot.
-* Press the main power button
+* Switch the main power button to __ON__
 
 ![Main power button](power_button1.png)
 
-* Press the button powering the PC
+* Switch the button powering the PC to __ON__
 
 ![PC power button](power_button2.png)
 
-* Start the PC
+* Start the PC by pressing its button
 
 ![PC on/off button](power_button3.png)
 
 ### Turtlebot shutdown and storage away
 
 __AFTER__ using the robot, make sure you
-1. Turn off the robot, both at the main power button and the switch for the PC (see images above). It has to be fully switched off or it will drain the battery!
+1. Turn off the robot, both at the main power switch _and_ the separate switch for the PC (see images above). It has to be fully switched off or it will drain the battery!
 1. Collect the charger unit and store it on the the robot's build-in shelf
 1. Put the robot back at the same place you took it from: same cupboard, same shelf, same position (either left or right). Ask a demonstrator if unsure where to put it.
 
@@ -54,7 +54,7 @@ This should only be necessary to start it and to update your code via a version 
 * Log in via ssh: `ssh -XC username@robot-ip`. `username` is the username you have been assigned, `robot-ip` is the ip of your robot. this process will also ask for your password. If it is the first time you connect to the robot from a PC it will ask you if you want to accept the fingerprint. Please answer yes and proceed to entering your password.
 * To run a programme on your PC that executes commands on the robot, see [how to set-up your local environment](https://github.com/LCAS/teaching/wiki/Turtlebots#configuring-your-local-pc-environment-for-accessing-the-real-turtlebot). _This should be the default if you are not working with images or pointclouds._
 
-### Starting the hardware
+### Starting the hardware drivers
 For every of these commands you need a new terminal and have to ssh into the robot first.
 
 * Run the bringup file: `roslaunch turtlebot_bringup minimal.launch`
