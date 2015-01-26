@@ -20,7 +20,7 @@ In addition, we have set up a simulation environment for development of your sof
  * If the robot breaks, we will not be able to guarantee you access to a replacement for the rest of the term
 * Every robot has its fixed place in one of the cupboards. Please remember where your turtlebot lives and put it back where it belongs after the lecture.
 
-![turtle shelves](turtle_shelves.jpg)
+![turtle shelves](turtle_shelve.jpg)
 
 ## Turtlebot start-up
 * During the second workshop you will be assigned a robot which you have to share with another student in the other workshop. You will therefore virtually have your own robot but please be aware that someone else is working on it as well. **So make regular backups of your code!**
