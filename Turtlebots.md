@@ -91,3 +91,28 @@ spyder
   roscore
   ```
 * Create a new file `Ctrl + N` and save it `Ctrl + S` in `catkin_ws/src/commanding_velocity/scripts` as `command_velocity.py`
+* Make the script executable: `chmod a+x ~/catkin_ws/src/commanding_velocity/scripts/command_velocity.py`
+
+### Simple "Hello World!"
+A simple hello world programme could look like this:
+```python
+#!/usr/bin/env python
+# -*- coding: utf-8 -*-
+
+import rospy
+
+
+class CommandVelocity():
+    """Driving my robot
+    """
+    
+    def __init__(self):
+        rospy.loginfo("Hello World")
+        
+
+if __name__ == '__main__':
+    rospy.init_node("command_velocity")
+    cv = CommandVelocity()
+    rospy.spin()
+    
+```
