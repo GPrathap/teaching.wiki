@@ -37,7 +37,10 @@ For every of these commands you need a new terminal and have to ssh into the rob
 * Run the bringup file: `roslaunch turtlebot_bringup minimal.launch`
 * Run the cameras: `roslaunch turtlebot_bringup 3dsensor.launch` 
 
-## Configuring your local PC environment for accessing the real turtlebot
+## Working on your local PC
+This uses ROS ability to communicate with a `roscore` on a different machine without needing an explicit ssh connection. All of this can therefore be done locally and you do not need to log in to the robot. But you have to set-up your working environment correctly as described blow.
+
+### Configuring your local PC environment for accessing the real turtlebot
 
 * In order to be able to talk to ROS components on your turtlebot, download the [`ros-network.sh`](https://gist.github.com/marc-hanheide/1ac6d9dfd6e89d4f6126) script
    ```
@@ -49,3 +52,42 @@ For every of these commands you need a new terminal and have to ssh into the rob
   ```
 
   with `<robot IP>` being the IP of your turtlebot. __Note:__ This needs to be run in every terminal you want to start components in that talk to your real robot.
+ * `rostopic list` should now show you all the available topics on the robot.
+
+### Setting up your local ros environment
+**I will assume that standard names for workspace and packages. Please amend the commands where necessary if your workspace or package is called differently.**
+
+* Create a workspace if you don't have one yet:
+  ```
+  mkdir -p ~/catkin_ws/src; cd ~/catkin_ws/src; catkin_init_workspace .;
+  ```
+* Create a package _assume dependencies suitable for the first workshop task_:
+  ```
+  catkin_create_pkg commanding_velocity rospy std_msgs geometry_msgs
+  ```
+* Create a scripts directory for your first python ROS node:
+  ```
+  mkdir ~/catkin_ws/src/commanding_velocity/scripts
+  ```
+* Build the workspace for the first time
+  ```
+  cd ~/catkin_ws
+  catkin_make
+  ```
+
+You can see that catkin created a lot of the infrastructure ROS needs to function so you don't have to worry about that any further (for now). The only thing that you have to keep in mind is that **you have to source a environment file everytime you want to execute your code from that workspace**:
+```
+source ~/catkin_ws/devel/setup.bash
+```
+
+## Starting to code
+Everything will be done in python and spyder. To ensure that spyder knows about ROS, please do not start it from the icon in the short cut panel but from a terminal:
+```
+source ~/catkin_ws/devel/setup.bash
+spyder
+```
+* If you are not working on the robot you do need a `roscore` running on your machine:
+  ```
+  roscore
+  ```
+* Create a new file `Ctrl + N` and save it `Ctrl + S` in `catkin_ws/src/commanding_velocity/scripts` as `command_velocity.py`
