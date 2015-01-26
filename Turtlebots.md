@@ -22,7 +22,8 @@ In addition, we have set up a simulation environment for development of your sof
 
 ![turtle shelves](turtle_shelve.jpg)
 
-## Turtlebot start-up
+
+### Turtlebot start-up
 * During the second workshop you will be assigned a robot which you have to share with another student in the other workshop. You will therefore virtually have your own robot but please be aware that someone else is working on it as well. **So make regular backups of your code!**
  * You will get a user account on that robot with a dedicated username and password. Please remeber these details as you will need them to log in to the robot.
 * Press the main power button
@@ -36,6 +37,13 @@ In addition, we have set up a simulation environment for development of your sof
 * Start the PC
 
 ![PC on/off button](power_button3.png)
+
+### Turtlebot shutdown and storage away
+
+__AFTER__ using the robot, make sure you
+1. Turn off the robot, both at the main power button ![PC on/off button](power_button3.png | height = 100px)
+
+
 
 ### Connecting to the robot
 This should only be necessary to start it and to update your code via a version control system, e.g. [github](www.github.com)
