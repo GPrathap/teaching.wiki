@@ -41,6 +41,8 @@ In addition, we have set up a simulation environment for development of your sof
 ### Turtlebot shutdown and storage away
 
 __AFTER__ using the robot, make sure you
+
+1. Shut down the main PC on-board the robot by using ssh (see [connecting to the robot](https://github.com/LCAS/teaching/wiki/Turtlebots#connecting-to-the-robot)) and running: `sudo shutdown -h now` this will ask for your password and then shut down the PC.
 1. Turn off the robot, both at the main power switch _and_ the separate switch for the PC (see images above). It has to be fully switched off or it will drain the battery!
 1. Collect the charger unit and store it on the the robot's build-in shelf
 1. Put the robot back at the same place you took it from: same cupboard, same shelf, same position (either left or right). Ask a demonstrator if unsure where to put it.
@@ -51,7 +53,7 @@ __AFTER__ using the robot, make sure you
 ### Connecting to the robot
 This should only be necessary to start it and to update your code via a version control system, e.g. [github](www.github.com)
 
-* Log in via ssh: `ssh -XC username@robot-ip`. `username` is the username you have been assigned, `robot-ip` is the ip of your robot. this process will also ask for your password. If it is the first time you connect to the robot from a PC it will ask you if you want to accept the fingerprint. Please answer yes and proceed to entering your password.
+* Log in via ssh: `ssh -XC username@robot-ip`. `username` is the username you have been assigned, `robot-ip` is the ip of your robot. This process will also ask for your password. If it is the first time you connect to the robot from a PC it will ask you if you want to accept the fingerprint. Please answer yes and proceed to entering your password.
 * To run a programme on your PC that executes commands on the robot, see [how to set-up your local environment](https://github.com/LCAS/teaching/wiki/Turtlebots#configuring-your-local-pc-environment-for-accessing-the-real-turtlebot). _This should be the default if you are not working with images or pointclouds._
 
 ### Starting the hardware drivers
