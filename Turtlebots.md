@@ -61,6 +61,8 @@ For this command you need a new terminal and have to ssh into the robot first.
 
 * Run the bringup file: `roslaunch uol_turtlebot_common turtlebot.launch` 
 
+_This produces a series of warnings that you can ignore. If it displays errors (red text) please call a demonstrator._
+
 ## Working on your local PC
 This uses ROS ability to communicate with a `roscore` on a different machine without needing an explicit ssh connection. All of this can therefore be done locally and you do not need to log in to the robot. But you have to set-up your working environment correctly as described blow.
 
