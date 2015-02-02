@@ -107,7 +107,7 @@ if __name__ == '__main__':
 
 A `Twist` message has two parts that are important:
 * `Twist.linear`: this has x,y,z components for which you can specify the speed in m/s. Please don't go beyond 0.6
-* `Twist.angular`: this also has x,y,z components and determines how quick the robot should rotate around one of the axes in radians/s. Please don't go beyond 3.
+* `Twist.angular`: this also has x,y,z components and determines how quick the robot should rotate around one of the axes in radians/s. Please don't go beyond PI.
 To determine which axis you want to move along and turn arounf, please have a look at the picture below:
 
 ![Turtlebot axes](turtlebot_axes.png)
