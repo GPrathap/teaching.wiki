@@ -57,10 +57,9 @@ This should only be necessary to start it and to update your code via a version 
 * To run a programme on your PC that executes commands on the robot, see [how to set-up your local environment](https://github.com/LCAS/teaching/wiki/Turtlebots#configuring-your-local-pc-environment-for-accessing-the-real-turtlebot). _This should be the default if you are not working with images or pointclouds._
 
 ### Starting the hardware drivers
-For every of these commands you need a new terminal and have to ssh into the robot first.
+For this command you need a new terminal and have to ssh into the robot first.
 
-* Run the bringup file: `roslaunch turtlebot_bringup minimal.launch`
-* Run the cameras: `roslaunch turtlebot_bringup 3dsensor.launch` 
+* Run the bringup file: `roslaunch uol_turtlebot_common turtlebot.launch` 
 
 ## Working on your local PC
 This uses ROS ability to communicate with a `roscore` on a different machine without needing an explicit ssh connection. All of this can therefore be done locally and you do not need to log in to the robot. But you have to set-up your working environment correctly as described blow.
