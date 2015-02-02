@@ -14,6 +14,7 @@
   mkdir ~/catkin_ws/src/commanding_velocity/scripts
   ```
 * Build the workspace for the first time
+
   ```
   cd ~/catkin_ws
   catkin_make
