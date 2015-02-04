@@ -29,7 +29,7 @@ In the first workshop we played with the simulator and you already had a look at
  ```
 rostopic echo -n 1 /scan
  ```
-* Discuss what `min_range`, `max_range`, and `rages` could be.
+* Discuss what `min_range`, `max_range`, and `ranges` could be.
 
 ## Creating a reactive robot behaviour
 
