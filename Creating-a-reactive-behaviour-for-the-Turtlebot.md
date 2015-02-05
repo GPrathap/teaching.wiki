@@ -130,3 +130,15 @@ Here is the image of the turtlebots axis again to remind you how and where it ca
 ![Turtlebot axes](turtlebot_axes.png)
 
 _Red: x, green: y, blue: z_
+
+### Optional Task
+
+If you still have time in the end of the lecture, try to create a more intelligent behaviour for your robot. The roomba's bumper is a quite primitive sensor compared to a laser. Try and exploit the wealth of information. Two examples would be:
+
+* Only turn until there is enough space to move forwards instead of deciding how far to turn by random.
+* Turn away from the obstacle instead of just deciding the direction by random. The LaserScan message contains a list of distances, one for each beam. Try to find the index of the minimum distance you found using the `.index()` operator of lists and experiment if this could tell you on which side of the robot the obstacle is. Example usage:
+
+ ```
+my_list = [5,8,1,6,3,12]
+idx = my_list.index(6)
+ ```
