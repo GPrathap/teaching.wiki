@@ -242,7 +242,7 @@ and open the file in `catkin_ws/src/command_velocities/scripts/braitenberg.py`
 
 The very simple implementation of the type 1 vehicle only goes forwards (or backwards) with a speed depending on the intensity of the image. The type 2 vehicle has two sensors of which each one controls one of the wheels. We will try to emulate this now using only one Kinect.
 
-* Two emulate two sensors with only one image you have to split the image in half. In python, OpenCV represents images as matrices (exactly as in matlab). Try and recall how gray scale images (which is what we are working with) were represented in matlab.
+* To emulate two sensors with only one image you have to split the image in half. In python, OpenCV represents images as matrices (exactly as in matlab). Try and recall how gray scale images (which is what we are working with) were represented in matlab.
 * In python, OpenCV uses `numpy` to work on matrices. The matrices are accessed the same way as in matlab with the only difference that in python we start counting from 0: `gray_image[0,0]` therefore gives you the pixel in the top left corner of the image.
 * To get the mean intensity of the left half of the image you have to call `numpy.mean()` only on a part of the image. If you don't remember how to index matrices in matlab, please have a look at the [basic indexing tutorial](http://docs.scipy.org/doc/numpy/user/basics.indexing.html) of numpy. Pay close attention to how to slice arrays and how to index multidimensional arrays.
 * Don't forget to normalise the result as the helper function only takes values between -1 and 1
@@ -262,7 +262,7 @@ Use your mobile phone's flash light to influence the behaviour of the robot and 
 
 ### Task 3: Create a ROS version of the Braitenberg vehicle
 
-So for you used the mystery function that we gave you to translate the power to the separate wheels into a twist message which is the normal way of controlling a robot in ROS. For this task you have to create this twist message yourself. Please do not try and copy the functionality in the helper function provided as this emulates the behaviour of a Braitenberg vehicle and is normally not the correct way of doing it for our robots.
+So far you used the mystery function that we gave you to translate the power to the separate wheels into a twist message which is the normal way of controlling a robot in ROS. For this task you have to create this twist message yourself. Please do not try and copy the functionality in the helper function provided as this emulates the behaviour of a Braitenberg vehicle and is normally not the correct way of doing it for our robots.
 
 * In order to be able to still use your phone's torch to influence the behaviour of the robot it shouldn't go to fast. Make sure that the robot never goes faster than `0.3 m/s` and never turns faster than `PI/4 rad/s`.
 * Use these maximum speeds and the mean intensities we calculated in all the previous tasks to create your own twist message. Do not use the `wheel_motor_power_to_twist_msg` any more!
