@@ -262,9 +262,9 @@ Use your mobile phone's flash light to influence the behaviour of the robot and 
 
 ### Task 3: Create a ROS version of the Braitenberg vehicle
 
-So far you used the mystery function that we gave you to translate the power to the separate wheels into a twist message which is the normal way of controlling a robot in ROS. For this task you have to create this twist message yourself. Please do not try and copy the functionality in the helper function provided as this emulates the behaviour of a Braitenberg vehicle and is normally not the correct way of doing it for our robots.
+So far you used the mystery function that we gave you to translate the power to the separate wheels into a twist message, which is the normal way of controlling a robot in ROS. For this task you have to create this twist message yourself. Please do not try and copy the functionality in the helper function provided as this emulates the behaviour of a Braitenberg vehicle and is normally not the correct way of doing it for our robots.
 
-* In order to be able to still use your phone's torch to influence the behaviour of the robot it shouldn't go to fast. Make sure that the robot never goes faster than `0.3 m/s` and never turns faster than `PI/4 rad/s`.
+* In order to be able to still use your phone's torch to influence the behaviour of the robot, it shouldn't go too fast. Make sure that the robot never goes faster than `0.3 m/s` and never turns faster than `PI/4 rad/s`.
 * Use these maximum speeds and the mean intensities we calculated in all the previous tasks to create your own twist message. Do not use the `wheel_motor_power_to_twist_msg` any more!
 
 **Task 3a:** Make the robot move away from light sources
