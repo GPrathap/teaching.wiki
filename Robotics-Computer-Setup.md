@@ -2,7 +2,14 @@
 
 The whole software infrastructure is based on a standard [ROS Indigo Installation](http://wiki.ros.org/indigo/Installation/Ubuntu) running on a 64-bit Installation of [Ubuntu 14.04LTS](http://www.ubuntu.com/download/desktop). 
 
-All required software is available on the School's lab PCs when booted into Ubuntu 14.04. To install the required software packages on a fresh installation follow these simple steps (you need to open a "terminal" to enter the required commands, you may want to read [this tutorial](http://www.howtogeek.com/140679/beginner-geek-how-to-start-using-the-linux-terminal/) if you have never used a Linux terminal before):
+All required software is available on the School's lab PCs when booted into Ubuntu 14.04. This installation however might need update. Open a terminal and run:
+
+```
+sudo apt-get update
+sudo apt-get upgrade
+```
+
+To install the required software packages on a fresh installation follow these simple steps (you need to open a "terminal" to enter the required commands, you may want to read [this tutorial](http://www.howtogeek.com/140679/beginner-geek-how-to-start-using-the-linux-terminal/) if you have never used a Linux terminal before):
 
 1. Install Ubuntu 14.04 (if not already done) as detailed [here](http://www.ubuntu.com/download/desktop) (Make sure you choose 14.04 64bit)
 1. Install ROS "Indigo" as described [here](http://wiki.ros.org/indigo/Installation/Ubuntu) (make sure you choose "ROS Indigo for Ubuntu 14.04"). Choose to install ros-indigo-desktop-full by entering `sudo apt-get install ros-indigo-desktop-full` in your terminal
