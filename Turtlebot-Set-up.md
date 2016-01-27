@@ -10,6 +10,47 @@ The turtlebot comes fully assembled, including
 
 The top plate of the robot was mounted the wrong way around for the test robot. The turtle on the sticker should face in the same direction as the Kinect.
 
+## Updating existing turtlebots
+
+* Log in with the details given at the bottom.
+
+* Run the system update:
+
+ ```
+sudo apt-get update
+sudo apt-get dist-upgrade
+ ```
+
+* Set up the kinect as the default sensor:
+
+ ```
+echo 'export TURTLEBOT_3D_SENSOR="kinect"' >> .bashrc
+ ```
+
+* Test the installation:
+
+ ```
+roslaunch uol_turtlebot_common turtlebot.launch
+ ``` 
+
+ Have a look at the images and laser scan in rviz.
+
+## Adding a user
+
+* Add the user
+
+ ```
+sudo useradd -m computing
+ ```
+
+* Set the password
+
+ ```
+sudo passwd computing
+ ```
+
+ Set the password to `computing`
+
 ## Set-up
 
 Documentation can be found [on the yujinrobot website](http://kobuki.yujinrobot.com/home-en/documentation/).
