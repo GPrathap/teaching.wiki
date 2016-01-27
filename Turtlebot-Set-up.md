@@ -43,7 +43,7 @@ sudo useradd -m computing
 sudo passwd computing
  ```
 
- Set the password to `computing`
+ Set the password to the lab password for that user
 
 * Log in as the user: `su computing`
 * Copy the bashrc: `cd; cp ~/../turtlebot/.bashrc .`
