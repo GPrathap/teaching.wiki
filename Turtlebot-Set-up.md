@@ -10,6 +10,8 @@ The turtlebot comes fully assembled, including
 
 The top plate of the robot was mounted the wrong way around for the test robot. The turtle on the sticker should face in the same direction as the Kinect.
 
+# Existing turtlebots
+
 ## Updating existing turtlebots
 
 * Log in with the details given at the bottom.
@@ -27,14 +29,6 @@ sudo apt-get dist-upgrade
 echo 'export TURTLEBOT_3D_SENSOR="kinect"' >> .bashrc
  ```
 
-* Test the installation:
-
- ```
-roslaunch uol_turtlebot_common turtlebot.launch
- ``` 
-
- Have a look at the images and laser scan in rviz.
-
 ## Adding a user
 
 * Add the user
@@ -50,6 +44,24 @@ sudo passwd computing
  ```
 
  Set the password to `computing`
+
+* Log in as the user: `su computing`
+* Copy the bashrc: `cd; cp ~/../turtlebot/.bashrc .`
+
+## Test the installation
+
+* Log in as `computing` or if still locked in, make sure the bashrc is sourced: `. ~/.bashrc`
+* Test the installation:
+
+ ```
+roslaunch uol_turtlebot_common turtlebot.launch
+ ``` 
+
+* On your Desktop, source the `ros-network.sh`, see below for download link.
+* Open rviz and check the images and laser scan.
+* Publish to `/cmd_vel` to see if it moves.
+
+# New turtlebots
 
 ## Set-up
 
