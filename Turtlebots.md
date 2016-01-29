@@ -53,8 +53,8 @@ __AFTER__ using the robot, make sure you
 ### Connecting to the robot
 This should only be necessary to start it and to update your code via a version control system, e.g. [github](www.github.com)
 
-* Log in via ssh: `ssh -XC username@robot-ip`. `username` is the username you have been assigned, `robot-ip` is the ip of your robot. This process will also ask for your password. If it is the first time you connect to the robot from a PC it will ask you if you want to accept the fingerprint. Please answer yes and proceed to entering your password.
-* On this terminal type: `su computing` and the enter the password. You should see a prompt like: `computing@goldfinger$` after that. If not, please call a demonstrator.
+* Log in via ssh: `ssh computing@robot-ip`. Where `robot-ip` is the ip of your robot like, e.g. `10.82.0.55`. This process will also ask for your password. If it is the first time you connect to the robot from a PC it will ask you if you want to accept the fingerprint. Please answer `yes` and proceed to entering your password.
+* On this terminal type: `su computing` and then enter the password. You should see a prompt like: `computing@goldfinger$` after that. If not, please call a demonstrator.
 * To run a programme on your PC that executes commands on the robot, see [how to set-up your local environment](https://github.com/LCAS/teaching/wiki/Turtlebots#configuring-your-local-pc-environment-for-accessing-the-real-turtlebot). _This should be the default if you are not working with images or pointclouds._
 
 ### Starting the hardware drivers
