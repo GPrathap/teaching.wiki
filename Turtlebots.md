@@ -46,8 +46,8 @@ In addition, we have set up a simulation environment for development of your sof
 
 __AFTER__ using the robot, make sure you
 
-1. Shut down the main PC on-board the robot by using ssh (see [connecting to the robot](https://github.com/LCAS/teaching/wiki/Turtlebots#connecting-to-the-robot)) and running: `sudo shutdown -h now` this will ask for your password and then shut down the PC.
-1. Turn off the robot, both at the main power switch _and_ the separate switch for the PC (see images above). It has to be fully switched off or it will drain the battery!
+1. Shut down the main PC on-board the robot by holding the power button for 5-10 seconds.
+1. Turn off the robot, both at the main power switch _and_ the separate switch for the PC (see images above) or uplug the cable if you are working on one of the robots without an extra switch. It has to be fully switched off or it will drain the battery!
 1. Collect the charger unit and store it on the the robot's build-in shelf
 1. Put the robot back at the same place you took it from: same cupboard, same shelf, same position (either left or right). Ask a demonstrator if unsure where to put it.
 
