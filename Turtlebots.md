@@ -30,9 +30,13 @@ In addition, we have set up a simulation environment for development of your sof
 
 ![Main power button](power_button1.png)
 
-* Switch the button powering the PC to __ON__
+* If your turtlebot is named: trevelyan, carver, renard, graves, or silva, please scroll to the next picture. Otherwise, switch the button powering the PC to __ON__
 
 ![PC power button](power_button2.png)
+
+* If your turtlebot is **not** named: trevelyan, carver, renard, graves, or silva, please ignore this picture. Otherwise, plug in the cable as shown below. Make sure that when turning the robot off, you unplug this cable.
+
+![PC power button](cable.png)
 
 * Start the PC by pressing its button
 
