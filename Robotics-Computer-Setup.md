@@ -27,4 +27,4 @@ To install the required software packages on a fresh installation follow these s
 
   ```sudo apt-get install ros-indigo-uol-cmp3641m```
 
-8. Restart the computer
+8. Restart the computer.
