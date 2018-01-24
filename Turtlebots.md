@@ -14,7 +14,7 @@ In addition, we have set up a simulation environment for development of your sof
 
 ## Handling your Turtlebot
 
-* These robots are expensive device, please handle with extra care!
+* These robots are expensive devices, please handle with extra care!
  * No turtlebot should ever be put on a table
  * No drink or food around the robots
  * If the robot breaks, we will not be able to guarantee you access to a replacement for the rest of the term
