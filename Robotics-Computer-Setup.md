@@ -16,15 +16,15 @@ To install the required software packages on a fresh installation follow these s
 1. Enable the LCAS package repositories:
     1. Add the LCAS public key to verify packages: 
 
-     ```curl -s http://lcas.lincoln.ac.uk/repos/public.key | sudo apt-key add -```
+        ```curl -s http://lcas.lincoln.ac.uk/repos/public.key | sudo apt-key add -```
     1. Add the LCAS repository: 
 
-     ```sudo apt-add-repository http://lcas.lincoln.ac.uk/repos/release```
+        ```sudo apt-add-repository http://lcas.lincoln.ac.uk/repos/release```
     1. update your index: 
 
-     ```sudo apt-get update``` 
+        ```sudo apt-get update``` 
 1. Install the package "uol_cmp3641m" which will install all required packages: 
 
    ```sudo apt-get install ros-indigo-uol-cmp3641m```
 
-8. Restart the computer.
+1. Restart the computer.
