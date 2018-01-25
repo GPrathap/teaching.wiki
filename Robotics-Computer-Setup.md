@@ -13,13 +13,13 @@ To install the required software packages on a fresh installation follow these s
 
 1. Install Ubuntu 14.04 (if not already done) as detailed [here](http://www.ubuntu.com/download/desktop) (Make sure you choose 14.04 64bit)
 1. Install ROS "Indigo" as described [here](http://wiki.ros.org/indigo/Installation/Ubuntu) (make sure you choose "ROS Indigo for Ubuntu 14.04"). Choose to install ros-indigo-desktop-full by entering `sudo apt-get install ros-indigo-desktop-full` in your terminal
-1. Enable the LCAS package repositories (** These steps are *NOT* required in the Lab machines!**):
+1. Enable the LCAS package repositories (** These steps might *NOT* be required on the Lab machines!**):
     1. Add the LCAS public key to verify packages: 
 
         ```curl -s http://lcas.lincoln.ac.uk/repos/public.key | sudo apt-key add -```
     1. Add the LCAS repository: 
 
-        ```sudo apt-add-repository http://lcas.lincoln.ac.uk/repos/release```
+        ```sudo apt-add-repository http://lcas.lincoln.ac.uk/ubuntu/main```
     1. update your index: 
 
         ```sudo apt-get update``` 
