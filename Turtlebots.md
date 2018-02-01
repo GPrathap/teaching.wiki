@@ -81,6 +81,6 @@ This uses ROS ability to communicate with a `roscore` on a different machine wit
   source ~/ros-network.sh <robot IP>
   ```
 
-  with `<robot IP>` being the IP of your turtlebot. __Note:__ This needs to be run in every terminal you want to start components in that talk to your real robot.
+  with `<robot IP>` being the IP of your turtlebot. __Note:__ This needs to be run in every terminal you want to start components that talk to your real robot.
  * `rostopic list` should now show you all the available topics on the robot.
 
