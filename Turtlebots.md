@@ -79,4 +79,5 @@ This uses ROS ability to communicate with a `roscore` on a different machine wit
 
   with `<robot IP>` being the IP of your turtlebot. __Note:__ This needs to be run in every terminal you want to start components that talk to your real robot.
  * `rostopic list` should now show you all the available topics on the robot.
+ * should you ever "bump" your robot, you need to release the emergency break with this command: `rosservice call /reset_bumper_stop`
 
