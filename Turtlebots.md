@@ -21,16 +21,17 @@ In addition, we have set up a simulation environment for development of your sof
 
 ### Turtlebot start-up
 * During the second workshop you will be assigned a robot which you have to share with another student in the other workshop. You will therefore virtually have your own robot but please be aware that someone else is working on it as well. **So make regular backups of your code, or, better, put it on https://github.com or the likes!**
- * You will get a user account on that robot with a dedicated username and password. Please remember these details as you will need them to log in to the robot.
+    * You will get a user account on that robot with a dedicated username and password. Please remember these details as you will need them to log in to the robot.
+* The robot comes with one or two chargers (depending on the type of battery). Please always keep it plugged in when you are *not* using it. This is essential as fellow students wanting to use the robot after your depend on the robot being suitably charged when it's their turn.
 * Switch the main power button to __ON__
 
 ![Main power button](power_button1.png)
 
-* If your turtlebot is named: trevelyan, carver, renard, graves, or silva, please scroll to the next picture. Otherwise, switch the button powering the PC to __ON__
+* Some robots have a power switch to turn the PC on, see below
 
 ![PC power button](power_button2.png)
 
-* If your turtlebot is **not** named: trevelyan, carver, renard, graves, or silva, please ignore this picture. Otherwise, plug in the cable as shown below. Make sure that when turning the robot off, you unplug this cable.
+* Others have PCs directly powered without the switch, so make sure the cable is connected. Make sure that when turning the robot off, you unplug this cable.
 
 ![PC power button](cable.png)
 
@@ -43,15 +44,14 @@ In addition, we have set up a simulation environment for development of your sof
 __AFTER__ using the robot, make sure you
 
 1. Shut down the main PC on-board the robot by holding the power button for 5-10 seconds.
-1. Turn off the robot, both at the main power switch _and_ the separate switch for the PC (see images above) or uplug the cable if you are working on one of the robots without an extra switch. It has to be fully switched off or it will drain the battery!
-1. Collect the charger unit and store it on the the robot's build-in shelf
-1. Put the robot back at the same place you took it from: same cupboard, same shelf, same position (either left or right). Ask a demonstrator if unsure where to put it.
-
+1. Turn off the robot, both at the main power switch _and_ the separate switch for the PC (see images above) or unplug the cable if you are working on one of the robots without an extra switch. It has to be fully switched off or it will drain the battery!
+1. Collect the charger(s) and store it with the robot
+1. Tell a demonstrator to re-collect the robot and store it for you.
 
 ## Using your Turtlebot
 
 ### Connecting to the robot
-This should only be necessary to start it and to update your code via a version control system, e.g. [github](www.github.com)
+This should only be necessary to start the drivers.
 
 * Log in via ssh: `ssh computing@robot-ip`. Where `robot-ip` is the ip of your robot like, e.g. `10.82.0.55`. This process will also ask for your password. If it is the first time you connect to the robot from a PC it will ask you if you want to accept the fingerprint. Please answer `yes` and proceed to entering your password.
 * To run a programme on your PC that executes commands on the robot, see [how to set-up your local environment](https://github.com/LCAS/teaching/wiki/Turtlebots#configuring-your-local-pc-environment-for-accessing-the-real-turtlebot). _This should be the default if you are not working with images or pointclouds._
