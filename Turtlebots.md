@@ -25,19 +25,19 @@ In addition, we have set up a simulation environment for development of your sof
 * The robot comes with one or two chargers (depending on the type of battery). Please always keep it plugged in when you are *not* using it. This is essential as fellow students wanting to use the robot after your depend on the robot being suitably charged when it's their turn.
 * Switch the main power button to __ON__
 
-![Main power button](power_button1.png)
+    ![Main power button](power_button1.png)
 
 * Some robots have a power switch to turn the PC on, see below
 
-![PC power button](power_button2.png)
+    ![PC power button](power_button2.png)
 
 * Others have PCs directly powered without the switch, so make sure the cable is connected. Make sure that when turning the robot off, you unplug this cable.
 
-![PC power button](cable.png)
+    ![PC power button](cable.png)
 
 * Start the PC by pressing its button
 
-![PC on/off button](power_button3.png)
+    ![PC on/off button](power_button3.png)
 
 ### Turtlebot shutdown and storage away
 
@@ -54,14 +54,14 @@ __AFTER__ using the robot, make sure you
 This should only be necessary to start the drivers.
 
 * Log in via ssh: `ssh computing@robot-ip`. Where `robot-ip` is the ip of your robot like, e.g. `10.82.0.55`. This process will also ask for your password. If it is the first time you connect to the robot from a PC it will ask you if you want to accept the fingerprint. Please answer `yes` and proceed to entering your password.
-* To run a programme on your PC that executes commands on the robot, see [how to set-up your local environment](https://github.com/LCAS/teaching/wiki/Turtlebots#configuring-your-local-pc-environment-for-accessing-the-real-turtlebot). _This should be the default if you are not working with images or pointclouds._
+* To run a programme on your PC that executes commands on the robot, see [how to set-up your local environment](https://github.com/LCAS/teaching/wiki/Turtlebots#configuring-your-local-pc-environment-for-accessing-the-real-turtlebot). 
 
 ### Starting the hardware drivers
-In the terminal which you created above and have ssh'ed into the robot:
+In the terminal which you created above and have ssh'ed into the robot (so this is the only command to run on the robot!):
 
 * Run the bringup file: `roslaunch uol_turtlebot_common turtlebot.launch` 
 
-_This produces a series of warnings that you can ignore. If it displays errors (red text) please call a demonstrator._
+_This produces a series of warnings that you can ignore. If it displays errors (red text) please call a demonstrator. You should hear the base beeping to indicate it has been connected to._
 
 ## Working on your local PC
 This uses ROS ability to communicate with a `roscore` on a different machine without needing an explicit ssh connection. All of this can therefore be done locally and you do not need to log in to the robot. But you have to set-up your working environment correctly as described blow.
