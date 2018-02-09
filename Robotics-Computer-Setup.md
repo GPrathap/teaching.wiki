@@ -2,6 +2,8 @@
 
 The whole software infrastructure is based on a standard [ROS Indigo Installation](http://wiki.ros.org/indigo/Installation/Ubuntu) running on a 64-bit Installation of [Ubuntu 14.04LTS](http://www.ubuntu.com/download/desktop). 
 
+__NOTE: If you want to run this on Ubuntu 16.04LTS, that's also possible. Just replace everything `indigo` with `kinetic` in this guide.__
+
 All required software is available on the School's lab PCs when booted into Ubuntu 14.04. This installation however might need update. Open a terminal and run:
 
 ```
