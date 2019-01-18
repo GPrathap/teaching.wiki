@@ -1,31 +1,18 @@
 # Setting up your computer
 
-The whole software infrastructure is based on a standard [ROS Indigo Installation](http://wiki.ros.org/indigo/Installation/Ubuntu) running on a 64-bit Installation of [Ubuntu 14.04LTS](http://www.ubuntu.com/download/desktop). 
+The whole software infrastructure is based on a standard [ROS Kinetic Installation](http://wiki.ros.org/kinetic/Installation/Ubuntu) running on a 64-bit Installation of [Ubuntu 16.04LTS](http://www.ubuntu.com/download/desktop). 
 
 
-All required software is available on the School's lab PCs when booted into Ubuntu 14.04. This installation however might need update. Open a terminal and run:
+All required software is available on the School's lab PCs when booted into Ubuntu 16.04. This installation however might need update. Open a terminal and run:
 
 ```
 sudo apt-get update
 sudo apt-get upgrade
+sudo apt-get install ros-kinetic-uol-cmp3103m 
 ```
 
-To install the required software packages on a fresh installation follow these simple steps (you need to open a "terminal" to enter the required commands, you may want to read [this tutorial](http://www.howtogeek.com/140679/beginner-geek-how-to-start-using-the-linux-terminal/) if you have never used a Linux terminal before):
+Should the above fail, it may be because your computer has some conflicting packages install. Usually, this is resolved by running `sudo apt-get purge "*gazebo*"` first, before you re-do the last step above).
 
-1. Install Ubuntu 14.04 (if not already done) as detailed [here](http://www.ubuntu.com/download/desktop) (Make sure you choose 14.04 64bit)
-1. Install ROS "Indigo" as described [here](http://wiki.ros.org/indigo/Installation/Ubuntu) (make sure you choose "ROS Indigo for Ubuntu 14.04"). Choose to install ros-indigo-desktop-full by entering `sudo apt-get install ros-indigo-desktop-full` in your terminal
-1. Enable the LCAS package repositories (** These steps might *NOT* be required on the Lab machines!**):
-    1. Add the LCAS public key to verify packages: 
+## Installation on a new machine (e.g. at home)
 
-        ```curl -s http://lcas.lincoln.ac.uk/repos/public.key | sudo apt-key add -```
-    1. Add the LCAS repository: 
-
-        ```sudo apt-add-repository http://lcas.lincoln.ac.uk/ubuntu/main```
-    1. update your index: 
-
-        ```sudo apt-get update``` 
-1. Install the package "uol_cmp3641m" which will install all required packages: 
-
-   ```sudo apt-get install ros-indigo-uol-cmp3641m```
-
-1. Restart the computer (just in case).
+To install the required software packages on a fresh installation (e.g. at home) follow these [simple steps](https://github.com/LCAS/rosdistro/wiki#using-the-l-cas-repository-if-you-just-want-to-use-our-software) (you need to open a "terminal" to enter the required commands, you may want to read [this tutorial](http://www.howtogeek.com/140679/beginner-geek-how-to-start-using-the-linux-terminal/) if you have never used a Linux terminal before).
