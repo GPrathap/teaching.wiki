@@ -6,6 +6,8 @@ Any practical exercises and assessments in this module are based on the [TurtleB
 
 ![turtlebot](turtlebot_2_lg.png)
 
+<img src="turtlebot_2_lg.png" width="200"></img>
+
 Rather than having a netbook as indicated in the figure, our robots feature a more powerful [INTEL NUC](http://www.intel.co.uk/content/www/uk/en/nuc/nuc-kit-d54250wykh.html) embedded PC with an i5 processor. 
 
 The School of Computer Science has about 16 of such robots available for teaching.
