@@ -13,7 +13,7 @@
 
 ## Preparation
 
-*Remember, you are a group, so you may decide who is going to focus on real robot and who on simulation! Both are attract marks for the mini task outlined below. So, you may designate a subteam to work on the real robot and read the following in detail and then report back to the whole group, while the other group members already focus on the solution for the simulation.*
+*Remember, you are a group, so you may decide who is going to focus on real robot and who on simulation! Both attract marks for the mini task outlined below, solving them on the simulated robot first is often easier. So, you may designate a subteam to familiarise themselves with and work on the real robot and read the following in detail and then report back to the whole group, while the other group members already focus on the solution for the simulation.*
 
 Recordings of the relevant parts of the lecture are on Blackboard in the Panopto folders, but also some recordings are on youtube from previous lectures (but will be slightly outdated!):
   1. Use of the commandline tools:  https://youtu.be/_2VmTefxCBk
