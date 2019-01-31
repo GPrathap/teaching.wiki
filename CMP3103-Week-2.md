@@ -46,7 +46,7 @@ Recordings of the relevant parts of the lecture are on Blackboard in the Panopto
 1. *Optional, but very relevant:* run `roslaunch turtlebot_rviz_launchers view_robot.launch` again (you did last week?!) and in particular inspect the output of the real robot's sensors (for this to work you need to connect form your PC to the [real robot via VPN](Turtlebots#connecting-via-vpn-from-pc)!. Find out how to display different sensory information of the robots: Pointcloud, "laserscans" (discuss what this actually is, as there is no laser sensor on the robot!), and images. Show the demonstrator how your turtlebot sees the world.
 
 
-#### Task 2: Python programming
+### Task 2: Python programming
 
 1. Read this tutorial on [how to create a publisher in python](http://wiki.ros.org/ROS/Tutorials/WritingPublisherSubscriber%28python%29). Remember that we want to publish a `geometry_msgs/Twist` to `/mobile_base/commands/velocity`!
 1. To create a workspace and package and start spyder correctly, please have a look at [[First Turtlebot coding]]
