@@ -44,10 +44,10 @@ When booting up the Rasberry Pis will connect to the `Robot` Wireless network, w
 * open http://10.82.0.1/ in your browser (*again, `10.82.0.1` is only the example here, use your IP!*)
 * You will see the service directly available directly through this interface:
   <img src="index-rpi.png" width="50%" align="middle"/>
-  * `TMule Control`: Takes you a control panel to launch different services on the robot, required to start the ROS system you are using on the robot by the click of a button
-  * `Jupyter`: A full Python programming environment in your browser to directly program on the robots themselves.
+  * [`TMule Control`](#starting-the-hardware-drivers-tmule-control): Takes you a control panel to launch different services on the robot, required to start the ROS system you are using on the robot by the click of a button
+  * `Jupyter`: A full [Python Notebook programming environment](https://jupyter.org/) in your browser to directly program on the robots themselves.
   * you can ignore `VNC` and `blockly` for now.
-  * You can also download the VPN configuration to connect to the robot from any PC and use it in a distributed system
+  * You can also [download the VPN configuration to connect to the robot from any PC](connecting-via-vpn-from-pc)  and use it in a distributed system
 
 * To run a programme on your PC that executes commands on the robot, see [how to set-up your local environment](https://github.com/LCAS/teaching/wiki/Turtlebots#configuring-your-local-pc-environment-for-accessing-the-real-turtlebot). 
 
@@ -56,7 +56,8 @@ When booting up the Rasberry Pis will connect to the `Robot` Wireless network, w
 1. first start *ROS core* (and wait about 5 seconds for it to start)
 2. start *Turtlebot* drivers
 
-## Working on your local PC
+## Connecting via VPN from PC
+
 This uses ROS ability to communicate with a `roscore` on a different machine without needing an explicit ssh connection. All of this can therefore be done locally and you do not need to log in to the robot. But you have to set-up your working environment correctly as described blow.
 
 ### Configuring your local PC environment for accessing the real turtlebot
