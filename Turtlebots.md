@@ -53,7 +53,9 @@ When booting up the Rasberry Pis will connect to the `Robot` Wireless network, w
 ### Starting the hardware drivers (`TMule Control`):
 
 1. On the main page of your in your browser click on `TMule Control`:
-<img src="tmule.png" width="80%" align="middle"/>
+
+<img src="tmule.png" width="80%" align="middle">
+
 2. first click on "All Windows -> Check" to check what is already running
 3. start *roscore* (and wait about 10 seconds for it to start)
 4. start *turtlebot* drivers 
