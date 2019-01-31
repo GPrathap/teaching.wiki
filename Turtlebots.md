@@ -26,20 +26,28 @@ In addition, we have set up a simulation environment for development of your sof
 
     ![Main power button](power_button1.png)
 
-* Make sure the robot's RaspberryPi is booting up
+* Make sure the robot's RaspberryPi is powered and booting up
 
 ### Turtlebot shutdown and storage away
 
-__AFTER__ using the robot, make sure you
+__AFTER__ using the robot, make sure you to
 
 1. unplug the RaspberryPi
-1. Turn off the robot.
-1. Collect the charger(s) and store it with the robot
-1. Tell a demonstrator to re-collect the robot and store it for you.
+1. turn off the robot.
+1. collect the charger(s) and store it with the robot
+1. tell a demonstrator to re-collect the robot and store it for you.
 
-## Using your Turtlebot
+# Using your Turtlebot
 
-### Connecting to the robot
+When booting up the Rasberry Pis will connect to the `Robot` Wireless network, where each has been assigned a static IP address. Look up the robot's IP address (e.g. [here](https://docs.google.com/spreadsheets/d/e/2PACX-1vTfVDcI2Xwud7KN7wBpYEdFRzQcxuVWz6cW01zJrRe6InaBayX4VfgCsUzrAgGoyVPeJXlR7Hq5vmDy/pubhtml?gid=291043266&single=true)). In the following, the IP is assumed to be `10.82.0.1` 
+
+**(This is only an example, you need to look up the IP of your own robot and replace any occurence of `10.82.0.1` with your own robot's IP!)**
+
+## Connecting to the robot from your Browser
+
+* open http://10.82.0.1/ in your browser (*again, `10.82.0.1` is only the example here, use your IP!*)
+* You will see the service directly available directly through this interface
+* 
 
 * Find out the IP of your robot (from a demonstrator if you don't know yet)
 * open a browser and go to the ip of your robot, e.g. `http://8.8.8.8` (of course with you robot's ID). You know see the main menu allowing you to access the different services:
