@@ -45,7 +45,7 @@ When booting up the Rasberry Pis will connect to the `Robot` Wireless network, w
 * You will see the service directly available directly through this interface:
   <img src="index-rpi.png" width="50%" align="middle"/>
   * [`TMule Control`](#starting-the-hardware-drivers-tmule-control): Takes you a control panel to launch different services on the robot, required to start the ROS system you are using on the robot by the click of a button
-  * `Jupyter`: A full [Python Notebook programming environment](https://jupyter.org/) in your browser to directly program on the robots themselves.
+  * `Jupyter`: A full [Python Notebook programming environment](#programming-in-jupyter) in your browser to directly program on the robots themselves.
   * you can ignore `VNC` and `blockly` for now.
   * You can also [download the VPN configuration to connect to the robot from any PC](#connecting-via-vpn-from-pc)  and use it in a distributed system
 
@@ -57,10 +57,16 @@ On the main page of your in your browser click on `TMule Control`:
   <img src="tmule.png" width="80%" align="middle">
 
 1. first click on "All Windows -> Check" to check what is already running
-1. start *roscore* (and wait about 10 seconds for it to start)
-1. start *turtlebot* drivers 
+1. start *`roscore`* (and wait about 10 seconds for it to start)
+1. start *`turtlebot`* drivers
 
-## Connecting via VPN from PC
+If both `roscore` and `turtlebot` are green (you should here a short jingle from the robot when it connects), then your robot's ROS system with the robot drivers is ready to go!
+
+## Programming the Robot
+
+You have two options to program the robot. Either you [connect you desktop PC via a VPN connection](#connecting-via-vpn-from-pc), or you program directly in [Jupyter](#programming-in-jupyter)
+
+### Connecting via VPN from PC
 
 * To run a programme on your PC that executes commands on the robot, see [how to set-up your local environment](https://github.com/LCAS/teaching/wiki/Turtlebots#configuring-your-local-pc-environment-for-accessing-the-real-turtlebot). 
 
@@ -82,3 +88,4 @@ This uses ROS ability to communicate with a `roscore` on a different machine wit
  * `rostopic list` should now show you all the available topics on the robot.
  * should you ever "bump" your robot, you need to release the emergency break with this command: `rosservice call /reset_bumper_stop`
 
+### Programming in Jupyter
