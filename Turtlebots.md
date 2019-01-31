@@ -54,7 +54,7 @@ When booting up the Rasberry Pis will connect to the `Robot` Wireless network, w
 
 On the main page of your in your browser click on `TMule Control`:
 
-    <img src="tmule.png" width="80%" align="middle">
+  <img src="tmule.png" width="80%" align="middle">
 
 1. first click on "All Windows -> Check" to check what is already running
 1. start *roscore* (and wait about 10 seconds for it to start)
