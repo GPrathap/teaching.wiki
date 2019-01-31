@@ -47,16 +47,21 @@ When booting up the Rasberry Pis will connect to the `Robot` Wireless network, w
   * [`TMule Control`](#starting-the-hardware-drivers-tmule-control): Takes you a control panel to launch different services on the robot, required to start the ROS system you are using on the robot by the click of a button
   * `Jupyter`: A full [Python Notebook programming environment](https://jupyter.org/) in your browser to directly program on the robots themselves.
   * you can ignore `VNC` and `blockly` for now.
-  * You can also [download the VPN configuration to connect to the robot from any PC](connecting-via-vpn-from-pc)  and use it in a distributed system
+  * You can also [download the VPN configuration to connect to the robot from any PC](#connecting-via-vpn-from-pc)  and use it in a distributed system
 
-* To run a programme on your PC that executes commands on the robot, see [how to set-up your local environment](https://github.com/LCAS/teaching/wiki/Turtlebots#configuring-your-local-pc-environment-for-accessing-the-real-turtlebot). 
 
 ### Starting the hardware drivers (`TMule Control`):
 
-1. first start *ROS core* (and wait about 5 seconds for it to start)
-2. start *Turtlebot* drivers
+1. On the main page of your in your browser click on `TMule Control`:
+<img src="tmule.png" width="80%" align="middle"/>
+2. first click on "All Windows -> Check" to check what is already running
+3. start *roscore* (and wait about 10 seconds for it to start)
+4. start *turtlebot* drivers 
 
 ## Connecting via VPN from PC
+
+* To run a programme on your PC that executes commands on the robot, see [how to set-up your local environment](https://github.com/LCAS/teaching/wiki/Turtlebots#configuring-your-local-pc-environment-for-accessing-the-real-turtlebot). 
+
 
 This uses ROS ability to communicate with a `roscore` on a different machine without needing an explicit ssh connection. All of this can therefore be done locally and you do not need to log in to the robot. But you have to set-up your working environment correctly as described blow.
 
