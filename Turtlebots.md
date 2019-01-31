@@ -5,27 +5,23 @@ Any practical exercises and assessments in this module are based on the [TurtleB
 
 
 <img align="left" src="turtlebot_2_lg.png" width="200"></img>
-Rather than having a netbook as indicated in the figure, our robots feature a more powerful [INTEL NUC](http://www.intel.co.uk/content/www/uk/en/nuc/nuc-kit-d54250wykh.html) embedded PC with an i5 processor. 
+Rather than having a netbook as indicated in the figure, our robots feature a RaspBerry Pi B3+ to run ROS nodes and the drivers. 
 
-The School of Computer Science has about 16 of such robots available for teaching.
-
-In addition, we have set up a simulation environment for development of your software. All software is based on the [Robot Operating System (ROS)](http://www.ros.org/), a distributed, robot-focused, middleware and development environment used by thousands of robot developers world-wide.
+In addition, we have set up a simulation environment for the development of your software. All software is based on the [Robot Operating System (ROS)](http://www.ros.org/), a distributed, robot-focused, middleware and development environment used by thousands of robot developers world-wide.
 
 
 ## Handling your Turtlebot
 
 * These robots are expensive devices, please handle with extra care!
- * No turtlebot should ever be put on a table
+ * No turtlebot should ever be put on a table!
  * No drink or food around the robots
  * If the robot breaks, we will not be able to guarantee you access to a replacement for the rest of the term
 
 ### Turtlebot start-up
+<img align="left" src="power_button1.png" width="30%"></img>
 * You will be assigned a robot which you have to share with another student in the other workshop. You will therefore virtually have your own robot but please be aware that someone else is working on it as well. **So make regular backups of your code, or, better, put it on https://github.com or the likes!**
 * The robot comes with one or two chargers (depending on the type of battery). Please always keep it plugged in when you are *not* using it. This is essential as fellow students wanting to use the robot after your depend on the robot being suitably charged when it's their turn.
 * Switch the main power button to __ON__
-
-    ![Main power button](power_button1.png)
-
 * Make sure the robot's RaspberryPi is powered and booting up
 
 ### Turtlebot shutdown and storage away
@@ -47,7 +43,7 @@ When booting up the Rasberry Pis will connect to the `Robot` Wireless network, w
 
 * open http://10.82.0.1/ in your browser (*again, `10.82.0.1` is only the example here, use your IP!*)
 * You will see the service directly available directly through this interface
-* 
+
 
 * Find out the IP of your robot (from a demonstrator if you don't know yet)
 * open a browser and go to the ip of your robot, e.g. `http://8.8.8.8` (of course with you robot's ID). You know see the main menu allowing you to access the different services:
