@@ -4,7 +4,7 @@
 Any practical exercises and assessments in this module are based on the [TurtleBot2](http://www.turtlebot.com/), a [Kuboki mobile robot base](http://kobuki.yujinrobot.com/home-en) equipped with a Microsoft Kinect for 3D perception.
 
 
-<img align="left" src="turtlebot_2_lg.png" width="200"></img>
+<img align="right" src="turtlebot_2_lg.png" width="20%"></img>
 Rather than having a netbook as indicated in the figure, our robots feature a RaspBerry Pi B3+ to run ROS nodes and the drivers. 
 
 In addition, we have set up a simulation environment for the development of your software. All software is based on the [Robot Operating System (ROS)](http://www.ros.org/), a distributed, robot-focused, middleware and development environment used by thousands of robot developers world-wide.
@@ -18,7 +18,7 @@ In addition, we have set up a simulation environment for the development of your
  * If the robot breaks, we will not be able to guarantee you access to a replacement for the rest of the term
 
 ### Turtlebot start-up
-<img align="left" src="power_button1.png" width="30%"></img>
+<img align="right" src="power_button1.png" width="20%"></img>
 * You will be assigned a robot which you have to share with another student in the other workshop. You will therefore virtually have your own robot but please be aware that someone else is working on it as well. **So make regular backups of your code, or, better, put it on https://github.com or the likes!**
 * The robot comes with one or two chargers (depending on the type of battery). Please always keep it plugged in when you are *not* using it. This is essential as fellow students wanting to use the robot after your depend on the robot being suitably charged when it's their turn.
 * Switch the main power button to __ON__
