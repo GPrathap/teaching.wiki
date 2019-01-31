@@ -72,7 +72,7 @@ To run a program on your PC that interacts with the robot, read this section.
 
 This uses ROS ability to communicate with a `roscore` on a different machine (it is a distributed system). If you have already started `roscore` and `turtlebot` in the `TMule Control` then you have a ROS system already running on the robot. All needed now is to connect your PC to that `roscore` and communicate with other ROS nodes through the wireless network. As mentioned, ROS requires a fully connected network (i.e. no firewall in between your PC and the robot). To ensure this, you will be using a [VPN](https://en.wikipedia.org/wiki/Virtual_private_network), that you need to configure and start first on your local PC. 
 
-#### Getting the VPN setup
+#### Getting the VPN setup up and running
 1. On the main web page of your robot there is a link labelled "*Download VPN client config*". Click on it and store the file `rpi.ovpn` on your computer (e.g. on the `Downloads/` folder).
 2. Edit the file, e.g. by running `gedit ~/Downloads/rpi.ovpn`, find the line looking like this:
 
@@ -80,19 +80,23 @@ This uses ROS ability to communicate with a `roscore` on a different machine (it
     remote VPN_SERVER_ADDRESS 1194
     ```
     replace the existing IP address in that file with the one of your robot (something like `10.82.0.1`, see above). Then save and close the file
-3. in one terminal tab run the actual VPN client: `sudo openvpn ~/Downloads/rpi.ovpn` (or whatever the path is to your config file). Keep this client running as long as you want to talk to your robot. The VPN has now assigned you another local IP address, and you can now reach the robot itself also via the IP address `192.168.2.1`. It is this address we will use
+3. in one terminal tab run the actual VPN client: `sudo openvpn ~/Downloads/rpi.ovpn` (or whatever the path is to your config file). Keep this client running as long as you want to talk to your robot. The VPN has now assigned you another local IP address, and you can now reach the robot itself also via the IP address `192.168.2.1`. It is this address we will use to communicate via ROS.
 
-* In order to be able to talk to ROS components on your turtlebot, download the [`ros-network.sh`](https://gist.github.com/marc-hanheide/1ac6d9dfd6e89d4f6126) script
-   ```
-   wget https://gist.githubusercontent.com/marc-hanheide/1ac6d9dfd6e89d4f6126/raw/45028eb2a212c432e470b17a4c3998af6f13b09b/ros-network.sh -P ~/
-   ```
-  and run
-  ```
-  source ~/ros-network.sh <robot IP>
-  ```
+#### Configuring the ROS system on your PC to talk to the robot
+Now that the VPN is running (you must leave it running to talk to the robot!), you can connect now use ROS on your PC to access the resources and nodes on the robot via this network (distributed system). For this to work, a few environment variables need to be set so that ROS knows which robot to talk to. Remember, through the VPN, our robot has the address `192.168.2.1`, so we need to tell ROS to use the `roscore` on the robot, not the local one.
 
-  with `<robot IP>` being the IP of your turtlebot. __Note:__ This needs to be run in every terminal you want to start components that talk to your real robot.
- * `rostopic list` should now show you all the available topics on the robot.
- * should you ever "bump" your robot, you need to release the emergency break with this command: `rosservice call /reset_bumper_stop`
+
+1. In order to be able to talk to ROS components on your turtlebot, download the [`ros-network.sh`](https://raw.githubusercontent.com/marc-hanheide/network-scripts/master/ros-network.sh) script. Here below is a one-liner to download this into the home directory. This is of course only need if the file `ros-network.sh` isn't already there. If it is *not*, run this:
+   ```
+   wget https://raw.githubusercontent.com/marc-hanheide/network-scripts/master/ros-network.sh -P ~/
+   ```
+1. Now *in every terminal* (this configuration is per terminal window/tab!) you want ROS to talk to the actual robot, run 
+   ```
+   source ~/ros-network.sh 192.168.2.1
+   ```
+  __Important Reminder:__ This needs to be run in every terminal you want to start components that talk to your real robot.
+1. `rostopic list` should now show you all the available topics on the real robot.
+1. you can now run `roslaunch turtlebot_rviz_launchers view_robot.launch` and see the actual live data from the robot. Have a go.
+1. You can now also start spyder in the terminal you have configure with `ros-network`, and any Python code you run in it will actually talk to the robot.
 
 ### Programming in Jupyter
