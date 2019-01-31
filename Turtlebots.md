@@ -100,3 +100,10 @@ Now that the VPN is running (you must leave it running to talk to the robot!), y
 1. You can now also start spyder in the terminal you have configure with `ros-network`, and any Python code you run in it will actually talk to the robot.
 
 ### Programming in Jupyter
+
+Jupyter is an integrated Environment for the development in so-called Python Notebooks. An example notebook you can see at https://github.com/LCAS/rpi_jupyter/blob/master/publisher.ipynb. And some are also available on the robot's themselves. Through jupyter you can very easily try out Python code on the robot or even through a local terminal.
+You can reach the Jupyter server on the robot from the main web page of you robot in your browser (see above).
+
+#### Using the terminal in Jupyter to issue ROS commands
+
+<img src="jupyter-menu-terminal.png" align="left" width="40%">
