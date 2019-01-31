@@ -23,7 +23,7 @@ Recordings of the relevant parts of the lecture are on Blackboard in the Panopto
 ### Your Real Robot (handling and programming)
 
 1. Get your turtlebot from the demonstrators!
-1. Read (all team members, please!) [[Turtlebots]] and particularly familiarise yourself with the [handling of the robots](Turtlebots#handling-your-turtlebot)!
+1. Read [[Turtlebots]] and particularly familiarise yourself with the [handling of the robots](Turtlebots#handling-your-turtlebot) (anyone who is going to touch the real robot, please)!
 1. In this workshop, we will be connecting to the turtlebots from our own desktop machines via the wireless network. Your turtlebots have an IP address assigned which you will be using to talk to them through ROS. So, find out the IP address of your robot after booting it up and try to [connect to it in your browser](Turtlebots#connecting-to-the-robot-from-your-browser).
 1. Start the main drivers of the robot as described in [here](Turtlebots#starting-the-hardware-drivers-tmule-control).
 1. You have two options to run code and commands on the robot, make sure you read about these [two options](Turtlebots#programming-the-robot). 
