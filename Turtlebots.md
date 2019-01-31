@@ -106,4 +106,6 @@ You can reach the Jupyter server on the robot from the main web page of you robo
 
 #### Using the terminal in Jupyter to issue ROS commands
 
-<img src="jupyter-menu-terminal.png" align="left" width="40%">
+<img src="jupyter-menu-terminal.png" align="left" width="25%">
+Once you are in Jupyter you can open a new terminal in your browser, running locally on the robot. This is a full terminal, just like you have on your computer, so you can run commands like `rostopic`, `rosnode`, etc. Try it out!
+
