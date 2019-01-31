@@ -64,16 +64,23 @@ If both `roscore` and `turtlebot` are green (you should here a short jingle from
 
 ## Programming the Robot
 
-You have two options to program the robot. Either you [connect you desktop PC via a VPN connection](#connecting-via-vpn-from-pc), or you program directly in [Jupyter](#programming-in-jupyter)
+You have two options to program the robot. Either you [connect you desktop PC via a VPN connection](#connecting-via-vpn-from-pc), or you program directly in [Jupyter](#programming-in-jupyter). Using you desktop PC gives you more flexibility and also allows you to use `rviz` and other visualisation comfortable, while the Jupyter solution may work better if the WiFi quality is not good enough to stream data to your PC.
 
 ### Connecting via VPN from PC
 
-* To run a programme on your PC that executes commands on the robot, see [how to set-up your local environment](https://github.com/LCAS/teaching/wiki/Turtlebots#configuring-your-local-pc-environment-for-accessing-the-real-turtlebot). 
+To run a program on your PC that interacts with the robot, read this section.
 
+This uses ROS ability to communicate with a `roscore` on a different machine (it is a distributed system). If you have already started `roscore` and `turtlebot` in the `TMule Control` then you have a ROS system already running on the robot. All needed now is to connect your PC to that `roscore` and communicate with other ROS nodes through the wireless network. As mentioned, ROS requires a fully connected network (i.e. no firewall in between your PC and the robot). To ensure this, you will be using a [VPN](https://en.wikipedia.org/wiki/Virtual_private_network), that you need to configure and start first on your local PC. 
 
-This uses ROS ability to communicate with a `roscore` on a different machine without needing an explicit ssh connection. All of this can therefore be done locally and you do not need to log in to the robot. But you have to set-up your working environment correctly as described blow.
+#### Getting the VPN setup
+1. On the main web page of your robot there is a link labelled "*Download VPN client config*". Click on it and store the file `rpi.ovpn` on your computer (e.g. on the `Downloads/` folder).
+2. Edit the file, e.g. by running `gedit ~/Downloads/rpi.ovpn`, find the line looking like this:
 
-### Configuring your local PC environment for accessing the real turtlebot
+    ```
+    remote VPN_SERVER_ADDRESS 1194
+    ```
+    replace the existing IP address in that file with the one of your robot (something like `10.82.0.1`, see above). Then save and close the file
+3. in one terminal tab run the actual VPN client: `sudo openvpn ~/Downloads/rpi.ovpn` (or whatever the path is to your config file). Keep this client running as long as you want to talk to your robot. The VPN has now assigned you another local IP address, and you can now reach the robot itself also via the IP address `192.168.2.1`. It is this address we will use
 
 * In order to be able to talk to ROS components on your turtlebot, download the [`ros-network.sh`](https://gist.github.com/marc-hanheide/1ac6d9dfd6e89d4f6126) script
    ```
