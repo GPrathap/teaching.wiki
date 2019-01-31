@@ -1,4 +1,13 @@
 # Week 2: First steps with ROS Programming
+  * [Preparation](#preparation)
+     * [Your Real Robot (handling and programming)](#your-real-robot-handling-and-programming)
+     * [On the simulated robot (gazebo)](#on-the-simulated-robot-gazebo)
+  * [Mini Tasks of week 2:](#mini-tasks-of-week-2)
+     * [Task 1: Make your robot move using the command line <em>(both, in simulation and real robot, see above)</em>:](#task-1-make-your-robot-move-using-the-command-line-both-in-simulation-and-real-robot-see-above)
+     * [Task 2: Python programming](#task-2-python-programming)
+  * [Summarised Assessment requirements for Minitask Week 2:](#summarised-assessment-requirements-for-minitask-week-2)
+  * [Background that may help you](#background-that-may-help-you)
+
 
 *Today, your team will also be starting with the real robot, in addition to the simulation. To work with the real robot, please follow the following steps. While you are waiting to get your robot, make sure to work in simulation as detailed below.*
 
