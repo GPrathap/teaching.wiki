@@ -109,3 +109,11 @@ You can reach the Jupyter server on the robot from the main web page of you robo
 <img src="jupyter-menu-terminal.png" align="left" width="25%">
 Once you are in Jupyter you can open a new terminal in your browser, running locally on the robot. This is a full terminal, just like you have on your computer, so you can run commands like `rostopic`, `rosnode`, etc. Try it out!
 
+#### Running Python Code in Jupyter
+
+<img src="jupyter-menu-python.png" align="left" width="25%">
+As the default version of Python in ROS Kinetic is still "2", you can open a new interactive Python notebook ("Python 2"). In this "*ipynb*" you can then run any Python code (and even include documentation in between actual code fragments, hence Python notebook). 
+
+One **important practicality**: ROS only allows a process to be initialised once. Interactive Python runs will therefore register itself once as a ROS client, and running things like `rospy.init_node` again in the same session are doomed to fail. So, before you run code in Jupyter that reinitialises a connection to ROS, make sure to "Restart Kernel and clear all Outputs...", this starts a new Python process and your code runs on a clean slate.
+
+Hack away!
