@@ -100,7 +100,7 @@ This uses ROS ability to communicate with a `roscore` on a different machine (it
 Now that the VPN is running (you must leave it running to talk to the robot!), you can connect now use ROS on your PC to access the resources and nodes on the robot via this network (distributed system). For this to work, a few environment variables need to be set so that ROS knows which robot to talk to. Remember, through the VPN, our robot has the address `192.168.2.1`, so we need to tell ROS to use the `roscore` on the robot, not the local one.
 
 
-1. In order to be able to talk to ROS components on your turtlebot, download the [`ros-network.sh`](https://raw.githubusercontent.com/marc-hanheide/network-scripts/master/ros-network.sh) script. Here below is a one-liner to download this into the home directory. This is of course only need if the file `ros-network.sh` isn't already there. If it is *not*, run this:
+1. In order to set the correct environment variables easily, download the [`ros-network.sh`](https://raw.githubusercontent.com/marc-hanheide/network-scripts/master/ros-network.sh) script. Here below is a one-liner to download this into the home directory. This is of course only need if the file `ros-network.sh` isn't already there. If it is *not*, run this:
    ```
    wget https://raw.githubusercontent.com/marc-hanheide/network-scripts/master/ros-network.sh -P ~/
    ```
