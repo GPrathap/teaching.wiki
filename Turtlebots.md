@@ -42,11 +42,8 @@ When booting up the Rasberry Pis will connect to the `Robot` Wireless network, w
 ## Connecting to the robot from your Browser
 
 * open http://10.82.0.1/ in your browser (*again, `10.82.0.1` is only the example here, use your IP!*)
-* You will see the service directly available directly through this interface
-
-
-* Find out the IP of your robot (from a demonstrator if you don't know yet)
-* open a browser and go to the ip of your robot, e.g. `http://8.8.8.8` (of course with you robot's ID). You know see the main menu allowing you to access the different services:
+* You will see the service directly available directly through this interface:
+    ![index.html](index-rpi.png)
   * `TMule Control`: Takes you a control panel to launch different services on the robot, required to start the ROS system you are using on the robot by the click of a button
   * `Jupyter`: A full Python programming environment in your browser to directly program on the robots themselves.
   * you can ignore `VNC` and `blockly` for now.
