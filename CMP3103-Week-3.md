@@ -2,7 +2,7 @@
 
 In the lecture, you have been introduced to ways to conduct image processing in Python using [OpenCV](http://www.opencv.org/). In this workshop, you shall learn how to 
 
-1. retrieve images from ROS topics (both simulator and optionally from the real robot)
+1. retrieve images from ROS topics (both simulator and optionally from the real robot, read [[Turtlebots]] again to recall how to do this)
 1. convert images into the OpenCV format
 1. perform image processing operations on the image
 1. (optionally) command the robot based on your image processing output
