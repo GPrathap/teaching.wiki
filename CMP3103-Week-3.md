@@ -1,3 +1,5 @@
+**Make sure you keep all your code you develop in the workshops and also note down any commands you used (create a `README.md` file for your notes). Maybe, a good idea is to actually keep all this in your own https://github.com repository (even share within your group). You will need this again as you go along in this module.**
+
 In the lecture, you have been introduced to ways to conduct image processing in Python using [OpenCV](http://www.opencv.org/). In this workshop, you shall learn how to 
 
 1. retrieve images from ROS topics (both simulator and optionally from the real robot)
