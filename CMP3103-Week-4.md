@@ -9,11 +9,17 @@ Besides the following task, make sure you have caught up with all the previous t
   1. Take the input from the topic above and use it as the angular velocity (in rad/s) of the left wheel of your robot to then compute a `geometry_msgs/Twist` message to be published on `/cmd_vel`. Assume that the velocity of the right wheel is ω=0.0.
   1. adjust the [`robot_radius`](https://github.com/LCAS/teaching/blob/kinetic/cmp3103m-code-fragments/kinematics_diffdrive.py#L5) and [`wheel_radius`](https://github.com/LCAS/teaching/blob/kinetic/cmp3103m-code-fragments/kinematics_diffdrive.py#L4) in our code to the correct values.
   1. Which behaviour of your robot do you expect when you run `rostopic pub /wheel_vel_left std_msgs/Float32 "data: 1.0" -r 10` while your implemented node is running? Does your robot behave as expected?
-1. In the labc simulation (`roslaunch uol_turtlebot_simulator labc.launch`), write a little bit of Python code (extending on your last week's work of finding the box via colour slicing) to drive towards the object. Take the line [follower robot implementation](https://github.com/osrf/rosbook/blob/master/followbot/follower_p.py) of a proportional line following controller as a guide here. All you need to do is to control the robot's angular velocity according to the position of the detected box. So, your robot's task is to chase the other robot's green box. You are allowed to bump into it, but you may already think about how to stop about 1m away from the box and *not* bump into it.
+1. We shall now also move towards the assignment, so your first job here is to first launch a "training environment" (which you will use to develop in for your individual coursework): `roslaunch uol_turtlebot_simulator object-search-training.launch`. Then:
+  * Write a little bit of Python code (extending on your last week's work of finding objects via colour slicing) to drive towards *one* of the coloured cylinders. You may, in addition to your own solution from last week, take the line [follower robot implementation](https://github.com/marc-hanheide/ros_book_sample_code/blob/master/chapter12/src/follower_p.py) of a proportional line-following controller as a guide here.
+  * All you need to do is to control the robot's angular velocity according to the position of the detected box. So, your robot's task is to chase after one specific colour. 
+  * You are allowed to bump into it, but you may already think about how to stop about 1m away from the box and *not* bump into it.
+  * You only have to get this to work in simulation, but you *may* also implement colour chasing behaviour on the real robot!
 
-**Make sure to show your work to a demonstrator (in simulation and the real robot to get full marks)! To be ticked off this week, you need to show**
+**Make sure to show your work to a demonstrator! To be ticked off this week, you need to show**
 
 1. **Python code working to send velocities on the `/wheel_left_vel` and have the robot only moving its left wheel using the forward kinematics model, and**
-2. **your implementation of a simple box chasing behaviour as outlined above**
+2. **your implementation of a simple colour chasing behaviour as outlined above**
 
-*Remarks:* You can still show your achievements for week B3 this week to get full marks. Likewise, you can show this week's work also next week to still get full marks. You have missed the opportunity to get full marks for the tasks of weeks B1 and B2 now, but you can still get 50% if you show it now.
+*Remarks:* 
+* You can still show your achievements for week B3 this week to get full marks (including on the real robot!). Likewise, you can show this week's work also next week to still get full marks. You have missed the opportunity to get full marks for the tasks of weeks B1 and B2 now, but you can still get 50% if you show it now.
+* Make sure to work as a group, possibly having different members initially working on different sub-tasks and then bringing them back together!
