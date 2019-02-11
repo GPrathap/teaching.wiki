@@ -22,6 +22,7 @@ Besides the following task, make sure you have caught up with all the previous t
 1. **Python code working to send velocities on the `/wheel_left_vel` and have the robot only moving its left wheel using the forward kinematics model, and**
 2. **your implementation of a simple colour chasing behaviour as outlined above**
 
-*Remarks:* 
+## Remarks
+* This is the last of the mini tasks, so make sure you complete this in your group and you really fully understand what the code you produced as a group does. From now on, you will be working towards your individual assignment. Make sure you read the assessment brief again and ask anything unclear as soon as possible.
 * You can still show your achievements for week B3 this week to get full marks (including on the real robot!). Likewise, you can show this week's work also next week to still get full marks. You have missed the opportunity to get full marks for the tasks of weeks B1 and B2 now, but you can still get 50% if you show it now.
 * Make sure to work as a group, possibly having different members initially working on different sub-tasks and then bringing them back together!
