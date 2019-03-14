@@ -11,7 +11,7 @@ sudo apt-get upgrade
 sudo apt-get install ros-kinetic-uol-cmp3103m 
 ```
 
-Should the above fail, it may be because your computer has some conflicting packages install. Usually, this is resolved by running `sudo apt-get purge "*gazebo*"` first, before you re-do the last step above).
+Should the above fail, it may be because your computer has some conflicting packages installed. Usually, this is resolved by running `sudo apt-get purge "*gazebo*"` first, before you re-do the last step above).
 
 ## Installation on a new machine (e.g. at home)
 
