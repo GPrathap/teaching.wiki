@@ -19,3 +19,4 @@ To install the required software packages on a fresh installation (e.g. at home)
 The easiest is to use the automatic installer as follows:
 1. `sudo apt-get update && sudo apt-get install curl` (curl is required for the next step)
 2. `curl https://raw.githubusercontent.com/LCAS/rosdistro/master/lcas-rosdistro-setup.sh | bash -` (should install everything required)
+3. `sudo apt-get install ros-kinetic-uol-cmp3103m` 
