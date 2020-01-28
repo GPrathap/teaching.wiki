@@ -13,7 +13,7 @@ This week, we'll mostly look at simulation and setting up our computers and work
     in your terminal after you logged in.
 1. _(for Linux newbies:)_ get used to work with the terminal in Linux: a good starting point is [the official tutorial for beginners](https://help.ubuntu.com/community/UsingTheTerminal). _Please skip the bit about adding a new user._
 
-1. try the simulation following this [[first turtlebot tutorial]]1. get some very basic ROS commands going: read tutorials 1-6 from [the official ROS tutorials](http://wiki.ros.org/ROS/Tutorials) are a good starting point. (BTW, You are using ROS *Kinetic*). Focus on tutorial 5 and 6 (`rosnode` and `rostopic` commands)
+1. try the simulation following this [[first turtlebot tutorial]]. get some very basic ROS commands going: read tutorials 1-6 from [the official ROS tutorials](http://wiki.ros.org/ROS/Tutorials) are a good starting point. (BTW, You are using ROS *Kinetic*). Focus on tutorial 5 and 6 (`rosnode` and `rostopic` commands)
   1. find out about two ROS commands, namely `rostopic` and `rosnode`. Find out what *topics* exist when you have the simulation up and running, and also how many ROS components are running on your system
   1. What do you think how you could read the odometry from your robot? Find a way to print the odometry of the simulated robot on the screen
     
