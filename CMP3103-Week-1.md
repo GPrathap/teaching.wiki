@@ -23,7 +23,7 @@ This week, we'll mostly look at simulation and setting up our computers and work
 
 1. *Optional:* How do you think you could command the robot to move using the topics.
 1. *Optional:* Generate a maze and navigate to the green square with the keyboard tele-operation.
-1. *Optional:* familiarise yourself with the programming environment [Spyder](https://pythonhosted.org/spyder/).
+1. *Optional:* familiarise yourself with the programming environment [Microsoft Visual Studio Code (VSCode)](https://code.visualstudio.com/), which we recommend for programming in ROS and Python. You are free to use another favourite IDE, e.g. [Spyder](https://pythonhosted.org/spyder/), if you prefer, but you must always make sure to use Python 2.7 (not 3.x) when running code (for now, Python 2.x is being phased out).
 1. *Optional:* Explore the [module's GitHub repository](https://github.com/LCAS/teaching) to better understand the structure of the implementation. Focus on the `uol_turtlebot_simulator` package.
 
 
