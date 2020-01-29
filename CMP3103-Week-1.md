@@ -6,11 +6,11 @@ This week, we'll mostly look at simulation and setting up our computers and work
     * `[Ctrl-C]` will stop a currently running command
     * `[Tab]` is very useful to auto-complete a command
     * `[Up]` and `[Down]` allow you to browse the history of previously typed commands
-1. make sure all the software is installed according to [[Robotics Computer Setup]], **NOTE:** The Lab computers are installed with the correct software, but it may be outdated. You should definitely run the command 
+1. make sure all the software is installed according to [[Robotics Computer Setup]], **NOTE:** The Lab computers are installed with the correct software repositories enabled, but your specific computer may be missing the correct packages or they may be outdated. You should definitely run the command 
     ```
     sudo apt-get update && sudo apt-get upgrade && sudo apt-get install ros-kinetic-uol-cmp3103m
     ```
-    in your terminal after you logged in.
+    in your terminal after you logged in every time you use a computer to ensure you have the most recent version. It is recommended you then close the terminal and open a new one to also make sure all environment variables are correctly set.
 1. _(for Linux newbies:)_ get used to work with the terminal in Linux: a good starting point is [the official tutorial for beginners](https://help.ubuntu.com/community/UsingTheTerminal). _Please skip the bit about adding a new user._
 
 1. try the simulation following this [[first turtlebot tutorial]]. get some very basic ROS commands going: read tutorials 1-6 from [the official ROS tutorials](http://wiki.ros.org/ROS/Tutorials) are a good starting point. (BTW, You are using ROS *Kinetic*). Focus on tutorial 5 and 6 (`rosnode` and `rostopic` commands)
