@@ -20,6 +20,7 @@ This week, we'll mostly look at simulation and setting up our computers and work
 **When you have the simulation up and running, your robot is moving, and you have figured out what the two commands do and how they work, and you see the odometry on your screen and can explain what you are seeing, get a demonstrator to record your achievement for today.**
 
 1. *Optional:* How do you think you could command the robot to move using the topics.
-1. *Optional:* familiarise yourself with the programming environment [Spyder](https://pythonhosted.org/spyder/)
+1. *Optional:* Generate a maze and navigate to the green square with the keyboard tele-operation.
+1. *Optional:* familiarise yourself with the programming environment [Spyder](https://pythonhosted.org/spyder/).
 
 
