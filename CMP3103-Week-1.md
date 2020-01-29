@@ -22,5 +22,6 @@ This week, we'll mostly look at simulation and setting up our computers and work
 1. *Optional:* How do you think you could command the robot to move using the topics.
 1. *Optional:* Generate a maze and navigate to the green square with the keyboard tele-operation.
 1. *Optional:* familiarise yourself with the programming environment [Spyder](https://pythonhosted.org/spyder/).
+1. *Optional:* Explore the [module's GitHub repository](https://github.com/LCAS/teaching) to better understand the structure of the implementation. Focus on the `uol_turtlebot_simulator` package.
 
 
