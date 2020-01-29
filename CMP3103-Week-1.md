@@ -13,9 +13,9 @@ This week, we'll mostly look at simulation and setting up our computers and work
     in your terminal after you logged in every time you use a computer to ensure you have the most recent version. It is recommended you then close the terminal and open a new one to also make sure all environment variables are correctly set.
 1. _(for Linux newbies:)_ get used to work with the terminal in Linux: a good starting point is [the official tutorial for beginners](https://help.ubuntu.com/community/UsingTheTerminal). _Please skip the bit about adding a new user._
 
-1. try the simulation following this [[first turtlebot tutorial]]. get some very basic ROS commands going: read tutorials 1-6 from [the official ROS tutorials](http://wiki.ros.org/ROS/Tutorials) are a good starting point. (BTW, You are using ROS *Kinetic*). Focus on tutorial 5 and 6 (`rosnode` and `rostopic` commands)
+1. Try our simulation following this [[first turtlebot tutorial]]. Get some very basic ROS commands going: read tutorials 1-6 ("_1.1 Beginner Level_") from [the official ROS tutorials](http://wiki.ros.org/ROS/Tutorials) are a good starting point. (BTW, You are using ROS *Kinetic*). First, focus on tutorial 5 and 6 (`rosnode` and `rostopic` commands)
   1. find out about two ROS commands, namely `rostopic` and `rosnode`. Find out what *topics* exist when you have the simulation up and running, and also how many ROS components are running on your system
-  1. What do you think how you could read the odometry from your robot? Find a way to print the odometry of the simulated robot on the screen
+  1. What do you think about how you could read the odometry from your robot? Find a way to print the odometry of the simulated robot on the screen when moving it around.
     
 **When you have the simulation up and running, your robot is moving, and you have figured out what the two commands do and how they work, and you see the odometry on your screen and can explain what you are seeing, get a demonstrator to record your achievement for today.**
 
