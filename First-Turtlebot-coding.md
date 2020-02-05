@@ -31,10 +31,10 @@ If you are not working on the robot you do need a `roscore` running on your mach
   roscore
   ```
 
-Everything will be done in python and spyder. To ensure that spyder knows about ROS, please do not start it from the icon in the short cut panel but from a terminal:
+Everything will be done in python and [VS Code](https://code.visualstudio.com/). To ensure that VS Code knows about ROS, please do not start it from the icon in the short cut panel but from a terminal:
 ```
 source ~/catkin_ws/devel/setup.bash
-spyder
+code
 ```
 * Create a new file `Ctrl + N` and save it `Ctrl + S` in `catkin_ws/src/commanding_velocity/scripts` as `command_velocity.py`
 * Make the script executable: `chmod a+x ~/catkin_ws/src/commanding_velocity/scripts/command_velocity.py` _only has to be done once_
