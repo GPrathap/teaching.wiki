@@ -49,7 +49,7 @@ __AFTER__ using the robot, make sure you to
 
 # Using your Turtlebot
 
-When booting up the Rasberry Pis will connect to the `Robot` Wireless network, where each has been assigned a static IP address. Look up the robot's IP address (e.g. [here](https://docs.google.com/spreadsheets/d/e/2PACX-1vTfVDcI2Xwud7KN7wBpYEdFRzQcxuVWz6cW01zJrRe6InaBayX4VfgCsUzrAgGoyVPeJXlR7Hq5vmDy/pubhtml?gid=291043266&single=true)). In the following, the IP is assumed to be `10.82.0.1` 
+When booting up the Rasberry Pis will connect to the `Robot` Wireless network, where each has been assigned a static IP address. Look up the robot's IP address (e.g. [in this table](https://docs.google.com/spreadsheets/d/e/2PACX-1vTfVDcI2Xwud7KN7wBpYEdFRzQcxuVWz6cW01zJrRe6InaBayX4VfgCsUzrAgGoyVPeJXlR7Hq5vmDy/pubhtml?gid=291043266&single=true) or this [website listing robots currently connected](https://lcas.lincoln.ac.uk/hosttrack/)). In the following, the IP is assumed to be `10.82.0.1` (your real IP will likely be different in the last segment, e.g. something like `10.82.0.90`).
 
 **(This is only an example, you need to look up the IP of your own robot and replace any occurence of `10.82.0.1` with your own robot's IP!)**
 
@@ -71,7 +71,7 @@ On the main page of your in your browser click on `TMule Control`:
   <img src="tmule.png" width="80%" align="middle">
 
 1. first click on "All Windows -> Check" to check what is already running
-1. start *`roscore`* (and wait about 10 seconds for it to start)
+1. start *`roscore`* (and wait about 20(!) seconds for it to start)
 1. start *`turtlebot`* drivers
 
 If both `roscore` and `turtlebot` are green (you should here a short jingle from the robot when it connects), then your robot's ROS system with the robot drivers is ready to go!
