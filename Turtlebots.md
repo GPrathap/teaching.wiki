@@ -36,7 +36,7 @@ In addition, we have set up a simulation environment for the development of your
 * You will be assigned a robot which you have to share with another student in the other workshop. You will therefore virtually have your own robot but please be aware that someone else is working on it as well. **So make regular backups of your code, or, better, put it on https://github.com or the likes!**
 * The robot comes with one or two chargers (depending on the type of battery). Please always keep it plugged in when you are *not* using it. This is essential as fellow students wanting to use the robot after your depend on the robot being suitably charged when it's their turn.
 * Switch the main power button to __ON__
-* Make sure the robot's RaspberryPi is powered and booting up
+* Make sure the robot's RaspberryPi is powered and booting up, it should connect to the network. When it is connected you should see it listed in https://lcas.lincoln.ac.uk/hosttrack/.
 
 ### Turtlebot shutdown and storage away
 
@@ -60,7 +60,7 @@ When booting up the Rasberry Pis will connect to the `Robot` Wireless network, w
   <img src="index-rpi.png" width="50%" align="middle"/>
   * [`TMule Control`](#starting-the-hardware-drivers-tmule-control): Takes you a control panel to launch different services on the robot, required to start the ROS system you are using on the robot by the click of a button
   * `Jupyter`: A full [Python Notebook programming environment](#programming-in-jupyter) in your browser to directly program on the robots themselves.
-  * you can ignore `VNC` and `blockly` for now.
+  * you can ignore `VNC`, `blockly`, and `update`, they are of no use in this module.
   * You can also [download the VPN configuration to connect to the robot from any PC](#connecting-via-vpn-from-pc)  and use it in a distributed system
 
 
@@ -70,7 +70,7 @@ On the main page of your in your browser click on `TMule Control`:
 
   <img src="tmule.png" width="80%" align="middle">
 
-1. first click on "All Windows -> Check" to check what is already running
+1. first click on "All Windows -> Check" to check what is already running (they'll show up as green)
 1. start *`roscore`* (and wait about 20(!) seconds for it to start)
 1. start *`turtlebot`* drivers
 
@@ -78,56 +78,57 @@ If both `roscore` and `turtlebot` are green (you should here a short jingle from
 
 ## Programming the Robot
 
-You have two options to program the robot. Either you [connect you desktop PC via a VPN connection](#connecting-via-vpn-from-pc), or you program directly in [Jupyter](#programming-in-jupyter). Using you desktop PC gives you more flexibility and also allows you to use `rviz` and other visualisation comfortable, while the Jupyter solution may work better if the WiFi quality is not good enough to stream data to your PC.
-
-### Connecting via VPN from PC
-
-To run a program on your PC that interacts with the robot, read this section.
-
-This uses ROS ability to communicate with a `roscore` on a different machine (it is a distributed system). If you have already started `roscore` and `turtlebot` in the `TMule Control` then you have a ROS system already running on the robot. All needed now is to connect your PC to that `roscore` and communicate with other ROS nodes through the wireless network. As mentioned, ROS requires a fully connected network (i.e. no firewall in between your PC and the robot). To ensure this, you will be using a [VPN](https://en.wikipedia.org/wiki/Virtual_private_network), that you need to configure and start first on your local PC. 
-
-#### Getting the VPN setup up and running
-1. On the main web page of your robot there is a link labelled "*Download VPN client config*". Click on it and store the file `rpi.ovpn` on your computer (e.g. on the `Downloads/` folder).
-2. Edit the file, e.g. by running `gedit ~/Downloads/rpi.ovpn`, find the line looking like this:
-
-    ```
-    remote VPN_SERVER_ADDRESS 1194
-    ```
-    replace the existing IP address in that file with the one of your robot (something like `10.82.0.1`, see above). Then save and close the file
-3. in one terminal tab run the actual VPN client: `sudo openvpn ~/Downloads/rpi.ovpn` (or whatever the path is to your config file). Keep this client running as long as you want to talk to your robot. The VPN has now assigned you another local IP address, and you can now reach the robot itself also via the IP address `192.168.2.1`. It is this address we will use to communicate via ROS.
-
-#### Configuring the ROS system on your PC to talk to the robot
-Now that the VPN is running (you must leave it running to talk to the robot!), you can connect now use ROS on your PC to access the resources and nodes on the robot via this network (distributed system). For this to work, a few environment variables need to be set so that ROS knows which robot to talk to. Remember, through the VPN, our robot has the address `192.168.2.1`, so we need to tell ROS to use the `roscore` on the robot, not the local one.
-
-
-1. In order to set the correct environment variables easily, download the [`ros-network.sh`](https://raw.githubusercontent.com/marc-hanheide/network-scripts/master/ros-network.sh) script. Here below is a one-liner to download this into the home directory. This is of course only need if the file `ros-network.sh` isn't already there. If it is *not*, run this:
-   ```
-   wget https://raw.githubusercontent.com/marc-hanheide/network-scripts/master/ros-network.sh -P ~/
-   ```
-1. Now *in every terminal* (this configuration is per terminal window/tab!) you want ROS to talk to the actual robot, run 
-   ```
-   source ~/ros-network.sh 192.168.2.1
-   ```
-  __Important Reminder:__ This needs to be run in every terminal you want to start components that talk to your real robot.
-1. `rostopic list` should now show you all the available topics on the real robot.
-1. you can now run `roslaunch turtlebot_rviz_launchers view_robot.launch` and see the actual live data from the robot. Have a go.
-1. You can now also start spyder in the terminal you have configure with `ros-network`, and any Python code you run in it will actually talk to the robot.
+You have two options to program the robot. Either you [connect your desktop PC via a VPN connection](#connecting-via-vpn-from-pc), or you program directly in [Jupyter](#programming-in-jupyter). Using your desktop PC connected via VPN gives you more flexibility and also allows you to use `rviz` and other visualisation comfortably, while the Jupyter solution may work better if the WiFi quality is not good enough to stream data to your PC, and is easier to setup (you may try this one first!).
 
 ### Programming in Jupyter
 
-Jupyter is an integrated Environment for the development in so-called Python Notebooks. An example notebook you can see at https://github.com/LCAS/rpi_jupyter/blob/master/publisher.ipynb. And some are also available on the robot's themselves. Through jupyter you can very easily try out Python code on the robot or even through a local terminal.
-You can reach the Jupyter server on the robot from the main web page of you robot in your browser (see above).
+Jupyter is an integrated environment for the development in so-called Interactive Python Notebooks. An example notebook you can see at https://github.com/LCAS/rpi_jupyter/blob/master/publisher.ipynb. And some are also available on the robot's themselves. Through Jupyter you can very easily try out Python code on the robot or through a local terminal. Everything is accessed through your browser (even on Windows) and the code runs on the robot.
+You can reach the Jupyter server on the robot from the main web page of your robot in your browser (see above).
 
 #### Using the terminal in Jupyter to issue ROS commands
 
 <img src="jupyter-menu-terminal.png" align="left" width="15%">
-Once you are in Jupyter you can open a new terminal in your browser, running locally on the robot. This is a full terminal, just like you have on your computer, so you can run commands like `rostopic`, `rosnode`, etc. Try it out!
+Once you are in Jupyter you can open a new terminal in your browser, running locally on the robot. This is a full terminal, just like you have on your computer, so you can run commands like `rostopic`, `rosnode`, etc. Try it out once the robot drivers are fired up.
 
 #### Running Python Code in Jupyter
 
 <img src="jupyter-menu-python.png" align="left" width="15%">
 As the default version of Python in ROS Kinetic is still "2", you can open a new interactive Python notebook ("Python 2"). In this "*ipynb*" you can then run any Python code (and even include documentation in between actual code fragments, hence Python notebook). 
 
-One **important practicality**: ROS only allows a process to be initialised once. Interactive Python runs will therefore register itself once as a ROS client, and running things like `rospy.init_node` again in the same session are doomed to fail. So, before you run code in Jupyter that reinitialises a connection to ROS, make sure to "Restart Kernel and clear all Outputs...", this starts a new Python process and your code runs on a clean slate.
+One **important practicality**: ROS only allows a process to be initialised once. Interactive Python will, therefore, register itself once as a ROS client, and running things like `rospy.init_node` again in the same session are possibly doomed to fail. So, before you run code in Jupyter that reinitialises a connection to ROS, make sure to "Restart Kernel and clear all Outputs...", this starts a new Python process and your code runs on a clean slate.
 
 Hack away!
+
+### Connecting via VPN from PC
+
+To run a program on your PC that interacts with the robot using ROS, read this section.
+
+This uses ROS ability to communicate with a `roscore` on a different machine (remember, it is a distributed system, and all that is needed is for the different machines to talk to the _name service_ `roscore`). If you have already started `roscore` and `turtlebot` in the `TMule Control` then you have a ROS system already running on the robot. All needed now is to connect your own PC to that `roscore` and communicate with other ROS nodes through the wireless network. As mentioned, ROS requires a fully connected network (i.e. no firewall in between your PC and the robot). To ensure this, you will be using a [VPN](https://en.wikipedia.org/wiki/Virtual_private_network), that you need to configure and start first on your local PC. 
+
+#### Getting the VPN setup up and running
+1. On the main web page (something like http://10.82.0.1, remember to use your robot's IP!) of your robot there is a link labelled "*Download VPN client config*". Click on it and store the file `rpi.ovpn` on your computer (e.g. in the `Downloads/` folder).
+2. Edit the file, e.g. by running `gedit ~/Downloads/rpi.ovpn`, find the line looking like this:
+
+    ```
+    remote 10.*.*.* 1194
+    ```
+    replace the existing IP address in that file with the one of your robot (something like `10.82.0.1`, see above). Then save and close the file
+3. in one terminal tab run the actual VPN client: `sudo openvpn ~/Downloads/rpi.ovpn` (or whatever the path is to your edited config file). Keep this client running as long as you want to talk to your robot. The VPN has now assigned you another local IP address, and you can now reach the robot itself also via the IP address `192.168.2.1` (this is now the same for whatever robot you connected to). It is this address we will use to communicate via ROS.
+
+#### Configuring the ROS system on your PC to talk to the robot
+Now that the VPN is running (you must leave it running to talk to the robot!), you can connect now using ROS on your PC to access the resources and nodes on the robot via this network (distributed system). For this to work, a few environment variables need to be set so that ROS knows which robot to talk to. Remember, through the VPN, your robot has the address `192.168.2.1` (yes, this is the same for any robot!), so we need to tell ROS to use the `roscore` on the robot, not the local one.
+
+
+1. In order to set the correct environment variables easily, download the [`ros-network.sh`](https://raw.githubusercontent.com/marc-hanheide/network-scripts/master/ros-network.sh) script. Here below is a one-liner to download this into the home directory. This is of course only needed if the file `ros-network.sh` isn't already there. If it is *not*, run this:
+   ```
+   wget https://raw.githubusercontent.com/marc-hanheide/network-scripts/master/ros-network.sh -P ~/
+   ```
+1. Now *in every terminal* (this configuration is per terminal window/tab!) you want ROS to talk to the actual robot rather than your local `roscore`, run 
+   ```
+   source ~/ros-network.sh 192.168.2.1
+   ```
+  __Important Reminder:__ This needs to be run in every terminal you want to start components that talk to your real robot.
+1. `rostopic list` should now show you all the available topics on the real robot.
+1. you can now run `roslaunch uol_turtlebot_simulator turtlebot-rviz.launch` and see the actual live data from the robot rather than the simulation. Have a go.
+1. You can now also start VS code (command `code`) in a terminal you have configured with `ros-network`, and any Python code you run in it will actually talk to the robot.
+
