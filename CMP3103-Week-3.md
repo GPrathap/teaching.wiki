@@ -24,7 +24,7 @@ To get you off the ground quickly, all the source code shown in the lecture is a
 
     **Make sure to show your working code to demonstrators, having it working both in simulation and on the robot. Be prepared to discuss the differences you observe in simulation and reality. Running this on the robot this time requires you to use the [VPN setup](Turtlebots#connecting-via-vpn-from-pc). You cannot use Jupyter easily to display images in OpenCV.** 
     
-    **To summarise the requirements for this week:**
+    **To summarise the minimal requirements for this week to get your mini task marks:**
  
     1. Develop Python code that subscribes to the image stream from the robot (real and simulated)
     2. Publish the output of some image processing as a `std_msgs/String` on a topic named `/result_topic` 
