@@ -14,6 +14,7 @@ It is **strongly recommended** to initially complete a simple solution to the pr
 
 For the coursework assignment, 3 solvable mazes have been generated and released. 
 * Your solution should work on all of them as it will be tested in one of them chosen randomly (or even yet another one with the same characteristics).
+* Hence, don't devise solutions specific to anyone specific maze. Your solution must be generic!
 
 Here is how to launch the simulation environments for the 3 different mazes:
 
