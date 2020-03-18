@@ -15,7 +15,9 @@ Should the above fail, it may be because your computer has some conflicting pack
 
 ## Easy Installation on a new machine (e.g. at home)
 
-1. install [Ubuntu 16.04 LTS amd64 (Desktop Image)](http://releases.ubuntu.com/16.04/) first. _No other version is supported, it has to be the [64-bit PC (AMD64) desktop image](http://releases.ubuntu.com/16.04/ubuntu-16.04.6-desktop-amd64.iso) you install._ There is a good guide how to install [Windows 10 and Ubuntu 16.04 as dual boot](https://www.linuxtechi.com/how-to-dual-boot-windows-10-ubuntu-16-04/).
-2. `sudo apt-get update && sudo apt-get install curl` (curl is required for the next step)
-3. `curl https://raw.githubusercontent.com/LCAS/rosdistro/master/lcas-rosdistro-setup.sh | bash -` (should install everything required)
-4. `sudo apt-get install ros-kinetic-uol-cmp3103m` 
+First install [Ubuntu 16.04 LTS amd64 (Desktop Image)](http://releases.ubuntu.com/16.04/) first. _No other version is supported, it has to be the [64-bit PC (AMD64) desktop image](http://releases.ubuntu.com/16.04/ubuntu-16.04.6-desktop-amd64.iso) you install._ There is a good guide how to install [Windows 10 and Ubuntu 16.04 as dual boot](https://www.linuxtechi.com/how-to-dual-boot-windows-10-ubuntu-16-04/). Once you have Linux installed and you are logged in, open a terminal and simply do these few steps:
+
+1. `sudo apt-get update && sudo apt-get dist-upgrade && sudo apt-get install curl` (curl is required for the next step)
+2. `curl https://raw.githubusercontent.com/LCAS/rosdistro/master/lcas-rosdistro-setup.sh | bash -` (should install everything required)
+3. `sudo apt-get install ros-kinetic-uol-cmp3103m` 
+4. reboot (shouldn't be needed, but just to be safe)
