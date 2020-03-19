@@ -1,7 +1,7 @@
 ### Install required software
 
 ```
-sudo apt install gtk-recordmydesktop ffmpeg
+sudo apt update && sudo apt install gtk-recordmydesktop ffmpeg
 ```
 
 ### Record your screen
