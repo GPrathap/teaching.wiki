@@ -8,7 +8,7 @@ All required software is available on the School's lab PCs when booted into Ubun
 ```
 sudo apt-get update
 sudo apt-get upgrade
-sudo apt-get install ros-kinetic-uol-cmp3103m 
+sudo apt-get install ros-kinetic-uol-cmp3103m ros-kinetic-desktop 
 ```
 
 Should the above fail, it may be because your computer has some conflicting packages installed. Usually, this is resolved by running `sudo apt-get purge "*gazebo*"` first, before you re-do the last step above).
