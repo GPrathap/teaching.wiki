@@ -10,7 +10,7 @@ Once you have Linux installed and you are logged in, open a terminal and simply 
 
 1. `sudo apt-get update && sudo apt-get dist-upgrade && sudo apt-get install curl` (curl is required for the next step)
 2. `curl https://raw.githubusercontent.com/LCAS/rosdistro/master/lcas-rosdistro-setup.sh | bash -` (should install everything required)
-3. `sudo apt-get install ros-kinetic-uol-cmp3103m` 
+3. `sudo apt-get install ros-kinetic-uol-cmp3103m ros-kinetic-desktop` 
 4. reboot (shouldn't be needed, but just to be safe)
 
 ## Use prepared virtual appliance in VirtualBox or VMWare
