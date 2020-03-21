@@ -16,6 +16,6 @@ sudo apt update && sudo apt install gtk-recordmydesktop ffmpeg
 ### Convert your file to mp4 format
 
 1. Open a terminal in the directory (likely just your home directory `~`) where your recorder file (e.g. `out.ogv`) is.
-1. run `ffmpeg -i out.ogv -strict -2 out.mp4` to convert it (to encode it into a small file!)
+1. run `ffmpeg -i out.ogv -strict -2 out.mp4` to convert it (to encode it into a smaller file!), you can also reduce the resolution to keep the size of the video small: e.g. `ffmpeg -i out.ogv -strict -2 -vf scale=1280:-1 out.mp4`, which will scale the video to a width of 1280 pixels (that should be plenty).
 1. Check the file `out.mp4` looks the way you want it
 1. It's then `out.mp4` that you will submit
