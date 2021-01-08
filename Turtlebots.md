@@ -93,7 +93,7 @@ Once you are in Jupyter you can open a new terminal in your browser, running loc
 #### Running Python Code in Jupyter
 
 <img src="jupyter-menu-python.png" align="left" width="15%">
-As the default version of Python in ROS Kinetic is still "2", you can open a new interactive Python notebook ("Python 2"). In this "*ipynb*" you can then run any Python code (and even include documentation in between actual code fragments, hence Python notebook). 
+As the default version of Python in ROS melodic is still "2", you can open a new interactive Python notebook ("Python 2"). In this "*ipynb*" you can then run any Python code (and even include documentation in between actual code fragments, hence Python notebook). 
 
 One **important practicality**: ROS only allows a process to be initialised once. Interactive Python will, therefore, register itself once as a ROS client, and running things like `rospy.init_node` again in the same session are possibly doomed to fail. So, before you run code in Jupyter that reinitialises a connection to ROS, make sure to "Restart Kernel and clear all Outputs...", this starts a new Python process and your code runs on a clean slate.
 

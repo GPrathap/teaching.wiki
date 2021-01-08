@@ -1,23 +1,23 @@
 # Setting up your computer
 
-The whole software infrastructure is based on a standard [ROS Kinetic Installation](http://wiki.ros.org/kinetic/Installation/Ubuntu) running on a 64-bit Installation of [Ubuntu 16.04LTS](http://www.ubuntu.com/download/desktop). 
+The whole software infrastructure is based on a standard [ROS melodic Installation](http://wiki.ros.org/melodic/Installation/Ubuntu) running on a 64-bit Installation of [Ubuntu 18.04LTS](http://www.ubuntu.com/download/desktop). 
 
 
-All required software is available on the School's lab PCs when booted into Ubuntu 16.04. This installation however might need update. Open a terminal and run:
+All required software is available on the School's lab PCs when booted into Ubuntu 18.04. This installation however might need update. Open a terminal and run:
 
 ```
 sudo apt-get update
 sudo apt-get upgrade
-sudo apt-get install ros-kinetic-uol-cmp3103m ros-kinetic-desktop 
+sudo apt-get install ros-melodic-uol-cmp3103m ros-melodic-desktop 
 ```
 
 Should the above fail, it may be because your computer has some conflicting packages installed. Usually, this is resolved by running `sudo apt-get purge "*gazebo*"` first, before you re-do the last step above).
 
 ## Easy Installation on a new machine (e.g. at home)
 
-First install [Ubuntu 16.04 LTS amd64 (Desktop Image)](http://releases.ubuntu.com/16.04/) first. _No other version is supported, it has to be the [64-bit PC (AMD64) desktop image](http://releases.ubuntu.com/16.04/ubuntu-16.04.6-desktop-amd64.iso) you install._ There is a good guide how to install [Windows 10 and Ubuntu 16.04 as dual boot](https://www.linuxtechi.com/how-to-dual-boot-windows-10-ubuntu-16-04/). Once you have Linux installed and you are logged in, open a terminal and simply do these few steps:
+First install [Ubuntu 18.04 LTS amd64 (Desktop Image)](http://releases.ubuntu.com/18.04/) first. _No other version is supported, it has to be the [64-bit PC (AMD64) desktop image](http://releases.ubuntu.com/18.04/ubuntu-18.04.3-desktop-amd64.iso) you install._ There is a good guide how to install [Windows 10 and Ubuntu 18.04 as dual boot](https://www.linuxtechi.com/how-to-dual-boot-windows-10-ubuntu-16-04/). Once you have Linux installed and you are logged in, open a terminal and simply do these few steps:
 
 1. `sudo apt-get update && sudo apt-get dist-upgrade && sudo apt-get install curl` (curl is required for the next step)
 2. `curl https://raw.githubusercontent.com/LCAS/rosdistro/master/lcas-rosdistro-setup.sh | bash -` (should install everything required)
-3. `sudo apt-get install ros-kinetic-uol-cmp3103m ros-kinetic-desktop` 
+3. `sudo apt-get install ros-melodic-uol-cmp3103m ros-melodic-desktop` 
 4. reboot (shouldn't be needed, but just to be safe)
