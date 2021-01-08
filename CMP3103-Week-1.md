@@ -20,7 +20,7 @@ This week, we'll mostly look at simulation and setting up our computers and work
     sudo apt-get update && sudo apt-get upgrade && sudo apt-get install ros-melodic-uol-cmp3103m
     ```
     in your terminal after you logged in every time you use a computer to ensure you have the most recent version. It is recommended you then close the terminal and open a new one to also make sure all environment variables are correctly set.
-    * If this fails with an error like `... but it is not going to be installed`, you have some conflicting packages installed. Issue the command `sudo apt-get purge "*gazebo8*"` to get rid of them and run `sudo apt-get install ros-melodic-uol-cmp3103m` again
+    * If this fails with an error like `... but it is not going to be installed`, you have some conflicting packages installed. Issue the command `sudo apt-get purge "*gazebo*"` to get rid of them and run `sudo apt-get install ros-melodic-uol-cmp3103m` again
     * As this computers may be updated between workshops, make sure you run the above command at the beginning of every workshop session.
 1. _(for Linux newbies:)_ get used to work with the terminal in Linux: a good starting point is [the official tutorial for beginners](https://help.ubuntu.com/community/UsingTheTerminal). _Please skip the bit about adding a new user._
 
