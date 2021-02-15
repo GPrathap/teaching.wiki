@@ -13,12 +13,6 @@ Once you have Linux installed and you are logged in, open a terminal and simply 
 3. `sudo apt-get install ros-melodic-uol-cmp3103m ros-melodic-desktop` 
 4. reboot (shouldn't be needed, but just to be safe)
 
-## Use prepared virtual appliance in VirtualBox or VMWare
-
-As an alternative to install Ubuntu from scratch, you can also try downloading a virtual appliance we prepared for you: Download from http://lcas.lincoln.ac.uk/LCAS_Ubuntu.ova (it's huge, 8Gb, will take a while), and then choose "import appliance" in VirtualBox or VMWare. It should give you a readily available system *if* you virtualisation in VirtualBox or VMWare actually works. Username and password is the same as in the labs.
-
 ## Support
 
-We have created a **public** support forum: [![Gitter](https://badges.gitter.im/LCAS/CMP3103M.svg)](https://gitter.im/LCAS/CMP3103M?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
-
-This is public and you can see all posts there without even logging in. To post yourself you need to log in with GitHub, GitLab, or Twitter accounts. _WARNING: It is a public forum, so be careful what you post there. I'll have to take it down if inappropriate content is shared there._
+Use your module helpdesk on MS Teams to get help with your installation, and also help others to set up theirs, please.
