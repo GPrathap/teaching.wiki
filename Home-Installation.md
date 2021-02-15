@@ -15,4 +15,4 @@ Once you have Linux installed and you are logged in, open a terminal and simply 
 
 ## Support
 
-Use your module helpdesk on MS Teams to get help with your installation, and also help others to set up theirs, please.
+Use your [module helpdesk on MS Teams](https://teams.microsoft.com/l/channel/19%3ae6554b8b937142c2b70b2eddd6b650c2%40thread.tacv2/CMP3103M%2520Autonomous%2520Mobile%2520Robotics?groupId=3b0b1631-750d-454f-933f-a7e1afcc245b&tenantId=952e47c4-05de-4282-83af-5f4b46b1628f) to get help with your installation, and also help others to set up theirs, please.
