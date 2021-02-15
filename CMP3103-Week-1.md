@@ -6,7 +6,7 @@
 1. **Google yourself**: We are working with Python in ROS. This is probably the most widely used combination for doing robotics these days. There is a huge community out there that have answered most questions already. As level 3 students you are expected to be able to solve problems and seek solutions yourself. You will always find us very willing to help you, but isn't it much more rewarding to find a solution yourself?
 
 
-# This week: Simulation only
+# This week: Getting to know your simulation
 
 This week, we'll mostly look at simulation and setting up our computers and working environments. You should
 
