@@ -1,14 +1,14 @@
 # Some general recommendations and rules for the workshop engagement
 
-1. **Be active, seek support**: both within your team and the delivery team. We are here to help you. If you don't ask, we don't know what you may be struggling with!
-1. **Keep notes and code**: Everything that you got working, you want to make sure you can find again. Keep a log of the command lines that you use regularly, put them in a text file that you store online and have always at hand, etc. Best practice is to keep all your code at the end of the session in a code repository (GitHub, GitLab, bitbucket, you name it), so that you can just check it out at another location/PC or even at home at any time needed. You will find that we share all relevant code fragments also on GitHub with you (https://github.com/LCAS/teaching/tree/lcas_melodic/cmp3103m-code-fragments/scripts). If you just want to keep some notes and code fragments yourself, https://gist.github.com/ is a good place, for instance. Be an actual computer scientist/software developer and never put code or command line notes in Word or Google Docs etc! Simply, don't!
+1. **Be active, seek support**: both within your team of peers and the delivery team. We are here to help you. If you don't ask, we don't know what you may be struggling with! Use the helpdesk pro-actively!
+1. **Keep notes and code**: Everything that you got working, you want to make sure you can find again. Keep a log of the command lines that you use regularly, put them in a text file that you store online and have always at hand, etc. Best practice is to keep all your code at the end of the session in a code repository (GitHub, GitLab, bitbucket, you name it) so that you can just check it out at another location/PC or even at home at any time needed. You will find that we share all relevant code fragments also on GitHub with you (https://github.com/LCAS/teaching/tree/lcas_melodic/cmp3103m-code-fragments/scripts). If you just want to keep some notes and code fragments yourself, https://gist.github.com/ is a good place, for instance. Be an actual computer scientist/software developer and never put code or command line notes in Word or Google Docs etc! Simply, don't!
 1. **If things are not working immediately, don't give up**: Seek help, and once it works, make sure you make a note of what you did to make it work. There are no stupid questions! But asking the same thing again and again because you didn't write it down is a bit stupid ;-)
 1. **Google yourself**: We are working with Python in ROS. This is probably the most widely used combination for doing robotics these days. There is a huge community out there that have answered most questions already. As level 3 students you are expected to be able to solve problems and seek solutions yourself. You will always find us very willing to help you, but isn't it much more rewarding to find a solution yourself?
 
 
 # This week: Getting to know your simulation
 
-This week, we'll mostly look at simulation and setting up our computers and working environments. You should
+This week, we'll look at simulation and setting up our computers and working environments. You should
 
 1. boot into Linux (we are using _Ubuntu Linux 18.04LTS_ this year!)
 1. Open a terminal, you'll mostly be using commands in the terminal. _Hints:_ 
