@@ -13,6 +13,9 @@ Once you have Linux installed and you are logged in, open a terminal and simply 
 3. `sudo apt-get install ros-melodic-uol-cmp3103m ros-melodic-desktop` 
 4. reboot (shouldn't be needed, but just to be safe)
 
+### Configure your terminal
+Now, in order to use ROS, the terminal needs to be configured with the right environment. The single command to do this is: `source /opt/ros/melodic/setup.bash`. To ensure this is automatically executed, the script above puts this automatically into the config file `.bashrc` in your home directory. If you did _*not*_ use the install script above, you may have to do that manually: `echo "source /opt/ros/melodic/setup.bash" >> ~/.bashrc`. Then every new terminal will be ready to use ROS fully.
+
 ## Support
 
 Use your [module helpdesk on MS Teams](https://teams.microsoft.com/l/channel/19%3ae6554b8b937142c2b70b2eddd6b650c2%40thread.tacv2/CMP3103M%2520Autonomous%2520Mobile%2520Robotics?groupId=3b0b1631-750d-454f-933f-a7e1afcc245b&tenantId=952e47c4-05de-4282-83af-5f4b46b1628f) to get help with your installation, and also help others to set up theirs, please.
