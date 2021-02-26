@@ -11,7 +11,7 @@
 ## Preparation
 
 ### On the simulated robot (gazebo)
-* maybe run `sudo apt update && sudo apt upgrade` to ensure you have got the latest software available.
+* maybe run `sudo apt update && sudo apt upgrade` to ensure you have got the latest software available. Also, to ensure you have all relevant packages installed run `sudo apt install ros-melodic-uol-cmp3103m` (again). If you have not yet installed everything you need for the workshops on your own computer, make sure you follow the steps in [[Home Installation]]. Or, if you are using Splashtop to remotely access a lab computer, read [[Splashtop]].
 * To work in simulation, start the simulator, see last week's tutorial at [[first-turtlebot-tutorial]]. 
 
 ## Mini Tasks of week 2:
