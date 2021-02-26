@@ -44,6 +44,9 @@
   * In the simulation, you just run the simulation as before, and then your code in VS Code or from the command line.
 1. **Optional:** When you have accomplished this, the next challenge for you is to make it go in the shape of a square of 1m length each side.
 
+### Task 3: Upload your source code to github (or another online repository)
+Read [[Git and GitHub]]
+
 ## Background that may help you
 
 **What to send to the robot?***
