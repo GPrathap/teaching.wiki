@@ -20,13 +20,15 @@ To get you off the ground quickly, all the source code shown in the lecture is a
     1. read images from your robot, display them using OpenCV methods, and try out colour slicing as presented in the lecture to segment a coloured object of your choice. When trying this in simulation, put some nice coloured objects in front of the robot. Find suitable parameters to robustly segment that blob. You may take [`color_contours.py`](https://github.com/LCAS/teaching/blob/lcas_melodic/cmp3103m-code-fragments/scripts/color_contours.py) as a starting point for your implementation.
     1. Use the output from above to then publish `std_msgs/String` messages on a `Publisher` that contains information about the outcome of the operation (e.g. print the mean value of the pixel intensities of the resulting image). (Hint: You'll need to create a Publisher with type `std_msgs/String` for this: `p=rospy.Publisher('/result_topic', String)` and then publish to it.
     
+    
+
+1. Try out the "followbot" presented in the lecture. Take the code from https://github.com/LCAS/teaching/tree/lcas_melodic/ros_book_line_follower/src described in chapter 12 of the "Programming Robots with ROS" book, available also on blackboard. You need to install `sudo apt install ros-melodic-ros-book-line-follower`, and afterwards either start a new terminal, our run the command `source /opt/ros/melodic/setup.bash` in your active terminal to ensure gazebo finds all its resources. Then launch the course with `roslaunch ros_book_line_follower course.launch` in afterwards. 
+
     **To summarise the minimal requirements for this week:**
  
     1. Develop Python code that subscribes to the image stream from the robot
     2. Publish the output of some image processing as a `std_msgs/String` on a topic named `/result_topic` 
-    
-
-1. Try out the "followbot" presented in the lecture. Take the code from https://github.com/LCAS/teaching/tree/lcas_melodic/ros_book_line_follower/src described in chapter 12 of the "Programming Robots with ROS" book, available also on blackboard. You need to install `sudo apt install ros-melodic-ros-book-line-follower`, and afterwards either start a new terminal, our run the command `source /opt/ros/melodic/setup.bash` in your active terminal to ensure gazebo finds all its resources. Then launch the course with `roslaunch ros_book_line_follower course.launch` in afterwards. 
+    3. Run the line follower and understand its code
 
 1. (Optional) Research about Hough Transform and see how it can be used to detect lines with [OpenCV for Python](http://opencv-python-tutroals.readthedocs.org/en/latest/py_tutorials/py_imgproc/py_houghlines/py_houghlines.html). Understand the concepts of Hough transform from your research and then also look at the circle detection code in [`hough_circle.py`](https://github.com/LCAS/teaching/blob/lcas_melodic/cmp3103m-code-fragments/scripts/hough_circle.py). Make it work with actual image data received via a topic from your (simulated/real) robot.
 
