@@ -22,7 +22,7 @@ To get you off the ground quickly, all the source code shown in the lecture is a
     
     
 
-1. Try out the "followbot" presented in the lecture. Take the code from https://github.com/LCAS/teaching/tree/lcas_melodic/ros_book_line_follower/src described in chapter 12 of the "Programming Robots with ROS" book, available also on blackboard. You need to install `sudo apt update && sudo apt install ros-melodic-ros-book-line-follower`, and afterwards either start a new terminal, our run the command `source /opt/ros/melodic/setup.bash` in your active terminal to ensure gazebo finds all its resources. Then launch the course with `roslaunch ros_book_line_follower course.launch` in afterwards. 
+1. Try out the "followbot" presented in the lecture. Take the code from https://github.com/LCAS/teaching/tree/lcas_melodic/ros_book_line_follower/src described in chapter 12 of the "Programming Robots with ROS" book, available also on blackboard. You need to run `sudo apt update && sudo apt install ros-melodic-ros-book-line-follower` to install the required ROS package, and afterwards either start a new terminal, our run the command `source /opt/ros/melodic/setup.bash` in your active terminal to ensure gazebo finds all its resources. Then launch the course with `roslaunch ros_book_line_follower course.launch` in afterwards. 
 
     **To summarise the minimal requirements for this week:**
  
