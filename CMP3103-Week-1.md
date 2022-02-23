@@ -10,7 +10,7 @@
 
 This week, we'll look at simulation and setting up our computers and working environments. You should
 
-1. boot into Linux (we are using _Ubuntu Linux 18.04LTS_ this year!)
+1. boot into Linux (we are using _Ubuntu Linux 18.04LTS_ this year! On the lab PCs, start the computer and press `[F12]` until you can select "Ubuntu" to boot into)
 1. Open a terminal, you'll mostly be using commands in the terminal. _Hints:_ 
     * `[Ctrl-C]` will stop a currently running command
     * `[Tab]` is very useful to auto-complete a command
