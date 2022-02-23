@@ -15,24 +15,31 @@ This week, we'll look at simulation and setting up our computers and working env
     * `[Ctrl-C]` will stop a currently running command
     * `[Tab]` is very useful to auto-complete a command
     * `[Up]` and `[Down]` allow you to browse the history of previously typed commands
+1. __Due to a setup problem in the current school's Ubuntu image, the graphics are a bit poor (problem with the NVIDIA drivers in the lab we are using), and also you need to run one additional command to ensure the correct Python version is used. Please run `conda config --set auto_activate_base false` in the terminal__
 1. make sure all the software is installed according to [[Robotics Computer Setup]], **NOTE:** The Lab computers are installed with the correct software repositories enabled, but your specific computer may be missing the correct packages or they may be outdated. You should definitely run the command 
     ```
-    sudo apt-get update && sudo apt-get upgrade && sudo apt-get install ros-melodic-uol-cmp3103m
+    sudo apt update && sudo apt upgrade && sudo apt install ros-melodic-uol-cmp3103m
     ```
     in your terminal after you logged in every time you use a computer to ensure you have the most recent version. It is recommended you then close the terminal and open a new one to also make sure all environment variables are correctly set.
     * If this fails with an error like `... but it is not going to be installed`, you have some conflicting packages installed. Issue the command `sudo apt-get purge "*gazebo*"` to get rid of them and run `sudo apt-get install ros-melodic-uol-cmp3103m` again
     * As this computers may be updated between workshops, make sure you run the above command at the beginning of every workshop session.
 
 1. _(for Linux newbies:)_ get used to work with the terminal in Linux: a good starting point is [the official tutorial for beginners](https://help.ubuntu.com/community/UsingTheTerminal). _Please skip the bit about adding a new user._
-
 1. Try our simulation following this [[first turtlebot tutorial]]. Get some very basic ROS commands going: read tutorials 1-6 ("_1.1 Beginner Level_") from [the official ROS tutorials](http://wiki.ros.org/ROS/Tutorials) are a good starting point. (BTW, You are using ROS *melodic*). First, focus on tutorial 5 and 6 (`rosnode` and `rostopic` commands)
   1. find out about two ROS commands, namely `rostopic` and `rosnode`. Find out what *topics* exist when you have the simulation up and running, and also how many ROS components are running on your system
   1. What do you think about how you could read the odometry from your robot? Find a way to print the odometry of the simulated robot on the screen when moving it around.
-    
-**When you have the simulation up and running, your robot is moving, and you have figured out what the two commands do and how they work, and you see the odometry on your screen and can explain what you are seeing, get a demonstrator to record your achievement for today.**
 
+### Main Learning Objectives for today
+* Have the simulation up and running, and being able to interact with it.
+* Understand the command line tools `rostopic` and `rosnode` to
+  * list all "topics"
+  * list all "nodes"
+  * display the robot's "odometry"
+
+## Additional Tasks
 1. *Optional:* How do you think you could command the robot to move using the topics.
 1. *Optional:* Generate a maze and navigate to the green square with the keyboard tele-operation.
+1. *Optional:* run `rviz` and explore the different visualisation widgets (e.g. try to display the robot camera stream and the Laser scanner data)
 1. *Optional:* familiarise yourself with the programming environment [Microsoft Visual Studio Code (VSCode)](https://code.visualstudio.com/), which we recommend for programming in ROS and Python. You can launch it either using the command `code` on the command line, or from the "start" menu. You are free to use another favourite IDE, e.g. [Spyder](https://pythonhosted.org/spyder/), if you prefer, but you must always make sure to use Python 2.7 (not 3.x) when running code (for now, Python 2.x is being phased out).
 1. *Optional:* Explore the [module's GitHub repository](https://github.com/LCAS/teaching) to better understand the structure of the implementation. Focus on the `uol_turtlebot_simulator` package.
 
