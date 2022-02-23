@@ -6,7 +6,7 @@ _For each of the following commands, open a new terminal _tab_ (press `Ctrl-Shif
 * Empty world with keyboard teleop: 
   * Launch our simulator: `roslaunch uol_turtlebot_simulator simple.launch`
 
-    _Note: There are a few issues with the lab computers' NVIDIA drivers and the simulator. It may regularly fail initially. Just press `[Ctrl-C]` in the terminal and try again. This is fixed in more recent Ubuntu versions, but we have to live with the slight annoyance for now, we're afraid._
+    _Note: There can be a few issues with the lab computers' NVIDIA drivers and the simulator. It may regularly fail initially. Just press `[Ctrl-C]` in the terminal and try again. Should it really not start, issue the command `killall -9 gzserver` to ensure a previously run simulator is properly terminated._
 
   * Keyboard teleop: `roslaunch uol_turtlebot_simulator keyop.launch`
 
