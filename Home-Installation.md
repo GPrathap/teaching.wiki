@@ -27,7 +27,7 @@ This provides you with a pre-confidured container, with all dependencies install
 1. start "Docker Desktop" (if not automatically started)
 1. download our [`docker-compose.yaml`](https://gist.githubusercontent.com/marc-hanheide/8a7c8eec2e6d6184e553b80ddc2d17ba/raw/docker-compose.yaml), save it somewhere in your computer
 1. In a terminal ("shell") on your computer, run the following commands:
-    1. Log in to our docker registry: `docker login -u lcas lcas.lincoln.ac.uk` (the _password_ is available from your module team on [MS Teams](https://teams.microsoft.com/l/channel/19%3a0qIPUiVgDt5YfD1QJtd7hZXeBE_T6y4m42SGjtByLMM1%40thread.tacv2/General?groupId=6d5e8a65-e3ac-4c20-b708-dc006b89ac0d&tenantId=952e47c4-05de-4282-83af-5f4b46b1628f)
+    1. Log in to our docker registry: `docker login -u lcas lcas.lincoln.ac.uk` (the _password_ is available from your module team on [MS Teams](https://teams.microsoft.com/l/channel/19%3a0qIPUiVgDt5YfD1QJtd7hZXeBE_T6y4m42SGjtByLMM1%40thread.tacv2/General?groupId=6d5e8a65-e3ac-4c20-b708-dc006b89ac0d&tenantId=952e47c4-05de-4282-83af-5f4b46b1628f))
     1. in the directory where your stored the above [`docker-compose.yaml`](https://gist.githubusercontent.com/marc-hanheide/8a7c8eec2e6d6184e553b80ddc2d17ba/raw/docker-compose.yaml), run the following command: `docker-compose up`. When running this for the first time, the docker image will be downloaded (up to 5Gb), so it will take a while. Subsequently, this will be quick.
 1. Point your browser to http://localhost:6080/vnc.html and click "_Connect_". If all goes well, you should have a shiny (but lean) Ubuntu desktop in front of you in your browser (see right)
 
