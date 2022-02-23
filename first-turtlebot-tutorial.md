@@ -49,8 +49,8 @@ _Have a play with the environment and create some interesting arrangements._
 * In a new terminal, run `RViz` with a pre-defined config file: `roslaunch uol_turtlebot_simulator turtlebot-rviz.launch`
 * Explore all the visualisation widgets in RViz.
 * Show the registered pointcloud:
-  * Tick the box next to `Registered PointCloud`
-  * Expand the `Registered PointCloud` node and select `/camera/depth/points` as the `Topic`
+  * Tick the box next to `PointCloud`
+  * Expand the `PointCloud` node and select `/camera/depth/points` as the `Topic`
 * Adding objects to see something:
  * If you haven't already done so, in Gazebo, select a cube, sphere, or cylinder and drop it with a mouse click in front of the robot
  * Go back to Rviz and observe what you can see
