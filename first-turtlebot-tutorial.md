@@ -4,7 +4,7 @@
 _For each of the following commands, open a new terminal _tab_ (press `Ctrl-Shift-T`) and then execute it._
 
 * Empty world with keyboard teleop: 
-  * Launch our simulator: `roslaunch uol_turtlebot_simulator simple.launch`
+  * Launch our simulator: `roslaunch uol_turtlebot_simulator simple.launch` or `roslaunch uol_turtlebot_simulator maze1.launch` (the second one launching an actual maze)
 
     _Note: There can be a few issues with the lab computers' NVIDIA drivers and the simulator. It may regularly fail initially. Just press `[Ctrl-C]` in the terminal and try again. Should it really not start, issue the command `killall -9 gzserver` to ensure a previously run simulator is properly terminated._
 
