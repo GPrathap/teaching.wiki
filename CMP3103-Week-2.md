@@ -44,7 +44,7 @@
   * In the simulation, you just run the simulation as before, and then your code in VS Code or from the command line.
 1. **Optional:** When you have accomplished this, the next challenge for you is to make it go in the shape of a square of 1m length each side.
 
-### Task 3 (optional): Try the on the real robot
+### Task 3 (optional): Try the above on the real robot
 Read [[Turtlebots]]! Best course of action:
 1. Connect to the robot: https://github.com/LCAS/teaching/wiki/Turtlebots#connecting-to-the-robot-from-your-browser
 1. start the ROS drivers: https://github.com/LCAS/teaching/wiki/Turtlebots#starting-the-hardware-drivers-tmule-control
