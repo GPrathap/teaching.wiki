@@ -41,7 +41,7 @@
 1. Read this tutorial on [how to create a publisher in python](http://wiki.ros.org/ROS/Tutorials/WritingPublisherSubscriber%28python%29). Remember that we want to publish a `geometry_msgs/Twist` to `/mobile_base/commands/velocity`! Make sure you look back at the [code that has been developed live in the lecture](https://github.com/LCAS/teaching/blob/13e519fd645970c61e54f5bc3d1ec524bb9cfd9a/cmp3103m-code-fragments/scripts/lecture_02.py) as a good example.
 1. To create a workspace and package and start VS Code correctly, please have a look at [[First Turtlebot coding]]
 1. Time to code our first Python program using ROS: The goal is (again) to have the turtlebot first go around in a circle of about 0.5m radius, this time from the Python program! 
-  * In the simulation, you just run the simulation as before, and then your code in VS Code or from the command line.
+    * In the simulation, you just run the simulation as before, and then your code in VS Code or from the command line.
 1. Now consider how you could implement a behaviour that takes the robot forward if the is more than 50cm space in front of it but make it turn to the left, if there isn’t enough space. This requires you to interpret the data from, e.g., the laser scanner and modify the Twist you publish depending on the data in the Laser scan.
 1. **Optional:** When you have accomplished this, the next challenge for you is to make it go in the shape of a square of 1m length each side.
 
