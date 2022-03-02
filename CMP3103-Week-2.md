@@ -44,7 +44,14 @@
   * In the simulation, you just run the simulation as before, and then your code in VS Code or from the command line.
 1. **Optional:** When you have accomplished this, the next challenge for you is to make it go in the shape of a square of 1m length each side.
 
-### Task 3: Upload your source code to github (or another online repository)
+### Task 3 (optional): Try the on the real robot
+Read [[Turtlebots]]! Best course of action:
+1. Connect to the robot: https://github.com/LCAS/teaching/wiki/Turtlebots#connecting-to-the-robot-from-your-browser
+1. start the ROS drivers: https://github.com/LCAS/teaching/wiki/Turtlebots#starting-the-hardware-drivers-tmule-control
+1. We recommend to focus on using the [Jupyter Setup](https://github.com/LCAS/teaching/wiki/Turtlebots#programming-in-jupyter), rather than the VPN setup which will only be available if you can setup a VPN on your computer. So, focus on the Jupyter way!
+
+
+### Task 4 (optional): Upload your source code to github (or another online repository)
 Read [[Git and GitHub]]
 
 ## Background that may help you
