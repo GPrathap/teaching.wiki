@@ -31,6 +31,7 @@ To get you off the ground quickly, all the source code shown in the lecture is a
     3. Run the line follower and understand its code
 
 1. (Optional) Research about Hough Transform and see how it can be used to detect lines with [OpenCV for Python](http://opencv-python-tutroals.readthedocs.org/en/latest/py_tutorials/py_imgproc/py_houghlines/py_houghlines.html). Understand the concepts of Hough transform from your research and then also look at the circle detection code in [`hough_circle.py`](https://github.com/LCAS/teaching/blob/lcas_melodic/cmp3103m-code-fragments/scripts/hough_circle.py). Make it work with actual image data received via a topic from your (simulated/real) robot.
+1. (Optional) Get a real robot and find a colourful object. __Note: You cannot easily use display the OpenCV Image on the robots from Jupyter. You will have to use the [VPN setup](https://github.com/LCAS/teaching/wiki/Turtlebots#connecting-via-vpn-from-pc) to connect your computer to the turtlebots for it to work. You can of course run just some python code without any graphical windows easily in Jupyter.__
 
 
 Also, browse through this collection of useful resources beyond what has been presented in the lecture: [[OpenCV and ROS]]
