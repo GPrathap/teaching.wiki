@@ -24,4 +24,4 @@ Following on from last week's colour segmentation and the [example given in the 
 1. You are allowed to drive onto it, but you may already think about how to stop about 1m away from the square and not drive onto it if it is red...
 
 ## Remarks
-* This is the last of the mini tasks, so make sure you complete this in your group and you really fully understand what the code you produced as a group does. From now on, you will be working towards your individual assignment. Make sure you read the assessment brief again and ask anything unclear as soon as possible.
+* This is the last of the mini tasks, so make sure you complete this and you really fully understand what the code you produced does. From now on, you will be working towards your individual assignment. Make sure you read the assessment brief again and ask anything unclear as soon as possible.
