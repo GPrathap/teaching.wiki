@@ -21,3 +21,9 @@ The deployment of a Docker container can be made very easy and straight forward 
 1. once you have completed your work, make sure to stop the container with the command `docker compose -f kasm-lcas-jammy.docker-compose.yaml down` 
 
 __Note:__ Any changes you have been done in your home directory on this desktop are retained and will still be there when you start the container again next time, but you must never assume that the data is safe. _Always_ keep a copy of all your source code (i.e. push to GitHub or the likes).
+
+## This is what it looks like
+
+[![desktop-video](docker-desktop.gif)](https://youtu.be/OcItGlbzu9w)
+
+
