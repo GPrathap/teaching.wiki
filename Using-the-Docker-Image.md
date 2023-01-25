@@ -9,7 +9,7 @@ To install Docker on your own computer, make sure you follow the instructions fo
 
 # Getting the _docker-compose_ file
 
-The deployment of a Docker container can be made very easy and straight forward with the use of _docker-compose_. The configuration file for this module should be downloaded from https://raw.githubusercontent.com/LCAS/kasm-workspaces-core-images/nvidia_develop/kasm-lcas-jammy.docker-compose.yaml. Save this single configuration file in a directory (e.g named `lcas-docker`, or similar). It is from this folder that you will start your docker container, so remember where it is.
+The deployment of a Docker container can be made very easy and straight forward with the use of _docker-compose_. The configuration file for this module should be downloaded from https://raw.githubusercontent.com/LCAS/kasm-workspaces-core-images/develop/kasm-lcas-jammy.docker-compose.yaml. Save this single configuration file in a directory (e.g named `lcas-docker`, or similar). It is from this folder that you will start your docker container, so remember where it is.
 
 # Starting up your container
 
