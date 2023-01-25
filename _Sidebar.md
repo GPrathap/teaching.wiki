@@ -1,4 +1,4 @@
-* [[CMP3103M]]
+* [[CMP3103|CMP3103M]]
   * [[Using the Docker Image]]
   * [[Week 1|CMP3103M#week-1-first-steps]]
   * [[Week 2|CMP3103M#week-2-first-steps-with-ros-programming]]
