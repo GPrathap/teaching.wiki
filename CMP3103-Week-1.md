@@ -10,29 +10,26 @@
 
 This week, we'll look at simulation and setting up our computers and working environments.
 
-First, let's set up the environment we'l be working in
+## Getting your virtual desktop up and running
+
+First, let's set up the environment we'll be working in
 
 1. boot your computer as instructed by the delivery team. You should be able to work either in Windows or Linux:
     * To use Linux on the lab PCs, start the computer and press `[F12]` until you can select "Ubuntu" to boot into
     * on Windows, make sure you start "Docker Desktop" (see next step)
-1. Read and follow the instruction on the [[Using the Docker Image]] page. You may install this also on your own computer if you want.
+1. Read and follow the instruction on the [[Using the Docker Image#getting-the-docker-compose-file]] page. You may install this also on your own computer if you want.
 1. After the step above, you should have access to the "L-CAS virtual Docker Desktop" in your browser. This is a conainterised desktop based on Ubuntu 22.04. So, from now one, everything you do will be in that virtual desktop in your browser (It often helps to make the browser full-screen)
 
-1. Open a terminal / powershell, you'll mostly be using commands in the terminal. _Hints:_ 
+## Getting to know the virtual desktop
+
+Work now in your virtual desktop
+
+1. Open a terminal, you'll mostly be using commands in the terminal. _Hints:_ 
     * `[Ctrl-C]` will stop a currently running command
     * `[Tab]` is very useful to auto-complete a command
     * `[Up]` and `[Down]` allow you to browse the history of previously typed commands
-1. __Due to a setup problem in the current school's Ubuntu image, the graphics are a bit poor (problem with the NVIDIA drivers in the lab we are using), and also you need to run one additional command to ensure the correct Python version is used. Please run `conda config --set auto_activate_base false` in the terminal__
-1. make sure all the software is installed according to [[Robotics Computer Setup]], **NOTE:** The Lab computers are installed with the correct software repositories enabled, but your specific computer may be missing the correct packages or they may be outdated. You should definitely run the command 
-    ```
-    sudo apt update && sudo apt upgrade && sudo apt install ros-melodic-uol-cmp3103m
-    ```
-    in your terminal after you logged in every time you use a computer to ensure you have the most recent version. It is recommended you then close the terminal and open a new one to also make sure all environment variables are correctly set.
-    * If this fails with an error like `... but it is not going to be installed`, you have some conflicting packages installed. Issue the command `sudo apt-get purge "*gazebo*"` to get rid of them and run `sudo apt-get install ros-melodic-uol-cmp3103m` again
-    * As this computers may be updated between workshops, make sure you run the above command at the beginning of every workshop session.
-
-1. _(for Linux newbies:)_ get used to work with the terminal in Linux: a good starting point is [the official tutorial for beginners](https://help.ubuntu.com/community/UsingTheTerminal). _Please skip the bit about adding a new user._
-1. Try our simulation following this [[first turtlebot tutorial]]. Get some very basic ROS commands going: read tutorials 1-6 ("_1.1 Beginner Level_") from [the official ROS tutorials](http://wiki.ros.org/ROS/Tutorials) are a good starting point. (BTW, You are using ROS *melodic*). First, focus on tutorial 5 and 6 (`rosnode` and `rostopic` commands)
+    1. _(for Linux newbies:)_ get used to work with the terminal in Linux: a good starting point is [the official tutorial for beginners](https://help.ubuntu.com/community/UsingTheTerminal). _Please skip the bit about adding a new user._
+1. Try our simulation following this [[first turtlebot tutorial]]. Get some very basic ROS commands going: read tutorials 1-6 ("_1.1 Beginner Level_") from [the official ROS tutorials](http://wiki.ros.org/ROS/Tutorials) are a good starting point. (BTW, You are using ROS2 *humble*). First, focus on tutorial 5 and 6 (`rosnode` and `rostopic` commands)
   1. find out about two ROS commands, namely `rostopic` and `rosnode`. Find out what *topics* exist when you have the simulation up and running, and also how many ROS components are running on your system
   1. What do you think about how you could read the odometry from your robot? Find a way to print the odometry of the simulated robot on the screen when moving it around.
 
