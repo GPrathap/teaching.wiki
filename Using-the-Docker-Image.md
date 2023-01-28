@@ -13,10 +13,11 @@ The deployment of a Docker container can be made very easy and straight forward 
 
 # Starting up your container
 
-1. open a terminal
-1. log in to the L-CAS docker registry, i.e. run `docker login lcas.lincoln.ac.uk`, with user name `lcas`, and password `lincoln`
-1. navigate to the directory where you have saved the file `kasm-lcas-jammy.docker-compose.yaml` (see above).
-1. in this folder run `docker compose -f kasm-lcas-jammy.docker-compose.yaml up -d --pull always` (when you do this the very first time it will take quite a long time, as the image is being downloaded first from the registry)
+1. Open a terminal / powershell on your computer
+1. Log in to the L-CAS docker registry, i.e. run `docker login lcas.lincoln.ac.uk`, with user name `lcas`, and password `lincoln`
+1. Navigate to the directory where you have saved the file `kasm-lcas-jammy.docker-compose.yaml` (see above).
+1. In this directory run `docker compose -f kasm-lcas-jammy.docker-compose.yaml pull`. When you do this the very first time it will take quite a long time, as the image is being downloaded first from the registry. It's advisable to run this every time before you start working, to ensure you always have the latest version. It only takes long when done the first time, really.
+1. Still in the directory, run `docker compose -f kasm-lcas-jammy.docker-compose.yaml up -d`, which will start the container with the virtual desktop
 1. open https://localhost:6901 in your browser (Chrome works best). Use username `kasm_user` with password `password` to log in. You can now develop in the provided desktop environment
 1. once you have completed your work, make sure to stop the container with the command `docker compose -f kasm-lcas-jammy.docker-compose.yaml down` 
 
