@@ -5,7 +5,7 @@ _For each of the following commands, open a new terminal _tab_ (press `Ctrl-Shif
 
 * Empty world with keyboard teleop: 
   * Launch our simulator: `ros2 launch uol_turtlebot_simulator object-search-1.launch.py`
-  * Keyboard teleop: `roslaunch uol_turtlebot_simulator keyop.launch.py`
+  * Keyboard teleop: `ros2 launch uol_turtlebot_simulator keyop.launch.py`
 
 ### Control
 
