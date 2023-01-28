@@ -5,7 +5,7 @@ The containerised development environment is based on [KASM Community Edition](h
 
 ## Install Docker on your computer (optional if you want to use your own computer)
 
-To install Docker on your own computer, make sure you follow the instructions for your OS (Windows, MacOS, Linux) at https://docs.docker.com/get-docker/. Make sure you also have `docker-compose` installed (is default in the standard installation packages, so normally nothing needs to be done).
+To install Docker on your own computer (_not needed, if you are using the SoCS lab computers!!_), make sure you follow the instructions for your OS (Windows, MacOS, Linux) at https://docs.docker.com/get-docker/. Make sure you also have `docker-compose` installed (is default in the standard installation packages, so normally nothing needs to be done).
 
 # Getting the _docker-compose_ file
 
