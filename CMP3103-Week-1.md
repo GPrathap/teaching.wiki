@@ -22,29 +22,28 @@ First, let's set up the environment we'll be working in
 
 ## Getting to know the virtual desktop
 
-Work now in your virtual desktop
+Work now in your virtual desktop.
 
 1. Open a terminal, you'll mostly be using commands in the terminal. _Hints:_ 
     * `[Ctrl-C]` will stop a currently running command
     * `[Tab]` is very useful to auto-complete a command
     * `[Up]` and `[Down]` allow you to browse the history of previously typed commands
-    1. _(for Linux newbies:)_ get used to work with the terminal in Linux: a good starting point is [the official tutorial for beginners](https://help.ubuntu.com/community/UsingTheTerminal). _Please skip the bit about adding a new user._
-1. Try our simulation following this [[first turtlebot tutorial]]. Get some very basic ROS commands going: read tutorials 1-6 ("_1.1 Beginner Level_") from [the official ROS tutorials](http://wiki.ros.org/ROS/Tutorials) are a good starting point. (BTW, You are using ROS2 *humble*). First, focus on tutorial 5 and 6 (`rosnode` and `rostopic` commands)
-  1. find out about two ROS commands, namely `rostopic` and `rosnode`. Find out what *topics* exist when you have the simulation up and running, and also how many ROS components are running on your system
+    * _(for Linux newbies:)_ get used to work with the terminal in Linux: a good starting point is [the official tutorial for beginners](https://help.ubuntu.com/community/UsingTheTerminal). _Please skip the bit about adding a new user._
+1. Try our simulation following this [[first turtlebot tutorial]]. Get some very basic ROS commands going: read tutorials 1-6 ("_1.1 Beginner Level_") from [the official ROS2 tutorials](https://docs.ros.org/en/humble/Tutorials/Beginner-CLI-Tools.html) are a good starting point. (BTW, You are using ROS2 *humble*). First, focus on "understanding nodes" and "understanding topics". You don't need to do the tasks, but read them.
+  1. find out about two important ROS2 commands, namely `ros2 topic` and `ros2 node`. Find out what *topics* exist when you have the simulation up and running, and also how many ROS nodes are running on your system
   1. What do you think about how you could read the odometry from your robot? Find a way to print the odometry of the simulated robot on the screen when moving it around.
 
-### Main Learning Objectives for today
+## Main Learning Objectives for today
 * Have the simulation up and running, and being able to interact with it.
-* Understand the command line tools `rostopic` and `rosnode` to
+* Understand the command line tools `ros2 topic` and `ros2 node` to
   * list all "topics"
   * list all "nodes"
   * display the robot's "odometry"
 
 ## Additional Tasks
-1. *Optional:* How do you think you could command the robot to move using the topics.
-1. *Optional:* Generate a maze and navigate to the green square with the keyboard tele-operation.
-1. *Optional:* run `rviz` and explore the different visualisation widgets (e.g. try to display the robot camera stream and the Laser scanner data)
-1. *Optional:* familiarise yourself with the programming environment [Microsoft Visual Studio Code (VSCode)](https://code.visualstudio.com/), which we recommend for programming in ROS and Python. You can launch it either using the command `code` on the command line, or from the "start" menu. You are free to use another favourite IDE, e.g. [Spyder](https://pythonhosted.org/spyder/), if you prefer, but you must always make sure to use Python 2.7 (not 3.x) when running code (for now, Python 2.x is being phased out).
+1. *Optional:* How do you think you could command the robot to move using the topics?
+1. *Optional:* run `rviz2` and explore the different visualisation widgets (e.g. try to display the robot camera stream and the Laser scanner data)
+1. *Optional:* familiarise yourself with the programming environment [Microsoft Visual Studio Code (VSCode)](https://code.visualstudio.com/), which we recommend for programming in ROS and Python. You can launch it either using the command `code` on the command line, or from the "start" menu. 
 1. *Optional:* Explore the [module's GitHub repository](https://github.com/LCAS/teaching) to better understand the structure of the implementation. Focus on the `uol_turtlebot_simulator` package.
 
 
