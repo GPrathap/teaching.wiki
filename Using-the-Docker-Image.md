@@ -19,7 +19,13 @@ The deployment of a Docker container can be made very easy and straight forward 
 1. In this directory run `docker compose -f kasm-lcas-jammy.docker-compose.yaml pull`. When you do this the very first time it will take quite a long time, as the image is being downloaded first from the registry. It's advisable to run this every time before you start working, to ensure you always have the latest version. It only takes long when done the first time, really.
 1. Still in the directory, run `docker compose -f kasm-lcas-jammy.docker-compose.yaml up -d`, which will start the container with the virtual desktop
 1. open https://localhost:6901 in your browser (Chrome works best). Use username `kasm_user` with password `password` to log in. You can now develop in the provided desktop environment
-1. once you have completed your work, make sure to stop the container with the command `docker compose -f kasm-lcas-jammy.docker-compose.yaml down` 
+1. once you have completed your work, shut everything down:
+  1. stop all processes (e.g. with `[ctrl-c]` in the terminals)
+  1. make sure you have saved all your work somewhere, e.g. on github, uploaded to OneDrive (browser), or on Teams (you can have a chat with yourself to keep notes and files!)
+  1. __If you are on a shared computer (e.g. the lab PCs)__, make sure you log out of everything and you removed any password files etc.
+  1. make sure to stop the container with the command `docker compose -f kasm-lcas-jammy.docker-compose.yaml down` 
+  1. __If you are on a shared computer (e.g. the lab PCs)__ and you want to really make sure all your personal information is removed, simply run `docker volume kasm_lcas_jammy_home_computing kasm_lcas_jammy_home_default` to wipe all user files. Then, next time the container is restarted, it starts we a blank user directory (So, make sure you know how to quickly recreate your working environment. Again, best practice is to use something like git with https://github.com or https://gitlab.com
+
 
 __Note:__ Any changes you have been done in your home directory on this desktop are retained and will still be there when you start the container again next time, but you must never assume that the data is safe. _Always_ keep a copy of all your source code (i.e. push to GitHub or the likes).
 
