@@ -45,7 +45,7 @@ _Have a play with the environment and create some interesting arrangements._
 ### Visualising what the robot sees
 
 1. In a new terminal, run `rviz2`
-1. change the 'fixed frame` to `odom` (this is the coordinate frame the visualisation represents everything in)
+1. change the `fixed frame` to `odom` (this is the coordinate frame the visualisation represents everything in)
 1. add the `RobotDescription` Visualisation Widget in Rviz2, configure its `Description Topic` to `/robot_description`
 1. Explore all the visualisation widgets in RViz2, e.g., add a visualisation of the `LaserScan`, and the `Image`
 
