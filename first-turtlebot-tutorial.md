@@ -5,23 +5,24 @@ _For each of the following commands, open a new terminal _tab_ (press `Ctrl-Shif
 
 * Empty world with keyboard teleop: 
   * Launch our simulator: `ros2 launch uol_turtlebot_simulator object-search-1.launch.py`
-  * Keyboard teleop: `ros2 launch uol_turtlebot_simulator keyop.launch.py`
+  * Keyboard teleop: `ros2 run turtlebot3_teleop teleop_keyboard` 
+    
+    (if this is not installed yet, simply run `sudo apt-get update && sudo apt-get install -y sudo apt-get install ros-humble-turtlebot3-teleop`)
 
 ### Control
 
 ```
-Control Your Turtlebot!
+Control Your TurtleBot3!
 ---------------------------
 Moving around:
-   u    i    o
-   j    k    l
-   m    ,    .
+        w
+   a    s    d
+        x
 
-q/z : increase/decrease max speeds by 10%
-w/x : increase/decrease only linear speed by 10%
-e/c : increase/decrease only angular speed by 10%
-space key, k : force stop
-anything else : stop smoothly
+w/x : increase/decrease linear velocity (Burger : ~ 0.22, Waffle and Waffle Pi : ~ 0.26)
+a/d : increase/decrease angular velocity (Burger : ~ 2.84, Waffle and Waffle Pi : ~ 1.82)
+
+space key, s : force stop
 
 CTRL-C to quit
 ```
@@ -43,14 +44,10 @@ _Have a play with the environment and create some interesting arrangements._
 
 ### Visualising what the robot sees
 
-* In a new terminal, run `RViz` with a pre-defined config file: `roslaunch uol_turtlebot_simulator turtlebot-rviz.launch`
-* Explore all the visualisation widgets in RViz.
-* Show the registered pointcloud:
-  * Tick the box next to `PointCloud`
-  * Expand the `PointCloud` node and select `/camera/depth/points` as the `Topic`
-* Adding objects to see something:
- * If you haven't already done so, in Gazebo, select a cube, sphere, or cylinder and drop it with a mouse click in front of the robot
- * Go back to Rviz and observe what you can see
+1. In a new terminal, run `rviz2`
+1. change the 'fixed frame` to `odom` (this is the coordinate frame the visualisation represents everything in)
+1. add the `RobotDescription` Visualisation Widget in Rviz2, configure its `Description Topic` to `/robot_description`
+1. Explore all the visualisation widgets in RViz2, e.g., add a visualisation of the `LaserScan`, and the `Image`
 
-_Drive the robot through your environment using the teleop from above and see how it perceives the world in rviz._
+_Drive the robot through your environment using the teleop from above and see how it perceives the world in rviz2._
  
