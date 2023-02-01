@@ -14,9 +14,9 @@ This week, we'll look at simulation and setting up our computers and working env
 
 First, let's set up the environment we'll be working in
 
-1. boot your computer as instructed by the delivery team. You should be able to work either in Windows or Linux:
+1. boot your computer as instructed by the delivery team. On the lab PCs, we shall boot into Linux to run our Docker container in:
     * To use Linux on the lab PCs, start the computer and press `[F12]` until you can select "Ubuntu" to boot into
-    * on Windows, make sure you start "Docker Desktop" (see next step)
+    * on Windows (if you have your own computer), make sure you install and start "Docker Desktop" (see next step)
 1. Read and follow the instruction on the [[Using the Docker Image#getting-the-docker-compose-file]] page. You may install this also on your own computer if you want.
 1. After the step above, you should have access to the "L-CAS virtual Docker Desktop" in your browser. This is a conainterised desktop based on Ubuntu 22.04. So, from now one, everything you do will be in that virtual desktop in your browser (It often helps to make the browser full-screen)
 
@@ -29,7 +29,7 @@ Work now in your virtual desktop.
     * `[Tab]` is very useful to auto-complete a command
     * `[Up]` and `[Down]` allow you to browse the history of previously typed commands
     * _(for Linux newbies:)_ get used to work with the terminal in Linux: a good starting point is [the official tutorial for beginners](https://help.ubuntu.com/community/UsingTheTerminal). _Please skip the bit about adding a new user._
-1. Try our simulation following this [[first turtlebot tutorial]]. Get some very basic ROS commands going: read tutorials 1-6 ("_1.1 Beginner Level_") from [the official ROS2 tutorials](https://docs.ros.org/en/humble/Tutorials/Beginner-CLI-Tools.html) are a good starting point. (BTW, You are using ROS2 *humble*). First, focus on "understanding nodes" and "understanding topics". You don't need to do the tasks, but read them.
+1. Try our simulation following this [[first turtlebot tutorial]]. Get some very basic ROS commands going: read tutorials 1-6 ("_1.1 Beginner Level_") from [the official ROS2 tutorials](https://docs.ros.org/en/humble/Tutorials/Beginner-CLI-Tools.html) as a good starting point. (BTW, You are using ROS2 *humble*). First, focus on "understanding nodes" and "understanding topics". You don't need to do the tasks, but read them.
   1. find out about two important ROS2 commands, namely `ros2 topic` and `ros2 node`. Find out what *topics* exist when you have the simulation up and running, and also how many ROS nodes are running on your system
   1. What do you think about how you could read the odometry from your robot? Find a way to print the odometry of the simulated robot on the screen when moving it around.
 
