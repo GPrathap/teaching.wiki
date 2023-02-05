@@ -4,7 +4,7 @@
 _For each of the following commands, open a new terminal _tab_ (press `Ctrl-Shift-T`) and then execute it._
 
 * Empty world with keyboard teleop: 
-  * Launch our simulator: `ros2 launch uol_turtlebot_simulator object-search-1.launch.py`
+  * Launch our simulator: `ros2 launch uol_turtlebot_simulator object-search-1.launch.py` (you can also try `ros2 launch uol_turtlebot_simulator object-search-2.launch.py` and `ros2 launch uol_turtlebot_simulator object-search-3.launch.py` which will give you slightly different object positions, respectively)
   * Keyboard teleop: `ros2 run turtlebot3_teleop teleop_keyboard` 
     
     (if this is not installed yet, simply run `sudo apt-get update && sudo apt-get install -y ros-humble-turtlebot3-teleop`)
