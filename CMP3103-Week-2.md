@@ -41,8 +41,8 @@ To start the simulation, see last week's tutorial at [[first-turtlebot-tutorial]
 1. Now consider how you could implement a behaviour that takes the robot forward if there is more than 50cm space in front of it but make it turn to the left, if there isn’t enough space. This requires you to interpret the data from, e.g., the laser scanner and modify the Twist you publish depending on the data in the Laser scan.
 1. **Optional:** When you have accomplished this, the next challenge for you is to make it go in the shape of a square of 1m length each side.
 
-### Task 4 (optional): Upload your source code to github (or another online repository)
-Read [[Git and GitHub]]
+### Task 3 (optional): Upload your source code to github (or another online repository)
+Read [[Git and GitHub]], and try it out also in the VSCode instance in your virtual desktop
 
 ## Background that may help you
 
