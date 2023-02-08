@@ -19,8 +19,7 @@ To start the simulation, see last week's tutorial at [[first-turtlebot-tutorial]
 1. use `ros2 topic pub` to make the robot move! Try to develop the following command using the `Tab` key for auto-completion (do not directly copy this, as it will not work, make sure you read some of the documentation on ros2 topic commands or search this up yourself!): 
 
       ```
-      ros2 topic pub /cmd_vel geometry_msgs/Twist
-      linear:
+      ros2 topic pub /cmd_vel geometry_msgs/Twist "linear:
         x: 0.0
         y: 0.0
         z: 0.0
