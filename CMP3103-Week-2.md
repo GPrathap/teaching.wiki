@@ -27,8 +27,9 @@ To start the simulation, see last week's tutorial at [[first-turtlebot-tutorial]
       angular:
         x: 0.0
         y: 0.0
-        z: 0.5" -r 1 
+        z: 0.5" -r 10 
       ```
+      Find out what `-r 10` does here! Remember `ros2 topic pub -h` shows the command documentation
     (You can stop this command by hitting `[Ctrl]-C` on your keyboard!)
 1. Watch your turtlebot move. Reflect what is happening. Try to make it go around in a circle (with about 0.5m radius) smoothly by modifying the above command.
 
