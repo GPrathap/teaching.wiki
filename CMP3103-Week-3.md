@@ -19,9 +19,9 @@ To get you off the ground quickly, all the source code shown in the lecture is a
 
 ### Task 1: OpenCV with Python and ROS
 Develop Python code with the following abilities:
-    1. Take the example code fragment [`opencv_bridge.py`](https://github.com/LCAS/teaching/blob/lcas_humble/cmp3103m_ros2_code_fragments/cmp3103m_ros2_code_fragments/opencv_bridge.py) from the lecture and modify it so you can read from the camera of your turtlebot.
-    1. Read images from your robot, display them using OpenCV methods, and try out colour slicing as presented in the lecture to segment a coloured object of your choice. When trying this in simulation, put some nice coloured objects in front of the robot. Find suitable parameters to robustly segment that blob. You may take [`color_contours.py`](https://github.com/LCAS/teaching/blob/lcas_humble/cmp3103m_ros2_code_fragments/cmp3103m_ros2_code_fragments/colour_contours.py) as a starting point for your implementation.
-    1. Use the output from above to then publish `std_msgs/String` messages on a `Publisher` that contains information about the outcome of the operation (e.g. print the mean value of the pixel intensities of the resulting image). (Hint: You'll need to create a Publisher with type `std_msgs/String` for this: `self.publisher = self.create_publisher(String, '/msgs', 1)` and then publish to it.
+1. Take the example code fragment [`opencv_bridge.py`](https://github.com/LCAS/teaching/blob/lcas_humble/cmp3103m_ros2_code_fragments/cmp3103m_ros2_code_fragments/opencv_bridge.py) from the lecture and modify it so you can read from the camera of your turtlebot.
+1. Read images from your robot, display them using OpenCV methods, and try out colour slicing as presented in the lecture to segment a coloured object of your choice. When trying this in simulation, put some nice coloured objects in front of the robot. Find suitable parameters to robustly segment that blob. You may take [`color_contours.py`](https://github.com/LCAS/teaching/blob/lcas_humble/cmp3103m_ros2_code_fragments/cmp3103m_ros2_code_fragments/colour_contours.py) as a starting point for your implementation.
+1. Use the output from above to then publish `std_msgs/String` messages on a `Publisher` that contains information about the outcome of the operation (e.g. print the mean value of the pixel intensities of the resulting image). (Hint: You'll need to create a Publisher with type `std_msgs/String` for this: `self.publisher = self.create_publisher(String, '/msgs', 1)` and then publish to it.
     
 
 ### Task 2: Colour Chasing Robot
