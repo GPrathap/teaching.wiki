@@ -12,7 +12,7 @@ However, assume you want to command your robot using wheel angular velocity your
 
 1. subscribe to a new topic called `/wheel_vel_left` of type `std_msgs/Float32` (allows to send single float values)
 1. Take the input from the topic above and use it as the angular velocity (in `rad/s`) of the left wheel of your robot to then compute a `geometry_msgs/Twist` message to be published on the topic that makes the robot move (remember, it had “velocities” in its name). Assume that the velocity of the right wheel should be is _ω=0.0_.
-1. adjust the [`robot_radius`](https://github.com/LCAS/teaching/blob/a6bef8f36f6eec70ebd99701671736b4bf5a542b/cmp3103m-code-fragments/kinematics_diffdrive.py#L3) and [`wheel_radius`](https://github.com/LCAS/teaching/blob/a6bef8f36f6eec70ebd99701671736b4bf5a542b/cmp3103m-code-fragments/kinematics_diffdrive.py#L2) in our code to the correct values.
+1. adjust the [`robot_radius`](https://github.com/LCAS/teaching/blob/lcas_humble/cmp3103m_ros2_code_fragments/cmp3103m_ros2_code_fragments/kinematics_diffdrive.py#L3) and [`wheel_radius`](https://github.com/LCAS/teaching/blob/lcas_humble/cmp3103m_ros2_code_fragments/cmp3103m_ros2_code_fragments/kinematics_diffdrive.py#L2) in our code to the correct values.
 1. Which behaviour of your robot do you expect when you run `ros2 topic pub /wheel_vel_left std_msgs/Float32 "data: 1.0" -r 10` while your implemented node is running? Does your robot behave as expected?
 
 ## Optional TASK working towards assignment
