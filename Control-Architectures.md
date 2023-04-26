@@ -16,6 +16,8 @@ You will use the planning service available at https://lcas.lincoln.ac.uk/fast-d
     
     With 4 objects initially in room A, and to be moved as indicated by the green arrows. Again, this _problem_ is already given in a [problem file](https://raw.githubusercontent.com/LCAS/teaching/lcas_humble/cmp3103m_ros2_code_fragments/cmp3103m_ros2_code_fragments/PDDL/multi_room_typed_problem-01.pddl), so you can focus on writing the corresponding domain file. But focus on understanding the way the problem is presented, first. Then, extend the domain and show how it can now generate plans for this more general task.
 
+Anyone interested on how a general purpose planner with PDDL can be used with ROS should look at https://kcl-planning.github.io/ROSPlan/
+
 # Reactive Control Architecture
 
 You have likely developed quite some reactive behaviours already in the coursework! So, the task here is to reflect if your solution had different reactive behaviours, and how you have coordinated them. Have you actually developed a purely reactive control architecture? Are several reactive behaviours running parallel? Have you got a system state you use memory for? 
