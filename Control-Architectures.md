@@ -4,7 +4,7 @@ This workshop will focus on *deliberative* and *reactive* control architectures.
 
 You will use the planning service available at https://lcas.lincoln.ac.uk/fast-downward/. 
 
-1. Familiarise yourself with the website and read the slides by Malte Helmert (available on Blackboard)[https://blackboard.lincoln.ac.uk/bbcswebdav/pid-8130002-dt-content-rid-17898325_2/xid-17898325_2] to learn about the PDDL language and the so-called "robot gripper domain and problem". This problem is a version of the problem the robot "Shakey" solved!
+1. Familiarise yourself with the website and read the slides by Malte Helmert [available on Blackboard](https://blackboard.lincoln.ac.uk/bbcswebdav/pid-8130002-dt-content-rid-17898325_2/xid-17898325_2) to learn about the PDDL language and the so-called "robot gripper domain and problem". This problem is a version of the problem the robot "Shakey" solved!
 1. Load the domain `robot_typed` and the corresponding problem `robot_typed`, and solve it using the so-called [fast-downward planner](https://www.fast-downward.org/) (NOTE: fast-downward is one of many AI planners that use PDDL as their language).
 1. Extend the domain towards a multi-robot task. I.e. what do you have to change to allow the task to be solved by multiple robots? 
     * _Hint:_ You will need to introduce the robots as _objects_ and then the _action_ must take the robot they should be executed on as a parameter. Also, each robot can be in a different room, so some of the predicates also will have to change. 
