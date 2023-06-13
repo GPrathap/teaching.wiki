@@ -23,6 +23,7 @@ The deployment of a Docker container can be made very easy and straight forward 
 
 __Note:__ Any changes you have been done in your home directory on this desktop are retained and will still be there when you start the container again next time, but you must never assume that the data is safe. _Always_ keep a copy of all your source code (i.e. push to GitHub or the likes). Also, this means if anyone else starts the container, they have access to all your data, unless you delete them, see next section. _You must NOT leave any personal data (including logins and password) on the lab PCs when you leave, so it's important you clean up after yourself_
 
+__Note:__ If you have installed docker with sudo on linux, you may receive the following error message when logging in `Got permission denied while trying to connect to the Docker daemon socket at unix:///var/run/docker.sock: Post "http://%2Fvar%2Frun%2Fdocker.sock/v1.24/auth": dial unix /var/run/docker.sock: connect: permission denied` if so, run all docker commands beginning with `sudo` or add your user to the docker group.
 
 # After your work, shut everything down
 
