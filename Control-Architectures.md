@@ -1,5 +1,3 @@
-This workshop will focus on *deliberative* and *reactive* control architectures. 
-
 # Deliberative Control Architecture
 
 You will use the planning service available at https://lcas.lincoln.ac.uk/fast-downward/. 
