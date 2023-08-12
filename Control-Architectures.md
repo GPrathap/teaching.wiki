@@ -4,7 +4,8 @@ This workshop will focus on *deliberative* and *reactive* control architectures.
 
 You will use the planning service available at https://lcas.lincoln.ac.uk/fast-downward/. 
 
-1. Familiarise yourself with the website and read the slides by Malte Helmert [available on Blackboard](https://blackboard.lincoln.ac.uk/bbcswebdav/pid-8130002-dt-content-rid-17898325_2/xid-17898325_2) to learn about the PDDL language and the so-called "robot gripper domain and problem". This problem is a version of the problem the robot "Shakey" solved!
+1. Familiarise yourself with the above website and read the [introtopddl2.pdf](https://github.com/LCAS/teaching/files/12327785/introtopddl2.pdf)
+slides by Malte Helmert to learn about the PDDL language and the so-called "robot gripper domain and problem". This problem is a version of the problem the robot "Shakey" solved!
 1. Load the domain `robot_typed` and the corresponding problem `robot_typed`, and solve it using the so-called [fast-downward planner](https://www.fast-downward.org/) (NOTE: fast-downward is one of many AI planners that use PDDL as their language).
 1. Extend the domain towards a multi-robot task. I.e. what do you have to change to allow the task to be solved by multiple robots? 
     * _Hint:_ You will need to introduce the robots as _objects_ and then the _action_ must take the robot they should be executed on as a parameter. Also, each robot can be in a different room, so some of the predicates also will have to change. 
@@ -16,8 +17,5 @@ You will use the planning service available at https://lcas.lincoln.ac.uk/fast-d
     
     With 4 objects initially in room A, and to be moved as indicated by the green arrows. Again, this _problem_ is already given in a [problem file](https://raw.githubusercontent.com/LCAS/teaching/lcas_humble/cmp3103m_ros2_code_fragments/cmp3103m_ros2_code_fragments/PDDL/multi_room_typed_problem-01.pddl), so you can focus on writing the corresponding domain file. But focus on understanding the way the problem is presented, first. Then, extend the domain and show how it can now generate plans for this more general task.
 
-Anyone interested on how a general purpose planner with PDDL can be used with ROS should look at https://kcl-planning.github.io/ROSPlan/
+Anyone interested in how a general-purpose planner with PDDL can be used with ROS should look at https://kcl-planning.github.io/ROSPlan/
 
-# Reactive Control Architecture
-
-You have likely developed quite some reactive behaviours already in the coursework! So, the task here is to reflect if your solution had different reactive behaviours, and how you have coordinated them. Have you actually developed a purely reactive control architecture? Are several reactive behaviours running parallel? Have you got a system state you use memory for? 
