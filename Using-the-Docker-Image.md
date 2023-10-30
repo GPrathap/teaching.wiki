@@ -11,7 +11,7 @@ To install Docker on your own computer (_not needed, if you are using the SoCS l
 
 The deployment of a Docker container can be made very easy and straight forward with the use of _docker-compose_. The configuration file for this module should be downloaded from https://raw.githubusercontent.com/LCAS/kasm-workspaces-core-images/develop/kasm-lcas-jammy.docker-compose.yaml. Save this single configuration file in a directory (e.g named `lcas-docker`, or similar). It is from this folder that you will start your docker container, so remember where it is. 
 
-## Use the GPU image (only if you have an NVIDIA GPU and want to use it (CUDA)
+### Use the GPU image (only if you have an NVIDIA GPU and want to use it (CUDA), ignore otherwise)
 
 If you have an NVIDIA GPU on your computer, you can use a CUDA-enabled version of the image. You only need to use another docker-compose file. Get it here: https://raw.githubusercontent.com/LCAS/kasm-workspaces-core-images/nvidia_develop/kasm-lcas-jammy.docker-compose.yaml
 
