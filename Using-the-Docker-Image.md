@@ -23,5 +23,4 @@ __Note:__ If you have installed docker with sudo on linux, you may receive the f
 
 ## This is what it looks like
 
-
-<iframe src="https://uol.cloud.panopto.eu/Panopto/Pages/Embed.aspx?id=1bc88d3d-8529-479d-8750-b10500cef213&autoplay=false&offerviewer=true&showtitle=false&showbrand=false&captions=false&interactivity=none" height="405" width="720" style="border: 1px solid #464646;" allowfullscreen allow="autoplay" aria-label="Panopto Embedded Video Player"></iframe>
+https://uol.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=1bc88d3d-8529-479d-8750-b10500cef213
