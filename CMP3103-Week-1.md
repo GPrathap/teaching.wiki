@@ -32,6 +32,7 @@ Work now your VSCode Environment.
     * `[Up]` and `[Down]` allow you to browse the history of previously typed commands
     * _(for Linux newbies:)_ get used to work with the terminal in Linux: a good starting point is [the official tutorial for beginners](https://help.ubuntu.com/community/UsingTheTerminal). _Please skip the bit about adding a new user._
 1. Try our simulation following this. Get some very basic ROS commands going: read tutorials 1-6 ("_1.1 Beginner Level_") from [the official ROS2 tutorials](https://docs.ros.org/en/humble/Tutorials/Beginner-CLI-Tools.html) as a good starting point. (BTW, You are using ROS2 *humble*). First, focus on "understanding nodes" and "understanding topics". You don't need to do the tasks, but read them.
+  1. work through the ROS2 tutorial on topics: https://docs.ros.org/en/humble/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Topics/Understanding-ROS2-Topics.html
   1. start the simulation with this command: `ros2 launch uol_tidybot tidybot.launch.py`
   1. start a simple keyboard teleoperator (in another terminal!): `ros2 run teleop_twist_keyboard teleop_twist_keyboard`
   1. find out about two important ROS2 commands, namely `ros2 topic` and `ros2 node`. Find out what *topics* exist when you have the simulation up and running, and also how many ROS nodes are running on your system
