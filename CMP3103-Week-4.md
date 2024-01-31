@@ -6,22 +6,16 @@ Besides the following tasks, make sure you have caught up with all the previous 
 
 # Task for this week:
 
-In the lecture the ["forward kinematics"](https://github.com/LCAS/teaching/blob/lcas_humble/cmp3103m_ros2_code_fragments/cmp3103m_ros2_code_fragments/kinematics_diffdrive.py#L7-L12) and the ["inverse kinematics"](https://github.com/LCAS/teaching/blob/lcas_humble/cmp3103m_ros2_code_fragments/cmp3103m_ros2_code_fragments/kinematics_diffdrive.py#L16-L21) for a robot with a differential drive (like the turtlebot) have been introduced. You already know that your turtlebot accepts a `geometry_msgs/Twist` message on the topic `/mobile_base/commands/velocity` to receive motion commands. This `Twist` message defines the linear velocity and the angular velocity, which the turtlebot driver converts into angular velocities ω using the "inverse kinematics".
+In the lecture the robot kinematics (internal kinematics, external kinematics, direct kinematics, and inverse kinematics) for a robot with a differential drive (like the turtlebot) have been introduced.
 
-However, assume you want to command your robot using wheel angular velocity yourself, so, you want to define the angular velocities ω for each wheel. Then, you need to use the forward kinematics to find the values for a suitable `Twist` message from given _ω_ values. Your task is to extend the [fragments from the lecture](https://github.com/LCAS/teaching/blob/lcas_humble/cmp3103m_ros2_code_fragments/cmp3103m_ros2_code_fragments/kinematics_diffdrive.py) to 
+![Differential drive kinematics](didd_drive_robot.png)
 
-1. subscribe to a new topic called `/wheel_vel_left` of type `std_msgs/Float32` (allows to send single float values)
-1. Take the input from the topic above and use it as the angular velocity (in `rad/s`) of the left wheel of your robot to then compute a `geometry_msgs/Twist` message to be published on the topic that makes the robot move (remember, it had “velocities” in its name). Assume that the velocity of the right wheel should be is _ω=0.0_.
-1. adjust the [`robot_radius`](https://github.com/LCAS/teaching/blob/lcas_humble/cmp3103m_ros2_code_fragments/cmp3103m_ros2_code_fragments/kinematics_diffdrive.py#L3) and [`wheel_radius`](https://github.com/LCAS/teaching/blob/lcas_humble/cmp3103m_ros2_code_fragments/cmp3103m_ros2_code_fragments/kinematics_diffdrive.py#L2) in our code to the correct values.
-1. Which behaviour of your robot do you expect when you run `ros2 topic pub /wheel_vel_left std_msgs/Float32 "data: 1.0" -r 10` while your implemented node is running? Does your robot behave as expected?
+You already know that your turtlebot accepts a `geometry_msgs/Twist` message on the topic `/cmd_vel` to receive motion commands. This `Twist` message defines the linear velocity and the angular velocity, which the turtlebot driver converts into angular velocities ω using the "inverse kinematics".
 
-## Optional TASK working towards assignment
+However, assume you want to command your robot using wheel angular velocity yourself, so, you want to define the angular velocities ω for each wheel. Then, you need to use the forward kinematics to find the values for a suitable `Twist` message from given _ω_ values. 
 
-Following on from last week's colour segmentation and chaser and the [example given in the lecture](https://github.com/LCAS/teaching/blob/lcas_humble/cmp3103m_ros2_code_fragments/cmp3103m_ros2_code_fragments/colour_chaser.py), now implement a simple _proportional_ controller:
-1. As usual launch the turtlebot object search simulation.
-1. Write a little bit of Python code to drive towards *one* of the coloured poles (red or green). You may, in addition to your own solution from last week, take the [colour chaser](https://github.com/LCAS/teaching/blob/lcas_humble/cmp3103m_ros2_code_fragments/cmp3103m_ros2_code_fragments/colour_chaser.py) robot implementation, which simply rotates the robot to line up with a coloured object, as a start.
-1. All you need to do is to control the robot's linear and angular velocity according to the position of the detected pole. So, your robot's task is to chase after one specific colour. 
-1. You are allowed to drive onto it, but you may already think about how to stop about 1m away from the pole and not drive into it.
-
-## Remarks
-* This is the last of the mini tasks, so make sure you complete this and you really fully understand what the code you produced does. From now on, you will be working towards your individual assignment. Make sure you read the assessment brief again and ask anything unclear as soon as possible.
+Let's try to control a differential drive robot. Consider you are given the following vehicle parameters: sampling period $T_s$ = 0.033s and wheel radius r = 0.04 m. For each specified case, determine the shape of the path traced by the robot using both analytical calculations and simulation. The current state of the robot you can get by calling `self.robot_current_pose` 
+- v(t) = 0.5 m/s, $\omega(t)$ = 0 rad/s
+- v(t) = 1 m/s, $\omega(t)$ = 2 rad/s
+- v(t) = 0 m/s, $\omega(t)$ = 2 rad/s
+- wheels angular velocities are $\omega(t)_L= 20 rad/s$ and $\omega(t)_R= 18 rad/s$
