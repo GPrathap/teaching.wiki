@@ -8,13 +8,61 @@ Besides the following tasks, make sure you have caught up with all the previous 
 
 In the lecture the robot kinematics (internal kinematics, external kinematics, direct kinematics, and inverse kinematics) for a robot with a differential drive (like the turtlebot) have been introduced.
 
-![Differential drive kinematics](didd_drive_robot.png)
+- Internal robot kinematics 
 
-You already know that your turtlebot accepts a `geometry_msgs/Twist` message on the topic `/cmd_vel` to receive motion commands. This `Twist` message defines the linear velocity and the angular velocity, which the turtlebot driver converts into angular velocities ω using the "inverse kinematics".
+$$\begin{bmatrix}
+v_{X_m}(t)\\ 
+v_{Y_m}(t)\\ 
+\omega(t)
+\end{bmatrix} = \begin{bmatrix}
+v_{X_m}(t)\\ 
+v_{Y_m}(t)\\ 
+\omega(t)
+\end{bmatrix} = \begin{bmatrix}
+r/2 & r/2\\ 
+0 & 0 \\
+-r/L & r/L
+\end{bmatrix}\begin{bmatrix}
+\omega_L(t)\\ 
+\omega_R(t)
+\end{bmatrix}$$
+
+where $\omega_L(t)$ and $\omega_R(t)$ are the control variables 
+
+- External robot kinematics
+
+$$\begin{bmatrix}
+\dot{x}(t)\\ 
+\dot{y}(t)\\ 
+\dot{\Phi(t)}
+\end{bmatrix} = \begin{bmatrix}
+cos(\Phi(t)) & 0\\ 
+sin(\Phi(t)) & 0 \\
+0 & 1
+\end{bmatrix}\begin{bmatrix}
+\mathbf{v}(t)\\ 
+\mathbf{\omega}(t)
+\end{bmatrix}$$
+
+where $\omega(t)$ and $\mathbf{v}(t)$ are the control variables 
+
+-  Discrete-time dynamics using Euler integration 
+
+$$\begin{aligned}
+      x(k+1) = x(k) + v(k)T_scos(\Phi(k)) \\
+y(k+1) = y(k) + v(k)T_ssin(\Phi(k)) \\
+\Phi(k+1) = \Phi(k) + \omega(k)T_s
+     \end{aligned},$$
+
+where discrete time instance $t=kT_s$, k=0,1,2,.., for $T_s$ sampling time 
+
+
+You already know that your uol_tidybot accepts a `geometry_msgs/Twist` message on the topic `/cmd_vel` to receive motion commands. This `Twist` message defines the linear velocity and the angular velocity, which the turtlebot driver converts into angular velocities ω using the "inverse kinematics".
 
 However, assume you want to command your robot using wheel angular velocity yourself, so, you want to define the angular velocities ω for each wheel. Then, you need to use the forward kinematics to find the values for a suitable `Twist` message from given _ω_ values. 
 
-Let's try to control a differential drive robot. Consider you are given the following vehicle parameters: sampling period $T_s$ = 0.033s and wheel radius r = 0.04 m. For each specified case, determine the shape of the path traced by the robot using both analytical calculations and simulation. The current state of the robot you can get by calling `self.robot_current_pose` 
+Let's try to control a differential drive robot. Consider you are given the following vehicle parameters: sampling period $T_s$ = 0.033s and wheel radius r = 0.04 m. For each specified case, determine the shape of the path traced by the robot using both analytical calculations and simulation. Subscribing to the `/odom` topic is a common way to access the **current state** of a robot.
+
 - v(t) = 0.5 m/s, $\omega(t)$ = 0 rad/s
 - v(t) = 1 m/s, $\omega(t)$ = 2 rad/s
 - v(t) = 0 m/s, $\omega(t)$ = 2 rad/s
