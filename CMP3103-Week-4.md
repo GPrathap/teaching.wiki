@@ -61,9 +61,27 @@ You already know that your uol_tidybot accepts a `geometry_msgs/Twist` message o
 
 However, assume you want to command your robot using wheel angular velocity yourself, so, you want to define the angular velocities ω for each wheel. Then, you need to use the forward kinematics to find the values for a suitable `Twist` message from given _ω_ values. 
 
-Let's try to control a differential drive robot. Consider you are given the following vehicle parameters: sampling period $T_s$ = 0.033s and wheel radius r = 0.04 m. For each specified case, determine the shape of the path traced by the robot using both analytical calculations and simulation. Subscribing to the `/odom` topic is a common way to access the **current state** of a robot.
+## Tasks
+
+### Task 1: Control a differential drive robot
+
+1. Clone the skeleton package into your workspace
+
+    cd path_to_your_workspace/src
+
+    git clone <TODO> (https://github.com/GPrathap/teaching/tree/2324-devel/control_strategy)
+
+2. Start the simulation with `ros2 launch uol_tidybot tidybot.launch.py`
+
+3. Consider you are given the following vehicle parameters: sampling period $T_s$ = 0.033s and wheel radius r = 0.04 m. For each specified case, determine the shape of the path traced by the robot using both analytical calculations and simulation. Subscribing to the `/odom` topic is a common way to access a robot's **current state**.
 
 - v(t) = 0.5 m/s, $\omega(t)$ = 0 rad/s
 - v(t) = 1 m/s, $\omega(t)$ = 2 rad/s
 - v(t) = 0 m/s, $\omega(t)$ = 2 rad/s
 - wheels angular velocities are $\omega(t)_L= 20 rad/s$ and $\omega(t)_R= 18 rad/s$
+
+The skeleton code for this task can be found in the file named robot_control_strategy_todo.py. Try to go through and understand the structure of the code. Ensure to address all the mini-tasks marked with #TODO and complete them.
+
+
+
+
