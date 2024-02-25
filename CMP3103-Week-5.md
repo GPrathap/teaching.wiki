@@ -6,7 +6,7 @@ Besides the following tasks, make sure you have caught up with all the previous 
 
 ### Getting ready
 
-1. Download https://github.com/LCAS/teaching/blob/2324-devel/cmp3103m_ros2_code_fragments/cmp3103m_ros2_code_fragments/robot_control_strategy_todo.py into your workspace in the devcontainer.
+1. Download https://github.com/LCAS/teaching/blob/2324-devel/cmp3103m_ros2_code_fragments/cmp3103m_ros2_code_fragments/robot_feedback_control_todo.py into your workspace in the devcontainer.
 
 2. Start the simulation with `ros2 launch uol_tidybot tidybot.launch.py` (you may want to delete the outer wall in the simulation to have more space to drive your robot freely).
 
@@ -22,13 +22,13 @@ $$\omega(t) = K_1(\Phi_r(t)-\Phi(t))$$
 
 $$\mathbf{v(t)} = K_2\sqrt{((x_{ref}(t)-x(t))^2 + (y_{ref}(t)-y(t))^2)}$$
 
-where the current and reference poses of the robot are denoted by $x(t), y(t), \Phi(t)$ and $x_{ref}(t), y_{ref}(t), \Phi_{r}(t)$, respectively, the constants $K_1$ and $K_2$ represent proportional control gains for linear and angular velocities, respectively.To initialize the control strategy, use `inter_direction_diff_drive_init` function and implement your logic inside `inter_point_diff_drive` function. 
+where the current and reference poses of the robot are denoted by $x(t), y(t), \Phi(t)$ and $x_{ref}(t), y_{ref}(t), \Phi_{r}(t)$, respectively, the constants $K_1$ and $K_2$ represent proportional control gains for linear and angular velocities, respectively.To initialize the control strategy, use [`inter_point_diff_drive`](https://github.com/LCAS/teaching/blob/2324-devel/cmp3103m_ros2_code_fragments/cmp3103m_ros2_code_fragments/robot_feedback_control_todo.py#L77) function and implement your logic inside [`inter_point_diff_drive`](https://github.com/LCAS/teaching/blob/2324-devel/cmp3103m_ros2_code_fragments/cmp3103m_ros2_code_fragments/robot_feedback_control_todo.py#L131) function. 
 
 ## Task 1.b Control to reference pose via an intermediate point
 
 ![intermediate_direction](https://github.com/GPrathap/teaching/assets/7587302/a09a4763-9dae-43d9-b8be-9c96b83a94c0)
 
-The intermediate point is calculated using the formulas $x_t = x_{\text{ref}} - r \cos(\Phi_{\text{ref}})$ and $y_t = y_{\text{ref}} - r \sin(\Phi_{\text{ref}})$, where $r$ represents the distance from the reference point to the intermediate point. If the distance between the current position and the intermediate position, given by $\sqrt{(x-x_t)^2+(y-y_t)^2}$, is less than the threshold $d_{\text{tol}}$, the robot initiates control towards the reference point (Task 1). To initialize the control strategy, use `inter_direction_diff_drive_init` function and implement your logic inside `inter_direction_diff_drive` function. 
+The intermediate point is calculated using the formulas $x_t = x_{\text{ref}} - r \cos(\Phi_{\text{ref}})$ and $y_t = y_{\text{ref}} - r \sin(\Phi_{\text{ref}})$, where $r$ represents the distance from the reference point to the intermediate point. If the distance between the current position and the intermediate position, given by $\sqrt{(x-x_t)^2+(y-y_t)^2}$, is less than the threshold $d_{\text{tol}}$, the robot initiates control towards the reference point (Task 1). To initialize the control strategy, use [`inter_direction_diff_drive_init`](https://github.com/LCAS/teaching/blob/2324-devel/cmp3103m_ros2_code_fragments/cmp3103m_ros2_code_fragments/robot_feedback_control_todo.py#L91) function and implement your logic inside [`inter_direction_diff_drive`](https://github.com/LCAS/teaching/blob/2324-devel/cmp3103m_ros2_code_fragments/cmp3103m_ros2_code_fragments/robot_feedback_control_todo.py#L101) function. 
 
 
 ## Task 2: Real Robot
